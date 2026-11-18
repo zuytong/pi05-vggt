@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.jsonl binary
+*.log binary
+*.csv binary
+*.svg text eol=lf
+*.png binary
+*.mp4 binary
+learning/comparison_results/** -text
+learning/comparison_results/export-manifest.json text eol=lf
+results/repeated_baselines/** -text

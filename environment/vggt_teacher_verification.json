@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checkpoint": "/data/pi_vggt_sf/weights/vggt-1b.safetensors",
+  "dataset": "/data/pi_vggt_sf/datasets/episode_000000.parquet",
+  "sample_rows": 214,
+  "frame_index": 0,
+  "views": [
+    "image",
+    "wrist_image"
+  ],
+  "feature_shape": [
+    2,
+    256,
+    2048
+  ],
+  "dtype": "float16",
+  "extra_position_embedding": false,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "peak_allocated_mib": 3658.5,
+  "scope": "Frozen teacher extraction, without policy training"
+}

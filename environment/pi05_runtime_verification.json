@@ -1,0 +1,18 @@
+{
+  "status": "files_restored_and_verified",
+  "members": 81247,
+  "derived_configuration": {
+    "env_sh_before": "60e280c73304fa9ba74e1255ead2757f4ed5ecd39a1489a9cabd42ee1a22afe2",
+    "env_sh_after": "60e280c73304fa9ba74e1255ead2757f4ed5ecd39a1489a9cabd42ee1a22afe2",
+    "data_source": "/dev/vdb"
+  },
+  "gpu_model_smoke_test_passed": true,
+  "system_libraries_checked": true,
+  "runtime_verified_utc": "2026-11-09T14:22:20.196917+00:00",
+  "runtime_checks": [
+    "OpenPI and submodule commits",
+    "JAX GPU policy inference",
+    "LIBERO import and suite",
+    "MuJoCo EGL rendering"
+  ]
+}
