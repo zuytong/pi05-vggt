@@ -1,0 +1,132 @@
+{
+  "open the middle drawer of the cabinet": {
+    "train": [
+      780,
+      469,
+      405,
+      552,
+      541
+    ],
+    "val": [
+      525,
+      473
+    ]
+  },
+  "put the bowl on the stove": {
+    "train": [
+      805,
+      445,
+      786,
+      704,
+      424
+    ],
+    "val": [
+      740,
+      643
+    ]
+  },
+  "put the wine bottle on top of the cabinet": {
+    "train": [
+      396,
+      389,
+      417,
+      468,
+      470
+    ],
+    "val": [
+      592,
+      656
+    ]
+  },
+  "open the top drawer and put the bowl inside": {
+    "train": [
+      383,
+      523,
+      701,
+      534,
+      737
+    ],
+    "val": [
+      560,
+      465
+    ]
+  },
+  "put the bowl on top of the cabinet": {
+    "train": [
+      398,
+      501,
+      669,
+      636,
+      597
+    ],
+    "val": [
+      493,
+      521
+    ]
+  },
+  "push the plate to the front of the stove": {
+    "train": [
+      685,
+      461,
+      411,
+      553,
+      420
+    ],
+    "val": [
+      535,
+      752
+    ]
+  },
+  "put the cream cheese in the bowl": {
+    "train": [
+      787,
+      562,
+      393,
+      714,
+      760
+    ],
+    "val": [
+      464,
+      650
+    ]
+  },
+  "turn on the stove": {
+    "train": [
+      435,
+      700,
+      531,
+      729,
+      728
+    ],
+    "val": [
+      578,
+      705
+    ]
+  },
+  "put the bowl on the plate": {
+    "train": [
+      488,
+      770,
+      433,
+      426,
+      749
+    ],
+    "val": [
+      511,
+      537
+    ]
+  },
+  "put the wine bottle on the rack": {
+    "train": [
+      428,
+      539,
+      429,
+      652,
+      579
+    ],
+    "val": [
+      773,
+      595
+    ]
+  }
+}

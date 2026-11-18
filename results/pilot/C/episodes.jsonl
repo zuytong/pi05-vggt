@@ -1,0 +1,2 @@
+{"success": true, "steps": 196, "seconds": 31.761918414000093, "task_id": 3, "task": "open the top drawer and put the bowl inside", "initial_state": 0, "policy_seed": 0, "episode_seed": 2613022947, "env_seed": 7}
+{"success": true, "steps": 124, "seconds": 4.2549218230001316, "task_id": 9, "task": "put the wine bottle on the rack", "initial_state": 0, "policy_seed": 0, "episode_seed": 2214077229, "env_seed": 7}

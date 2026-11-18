@@ -20,10 +20,10 @@ preview_profile/
 results/new_runs/
 results/repository-validation.json
 learning/comparison-summary.json.tmp
-weights/
-data/
-formal/
-pilot/
+/weights/
+/data/
+/formal/
+/pilot/
 *.npz
 *.npy
 *.safetensors

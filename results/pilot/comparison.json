@@ -1,0 +1,33 @@
+{
+  "episodes": 2,
+  "B_successes": 2,
+  "C_successes": 2,
+  "B_to_C_improvement": 0,
+  "B_to_C_regression": 0,
+  "delta_pp": 0.0,
+  "paired_bootstrap_95_pp": [
+    0.0,
+    0.0
+  ],
+  "tasks": {
+    "3": {
+      "prompt": "open the top drawer and put the bowl inside",
+      "episodes": 1,
+      "B_successes": 1,
+      "C_successes": 1,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 0,
+      "delta_pp": 0.0
+    },
+    "9": {
+      "prompt": "put the wine bottle on the rack",
+      "episodes": 1,
+      "B_successes": 1,
+      "C_successes": 1,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 0,
+      "delta_pp": 0.0
+    }
+  },
+  "flips": []
+}

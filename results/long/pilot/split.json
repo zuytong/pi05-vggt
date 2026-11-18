@@ -1,0 +1,132 @@
+{
+  "put both the alphabet soup and the tomato sauce in the basket": {
+    "train": [
+      79,
+      13,
+      291,
+      92,
+      363
+    ],
+    "val": [
+      340,
+      69
+    ]
+  },
+  "put both the cream cheese box and the butter in the basket": {
+    "train": [
+      370,
+      56,
+      335,
+      305,
+      53
+    ],
+    "val": [
+      326,
+      244
+    ]
+  },
+  "turn on the stove and put the moka pot on it": {
+    "train": [
+      40,
+      38,
+      49,
+      150,
+      153
+    ],
+    "val": [
+      287,
+      358
+    ]
+  },
+  "put the black bowl in the bottom drawer of the cabinet and close it": {
+    "train": [
+      144,
+      304,
+      155,
+      327,
+      192
+    ],
+    "val": [
+      90,
+      300
+    ]
+  },
+  "put the white mug on the left plate and put the yellow and white mug on the right plate": {
+    "train": [
+      0,
+      121,
+      267,
+      235,
+      207
+    ],
+    "val": [
+      114,
+      157
+    ]
+  },
+  "pick up the book and place it in the back compartment of the caddy": {
+    "train": [
+      209,
+      81,
+      64,
+      228,
+      372
+    ],
+    "val": [
+      213,
+      349
+    ]
+  },
+  "put the white mug on the plate and put the chocolate pudding to the right of the plate": {
+    "train": [
+      152,
+      5,
+      271,
+      52,
+      220
+    ],
+    "val": [
+      356,
+      168
+    ]
+  },
+  "put both the alphabet soup and the cream cheese box in the basket": {
+    "train": [
+      171,
+      318,
+      297,
+      205,
+      286
+    ],
+    "val": [
+      124,
+      30
+    ]
+  },
+  "put both moka pots on the stove": {
+    "train": [
+      20,
+      270,
+      67,
+      306,
+      73
+    ],
+    "val": [
+      23,
+      316
+    ]
+  },
+  "put the yellow and white mug in the microwave and close it": {
+    "train": [
+      80,
+      269,
+      178,
+      145,
+      217
+    ],
+    "val": [
+      282,
+      139
+    ]
+  }
+}

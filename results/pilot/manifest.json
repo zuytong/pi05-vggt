@@ -1,0 +1,734 @@
+{
+  "dataset": "physical-intelligence/libero",
+  "revision": "20f6ab3",
+  "views": [
+    "image",
+    "wrist_image"
+  ],
+  "metadata_sha256": "0479a2ced6117700e4638a1da54dccd9f60ae5f47485ea6d91390c869befcf08",
+  "episode_files": {
+    "episode_000380.parquet": "02cb26fe6cc475bd82f353101e88bc67d46e89e46332758340d9e5938a7b72cc",
+    "episode_000381.parquet": "80530c9776a2c6990d1f3e28ef0e348d79359748d4365c9c585c7d08896f8007",
+    "episode_000382.parquet": "ada080c77017b5c332471580cef70e9e470b1196729bf33538551ce5c805a295",
+    "episode_000383.parquet": "942d053487d2da50e1613b91207394f695d923bfa5db0e0093e0d2d4f9afb840"
+  },
+  "teacher": {
+    "checkpoint": "vggt-1b.safetensors",
+    "sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+    "source": "a288dd0",
+    "layer": "last_aggregator_block",
+    "extra_pe": false,
+    "preprocess": "square_rgb_bicubic_518",
+    "grid": "37_to_16_bilinear_align_corners",
+    "shape": [
+      2,
+      256,
+      2048
+    ],
+    "dtype": "float16"
+  },
+  "samples": {
+    "train": [
+      {
+        "episode": 380,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00000.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 2,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00002.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 5,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00005.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 8,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00008.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 11,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00011.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 14,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00014.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 17,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00017.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 20,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00020.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 23,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00023.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 26,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00026.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 29,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00029.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 32,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00032.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 35,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00035.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 38,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00038.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 41,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00041.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 44,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00044.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 47,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00047.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 50,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00050.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 53,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00053.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 56,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00056.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 59,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00059.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 62,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00062.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 65,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00065.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 68,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00068.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 71,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00071.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 73,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00073.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 76,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00076.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 79,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00079.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 82,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00082.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 85,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00085.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 88,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00088.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 91,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00091.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 94,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00094.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 97,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00097.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 100,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00100.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 103,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00103.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 106,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00106.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 109,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00109.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 112,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00112.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 115,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00115.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 118,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00118.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 121,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00121.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 124,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00124.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 127,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00127.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 130,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00130.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 133,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00133.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 136,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00136.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 139,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00139.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 142,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00142.npy"
+      },
+      {
+        "episode": 380,
+        "frame": 145,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000380_00145.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00000.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 3,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00003.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 6,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00006.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 10,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00010.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 13,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00013.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 17,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00017.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 20,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00020.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 23,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00023.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 27,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00027.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 30,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00030.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 34,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00034.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 37,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00037.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 40,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00040.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 44,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00044.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 47,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00047.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 51,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00051.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 54,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00054.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 57,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00057.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 61,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00061.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 64,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00064.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 68,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00068.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 71,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00071.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 74,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00074.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 78,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00078.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 81,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00081.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 85,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00085.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 88,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00088.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 92,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00092.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 95,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00095.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 98,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00098.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 102,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00102.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 105,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00105.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 109,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00109.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 112,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00112.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 115,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00115.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 119,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00119.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 122,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00122.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 126,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00126.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 129,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00129.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 132,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00132.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 136,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00136.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 139,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00139.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 143,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00143.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 146,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00146.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 149,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00149.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 153,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00153.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 156,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00156.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 160,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00160.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 163,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00163.npy"
+      },
+      {
+        "episode": 382,
+        "frame": 167,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000382_00167.npy"
+      }
+    ],
+    "val": [
+      {
+        "episode": 381,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 381,
+        "frame": 20,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 381,
+        "frame": 40,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 381,
+        "frame": 60,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 381,
+        "frame": 80,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 381,
+        "frame": 100,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 381,
+        "frame": 120,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 381,
+        "frame": 140,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 383,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 383,
+        "frame": 29,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 383,
+        "frame": 59,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 383,
+        "frame": 89,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 383,
+        "frame": 118,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 383,
+        "frame": 148,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 383,
+        "frame": 178,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 383,
+        "frame": 208,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      }
+    ]
+  },
+  "elapsed_seconds": 52.60319450700001,
+  "teacher_peak_mib": 3658.5927734375
+}

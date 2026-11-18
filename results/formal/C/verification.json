@@ -1,0 +1,13 @@
+{
+  "group": "C",
+  "steps": 1000,
+  "seed": 42,
+  "batch_size": 1,
+  "alignment_weight": 0.1,
+  "block": 14,
+  "manifest_sha256": "6f49e231d2c669e2b979a079c7022cdc74cb3c177ed57787717af05971233c51",
+  "checkpoint": "/data/pi_libero/models/openpi-assets/checkpoints/pi05_libero",
+  "val_samples": 80,
+  "val_action_loss": 0.0037472533780601226,
+  "elapsed_seconds": 241.66071277900005
+}

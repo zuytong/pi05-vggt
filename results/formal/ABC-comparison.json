@@ -1,0 +1,236 @@
+{
+  "episodes_per_group": 500,
+  "policy_seed": 0,
+  "env_seed": 7,
+  "successes": {
+    "A": 492,
+    "B": 494,
+    "C": 492
+  },
+  "comparisons_vs_A": {
+    "B": {
+      "delta_pp": 0.4,
+      "paired_bootstrap_95_pp": [
+        -0.8,
+        1.6
+      ],
+      "A_failure_to_success": 6,
+      "A_success_to_failure": 4,
+      "flips": [
+        {
+          "task_id": 0,
+          "initial_state": 7,
+          "A": true,
+          "B": false
+        },
+        {
+          "task_id": 0,
+          "initial_state": 31,
+          "A": false,
+          "B": true
+        },
+        {
+          "task_id": 2,
+          "initial_state": 3,
+          "A": true,
+          "B": false
+        },
+        {
+          "task_id": 2,
+          "initial_state": 10,
+          "A": true,
+          "B": false
+        },
+        {
+          "task_id": 3,
+          "initial_state": 35,
+          "A": true,
+          "B": false
+        },
+        {
+          "task_id": 3,
+          "initial_state": 42,
+          "A": false,
+          "B": true
+        },
+        {
+          "task_id": 3,
+          "initial_state": 44,
+          "A": false,
+          "B": true
+        },
+        {
+          "task_id": 5,
+          "initial_state": 35,
+          "A": false,
+          "B": true
+        },
+        {
+          "task_id": 6,
+          "initial_state": 11,
+          "A": false,
+          "B": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 1,
+          "A": false,
+          "B": true
+        }
+      ]
+    },
+    "C": {
+      "delta_pp": 0.0,
+      "paired_bootstrap_95_pp": [
+        -1.4,
+        1.4
+      ],
+      "A_failure_to_success": 6,
+      "A_success_to_failure": 6,
+      "flips": [
+        {
+          "task_id": 0,
+          "initial_state": 31,
+          "A": false,
+          "C": true
+        },
+        {
+          "task_id": 2,
+          "initial_state": 10,
+          "A": true,
+          "C": false
+        },
+        {
+          "task_id": 3,
+          "initial_state": 4,
+          "A": true,
+          "C": false
+        },
+        {
+          "task_id": 3,
+          "initial_state": 42,
+          "A": false,
+          "C": true
+        },
+        {
+          "task_id": 3,
+          "initial_state": 44,
+          "A": false,
+          "C": true
+        },
+        {
+          "task_id": 3,
+          "initial_state": 45,
+          "A": true,
+          "C": false
+        },
+        {
+          "task_id": 4,
+          "initial_state": 18,
+          "A": true,
+          "C": false
+        },
+        {
+          "task_id": 5,
+          "initial_state": 35,
+          "A": false,
+          "C": true
+        },
+        {
+          "task_id": 6,
+          "initial_state": 11,
+          "A": false,
+          "C": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 1,
+          "A": false,
+          "C": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 6,
+          "A": true,
+          "C": false
+        },
+        {
+          "task_id": 9,
+          "initial_state": 21,
+          "A": true,
+          "C": false
+        }
+      ]
+    }
+  },
+  "tasks": {
+    "0": {
+      "prompt": "open the middle drawer of the cabinet",
+      "A": 48,
+      "B": 48,
+      "C": 49
+    },
+    "1": {
+      "prompt": "put the bowl on the stove",
+      "A": 50,
+      "B": 50,
+      "C": 50
+    },
+    "2": {
+      "prompt": "put the wine bottle on top of the cabinet",
+      "A": 50,
+      "B": 48,
+      "C": 49
+    },
+    "3": {
+      "prompt": "open the top drawer and put the bowl inside",
+      "A": 47,
+      "B": 48,
+      "C": 47
+    },
+    "4": {
+      "prompt": "put the bowl on top of the cabinet",
+      "A": 50,
+      "B": 50,
+      "C": 49
+    },
+    "5": {
+      "prompt": "push the plate to the front of the stove",
+      "A": 49,
+      "B": 50,
+      "C": 50
+    },
+    "6": {
+      "prompt": "put the cream cheese in the bowl",
+      "A": 49,
+      "B": 50,
+      "C": 50
+    },
+    "7": {
+      "prompt": "turn on the stove",
+      "A": 50,
+      "B": 50,
+      "C": 50
+    },
+    "8": {
+      "prompt": "put the bowl on the plate",
+      "A": 50,
+      "B": 50,
+      "C": 50
+    },
+    "9": {
+      "prompt": "put the wine bottle on the rack",
+      "A": 49,
+      "B": 50,
+      "C": 48
+    }
+  },
+  "outcomes": {
+    "000": 2,
+    "011": 6,
+    "100": 1,
+    "101": 3,
+    "110": 5,
+    "111": 483
+  }
+}

@@ -1,0 +1,2 @@
+{"success":true,"steps":289,"seconds":35.50612242199986,"task_id":0,"task":"put both the alphabet soup and the tomato sauce in the basket","initial_state":0,"policy_seed":0,"episode_seed":2968811710,"env_seed":7}
+{"success":false,"steps":520,"seconds":17.85390628999994,"task_id":8,"task":"put both moka pots on the stove","initial_state":0,"policy_seed":0,"episode_seed":3026431988,"env_seed":7}

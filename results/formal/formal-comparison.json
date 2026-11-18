@@ -1,0 +1,154 @@
+{
+  "episodes": 500,
+  "B_successes": 494,
+  "C_successes": 492,
+  "B_to_C_improvement": 3,
+  "B_to_C_regression": 5,
+  "delta_pp": -0.4,
+  "paired_bootstrap_95_pp": [
+    -1.6,
+    0.6
+  ],
+  "tasks": {
+    "0": {
+      "prompt": "open the middle drawer of the cabinet",
+      "episodes": 50,
+      "B_successes": 48,
+      "C_successes": 49,
+      "B_to_C_improvement": 1,
+      "B_to_C_regression": 0,
+      "delta_pp": 2.0
+    },
+    "1": {
+      "prompt": "put the bowl on the stove",
+      "episodes": 50,
+      "B_successes": 50,
+      "C_successes": 50,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 0,
+      "delta_pp": 0.0
+    },
+    "2": {
+      "prompt": "put the wine bottle on top of the cabinet",
+      "episodes": 50,
+      "B_successes": 48,
+      "C_successes": 49,
+      "B_to_C_improvement": 1,
+      "B_to_C_regression": 0,
+      "delta_pp": 2.0
+    },
+    "3": {
+      "prompt": "open the top drawer and put the bowl inside",
+      "episodes": 50,
+      "B_successes": 48,
+      "C_successes": 47,
+      "B_to_C_improvement": 1,
+      "B_to_C_regression": 2,
+      "delta_pp": -2.0
+    },
+    "4": {
+      "prompt": "put the bowl on top of the cabinet",
+      "episodes": 50,
+      "B_successes": 50,
+      "C_successes": 49,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 1,
+      "delta_pp": -2.0
+    },
+    "5": {
+      "prompt": "push the plate to the front of the stove",
+      "episodes": 50,
+      "B_successes": 50,
+      "C_successes": 50,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 0,
+      "delta_pp": 0.0
+    },
+    "6": {
+      "prompt": "put the cream cheese in the bowl",
+      "episodes": 50,
+      "B_successes": 50,
+      "C_successes": 50,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 0,
+      "delta_pp": 0.0
+    },
+    "7": {
+      "prompt": "turn on the stove",
+      "episodes": 50,
+      "B_successes": 50,
+      "C_successes": 50,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 0,
+      "delta_pp": 0.0
+    },
+    "8": {
+      "prompt": "put the bowl on the plate",
+      "episodes": 50,
+      "B_successes": 50,
+      "C_successes": 50,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 0,
+      "delta_pp": 0.0
+    },
+    "9": {
+      "prompt": "put the wine bottle on the rack",
+      "episodes": 50,
+      "B_successes": 50,
+      "C_successes": 48,
+      "B_to_C_improvement": 0,
+      "B_to_C_regression": 2,
+      "delta_pp": -4.0
+    }
+  },
+  "flips": [
+    {
+      "task_id": 0,
+      "initial_state": 7,
+      "B": false,
+      "C": true
+    },
+    {
+      "task_id": 2,
+      "initial_state": 3,
+      "B": false,
+      "C": true
+    },
+    {
+      "task_id": 3,
+      "initial_state": 4,
+      "B": true,
+      "C": false
+    },
+    {
+      "task_id": 3,
+      "initial_state": 35,
+      "B": false,
+      "C": true
+    },
+    {
+      "task_id": 3,
+      "initial_state": 45,
+      "B": true,
+      "C": false
+    },
+    {
+      "task_id": 4,
+      "initial_state": 18,
+      "B": true,
+      "C": false
+    },
+    {
+      "task_id": 9,
+      "initial_state": 6,
+      "B": true,
+      "C": false
+    },
+    {
+      "task_id": 9,
+      "initial_state": 21,
+      "B": true,
+      "C": false
+    }
+  ]
+}

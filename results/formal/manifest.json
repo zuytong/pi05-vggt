@@ -1,0 +1,6584 @@
+{
+  "dataset": "physical-intelligence/libero",
+  "revision": "20f6ab3",
+  "views": [
+    "image",
+    "wrist_image"
+  ],
+  "metadata_sha256": "0479a2ced6117700e4638a1da54dccd9f60ae5f47485ea6d91390c869befcf08",
+  "episode_files": {
+    "episode_000780.parquet": "de3e7db411c7e56d7a97fdadaae171e3a7628055fe8bd8d9218933053334156b",
+    "episode_000469.parquet": "24fc28aebe39694e7c602bbcf31761e48bd28321233c336afe498e230e7d0dc2",
+    "episode_000405.parquet": "906177f71230c9678356159b4bd6ac13a35c84d69190d584b8cb60ac617d11a1",
+    "episode_000552.parquet": "9ae94f2824f818e0be86fc4584d48aad7d728279d52eff793b89802269085f27",
+    "episode_000541.parquet": "9361dbff69380d3c11051427e1d23029dc4514d129eb7590fc9c7767f4976edb",
+    "episode_000525.parquet": "69abf3efb4f5682f85118d6cadaa27b4abd1d74744c53dbe0f15a740eda46cd9",
+    "episode_000473.parquet": "274e21aaac2be9750e773b9337393ff046218cd0e203bc13f153ad21d7c6961c",
+    "episode_000805.parquet": "452af3b4118ef6b56b25e2eb77a70c2d5a66d2fd90de62c074293ae79fddbbcf",
+    "episode_000445.parquet": "1d0e3812f1fee095b2a73ef951037df0867c597318ea33561fadbeb00a754e51",
+    "episode_000786.parquet": "dab8491ae562177773838f0f449162d2274541ff7b9b663a1225471558419142",
+    "episode_000704.parquet": "acd3a410c6db60642180b78100833af3a704fede70c96dde8f19439bcf8c876e",
+    "episode_000424.parquet": "2a0279fbb7af2635e8c48565ff25126d2668cf541e68d1c37f4450a8fe7b3fea",
+    "episode_000740.parquet": "c0dc128f4a741c1bc15752dc233d80b769b64d4758f5ec371d1723153ba16b9c",
+    "episode_000643.parquet": "d070e5c79b847b812fbdd9464fbd254304d00b0eb0fded242b77713458f8f196",
+    "episode_000396.parquet": "1138b10d8d51f5a3cab2cad5301cf1179722e2ee5bbf816f7479801dc624db4b",
+    "episode_000389.parquet": "767aceb73fb9380cdd0c5dcacda541e9150e7e8848e164b97e365498605f52d1",
+    "episode_000417.parquet": "639a3c10fe16300867b1de22f7d575b4bdc758e2f70dcab2eed4741e676991ec",
+    "episode_000468.parquet": "0f1b4d28e64b6037da6471da7cd459acc212e8e2a3e4248f8a0b3447e365f119",
+    "episode_000470.parquet": "9b41dc1aaf098e02f44b41cf4ceb4d36a1808f66c530fe37b68daca94de1a94a",
+    "episode_000592.parquet": "78fb4b110ba521446d31d54b889fa170eb419523c10b03ebe69f92ca7d6a3d19",
+    "episode_000656.parquet": "d96834c9ec0945bf23b484d80663e5a621edcced269d3ccb3ac6aeb13981774c",
+    "episode_000383.parquet": "942d053487d2da50e1613b91207394f695d923bfa5db0e0093e0d2d4f9afb840",
+    "episode_000523.parquet": "b356c45fac895ad35aef9527afad9d782e22b8ce9dd8766b0b1a0026cc260895",
+    "episode_000701.parquet": "d1cc7f3e4173d0b0be71fd933cbce2febc5a8f14abb9cd3ce21990e37a675818",
+    "episode_000534.parquet": "409ee8a7db661204521b99787769be3cf19bca24c760e628971500d0af867554",
+    "episode_000737.parquet": "8ba8806d9dc51622e25d5caa858cb2f99f7f226ebbedbb172c64f063115a46fa",
+    "episode_000560.parquet": "0f605fd3dd142b2b747a26f2adb9ce4518f7a850ed736024526c463137295f59",
+    "episode_000465.parquet": "4a9551650edff4c9d714d17a3d6749212edd18da72a4dadf15c6f3d5b2e39959",
+    "episode_000398.parquet": "1bacdf1fac0d1112c0388bc662dbd4b1b0cea6c6b218bb9dc2addedff643ea34",
+    "episode_000501.parquet": "a6c73fb3c45f387fd21ca01f57886516f933b7847f0b90c4f088875fa22977a7",
+    "episode_000669.parquet": "79ce9135e358087c69537351ebb99e7e4ec3109784f1b6f4ca03e184ade9b920",
+    "episode_000636.parquet": "14a759673e6eafa66e1df5b96fb93281b7d5927fce3f69917f8bd4872bf70cf6",
+    "episode_000597.parquet": "3b679e3a8ea074f7278426478347612fcdb02b74e5b39a0512ccee94af685da1",
+    "episode_000493.parquet": "9f998120245e1e69b16e60d548e04fd9c7362febe6b286607a78c565a60b55d6",
+    "episode_000521.parquet": "7aacda737f7e2cce779dc024bbe57e6fa257c09ae1ff8cb3da203d137462c91f",
+    "episode_000685.parquet": "f52c3b1f0eac0972a5ec41072f3d3965a293ba3c9d16ad27d9878e242106ffba",
+    "episode_000461.parquet": "b5371dcdd7c1307776ec332423868b9adc690057adea8daccb7b80cf07df38b4",
+    "episode_000411.parquet": "9b3c8298da7c470fbc8a41da8b49d1f72003e7489908d0751d7ed63bebda2059",
+    "episode_000553.parquet": "fbeb931e2a490d10456ea02b08bb8a8273997469393c5d48d65e3b1005b5f142",
+    "episode_000420.parquet": "0c443d46c907f9b10fc63d2246e038b77015ffd644bc344e8ef804f780b39d73",
+    "episode_000535.parquet": "7315fd4c1be70944da223be26662ef22c33cb19c977a0f43e4fee192f2624342",
+    "episode_000752.parquet": "78bc39111f763f5ba8be3b71938508f980f8f04d7096887ae0a152bf2d4e9867",
+    "episode_000787.parquet": "ba459109148fe96d6f232c4c778c95a0f97ac7bfd3af6a7db2c994301466804e",
+    "episode_000562.parquet": "19eebad3595163eb884cf27a98c57ffc9626f763eafe9d4f0197f592c074a56a",
+    "episode_000393.parquet": "7c39f2dd00bf57f9655ba8433a5b9805d0a305b7716f4048241b8b7f4b5ffbfc",
+    "episode_000714.parquet": "97799b5a436c796bca6f593f80602dd940056bfa9d96d84229c14cd60863cee3",
+    "episode_000760.parquet": "94a3e3e66b90543e1dd099fa6b4e462711896c966d447e8a239b84c9ede97ac7",
+    "episode_000464.parquet": "c17f74e15970c4b92961a0a6b514f0340de4ade168fe335e8f06ab70b76dc5eb",
+    "episode_000650.parquet": "606c19596aeee73c96715da42b931354ddc5a082844b03f0c8c6e19de76fd01c",
+    "episode_000435.parquet": "cdb046f891f61c641b2f33d80e20b7983788ce62020e44e7a465f1f0729ffa0e",
+    "episode_000700.parquet": "aa15c6fa36a7dfa8f01c5ad08efd55f6e8df548f7e7a301ca89b7cc3f9ee4730",
+    "episode_000531.parquet": "1f3e679e1a3fd1f1c4ce05c66c570fceab845418b4d0a5f7a832fea2160521e0",
+    "episode_000729.parquet": "648bd273bb66d799c4fe36ae54e24e9a9aedf71bae7df2599d2a9efcb5b15bfd",
+    "episode_000728.parquet": "689766ab8dbc728b1fd228c4dc9b6969f3462e24e20c2048626c31f6cc780041",
+    "episode_000578.parquet": "350f6dd44ee4a89efbff974d7f6b74e7dfa54d3c8a5d3fb32efe03b963116f88",
+    "episode_000705.parquet": "be58532afafe6d80a0f6f9803ac4d3c5d43d09f650cda82b8cd9be01d40f8027",
+    "episode_000488.parquet": "fb3e92be598cbaa91f27b05b8494bb71d6f79684f7d2681f34bc3d7440718e73",
+    "episode_000770.parquet": "deeebc5ffcae4917a45c835cf09bdee77a9bd8572ee4b116cda211c5c039ba62",
+    "episode_000433.parquet": "b0e9ac19e0661e2aaca6b1ad1488bf37b270c49838fa8dfbbf89093c227615ec",
+    "episode_000426.parquet": "3e1fd891e2b74f7e5d62d009f65e3a60f51861bcb0f735ea23ba04d8118a1d14",
+    "episode_000749.parquet": "adb9e53c83f33de82ab6a2a9a963d66558bf786a819a03a85b564520745e2194",
+    "episode_000511.parquet": "c53cfb556ce20353c40add2d887bfda94b6299c1a3f276a18e458d6f4b7ed68e",
+    "episode_000537.parquet": "58d866ac829ab166c3b3d6c0ba0322288e258cde8a985ea60a3224ffd66fb3e7",
+    "episode_000428.parquet": "36beb3560e4b4bc54a50e055f16af82c9bee2ac3a074ce8cf2952d038b15d828",
+    "episode_000539.parquet": "9824519b59446252847a190c36ebc388032561e4d0466dfce1a72cd1a7835222",
+    "episode_000429.parquet": "ea343637d712dbf8fd8bed46503d061e0ae8258cb41a2cb655523b5d0e71938b",
+    "episode_000652.parquet": "f07a3b9a123069d673489cfdbdeb94e9160dd24986c3362426eb877d0956ad36",
+    "episode_000579.parquet": "6c6bd4787bfbeae57b3a91e723751336da9c1d9f3fba6812f7022346baba9413",
+    "episode_000773.parquet": "df8c9571d1b47e12ff5cf3d904498cb55a3138f2c42d9737774ccb0a5d5bf479",
+    "episode_000595.parquet": "b6fc8b5ef33ec069650305dbcda35a325427c8716c651e14af6af72dd099946a"
+  },
+  "teacher": {
+    "checkpoint": "vggt-1b.safetensors",
+    "sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+    "source": "a288dd0",
+    "layer": "last_aggregator_block",
+    "extra_pe": false,
+    "preprocess": "square_rgb_bicubic_518",
+    "grid": "37_to_16_bilinear_align_corners",
+    "shape": [
+      2,
+      256,
+      2048
+    ],
+    "dtype": "float16"
+  },
+  "samples": {
+    "train": [
+      {
+        "episode": 780,
+        "frame": 0,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00000.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 5,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00005.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 11,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00011.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 17,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00017.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 23,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00023.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 29,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00029.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 35,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00035.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 40,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00040.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 46,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00046.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 52,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00052.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 58,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00058.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 64,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00064.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 70,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00070.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 75,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00075.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 81,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00081.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 87,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00087.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 93,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00093.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 99,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00099.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 105,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00105.npy"
+      },
+      {
+        "episode": 780,
+        "frame": 111,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000780_00111.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 0,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00000.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 6,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00006.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 13,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00013.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 20,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00020.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 27,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00027.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 34,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00034.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 41,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00041.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 47,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00047.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 54,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00054.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 61,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00061.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 68,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00068.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 75,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00075.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 82,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00082.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 88,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00088.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 95,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00095.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 102,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00102.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 109,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00109.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 116,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00116.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 123,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00123.npy"
+      },
+      {
+        "episode": 469,
+        "frame": 130,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000469_00130.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 0,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00000.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 6,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00006.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 13,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00013.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 20,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00020.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 26,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00026.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 33,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00033.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 40,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00040.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 47,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00047.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 53,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00053.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 60,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00060.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 67,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00067.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 74,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00074.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 80,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00080.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 87,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00087.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 94,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00094.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 101,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00101.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 107,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00107.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 114,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00114.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 121,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00121.npy"
+      },
+      {
+        "episode": 405,
+        "frame": 128,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000405_00128.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 0,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00000.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 6,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00006.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 13,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00013.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 20,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00020.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 27,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00027.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 34,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00034.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 41,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00041.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 47,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00047.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 54,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00054.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 61,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00061.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 68,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00068.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 75,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00075.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 82,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00082.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 88,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00088.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 95,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00095.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 102,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00102.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 109,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00109.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 116,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00116.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 123,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00123.npy"
+      },
+      {
+        "episode": 552,
+        "frame": 130,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000552_00130.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 0,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00000.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 7,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00007.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 14,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00014.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 22,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00022.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 29,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00029.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 36,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00036.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 44,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00044.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 51,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00051.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 58,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00058.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 66,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00066.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 73,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00073.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 81,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00081.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 88,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00088.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 95,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00095.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 103,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00103.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 110,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00110.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 117,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00117.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 125,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00125.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 132,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00132.npy"
+      },
+      {
+        "episode": 541,
+        "frame": 140,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": "000541_00140.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 0,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00000.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 4,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00004.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 8,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00008.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 13,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00013.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 17,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00017.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 22,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00022.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 26,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00026.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 31,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00031.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 35,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00035.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 40,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00040.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 44,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00044.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 49,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00049.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 53,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00053.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 58,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00058.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 62,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00062.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 67,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00067.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 71,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00071.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 76,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00076.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 80,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00080.npy"
+      },
+      {
+        "episode": 805,
+        "frame": 85,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000805_00085.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 0,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00000.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 4,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00004.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 9,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00009.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 14,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00014.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 18,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00018.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 23,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00023.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 28,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00028.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 32,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00032.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 37,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00037.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 42,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00042.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 46,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00046.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 51,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00051.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 56,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00056.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 60,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00060.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 65,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00065.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 70,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00070.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 74,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00074.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 79,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00079.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 84,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00084.npy"
+      },
+      {
+        "episode": 445,
+        "frame": 89,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000445_00089.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 0,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00000.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 5,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00005.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 10,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00010.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 16,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00016.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 21,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00021.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 27,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00027.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 32,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00032.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 38,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00038.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 43,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00043.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 49,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00049.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 54,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00054.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 60,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00060.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 65,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00065.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 71,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00071.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 76,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00076.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 82,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00082.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 87,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00087.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 93,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00093.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 98,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00098.npy"
+      },
+      {
+        "episode": 786,
+        "frame": 104,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000786_00104.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 0,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00000.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 4,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00004.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 9,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00009.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 13,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00013.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 18,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00018.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 23,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00023.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 27,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00027.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 32,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00032.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 37,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00037.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 41,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00041.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 46,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00046.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 50,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00050.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 55,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00055.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 60,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00060.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 64,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00064.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 69,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00069.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 74,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00074.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 78,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00078.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 83,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00083.npy"
+      },
+      {
+        "episode": 704,
+        "frame": 88,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000704_00088.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 0,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00000.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 4,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00004.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 8,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00008.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 12,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00012.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 17,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00017.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 21,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00021.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 25,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00025.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 29,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00029.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 34,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00034.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 38,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00038.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 42,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00042.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 46,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00046.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 51,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00051.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 55,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00055.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 59,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00059.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 63,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00063.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 68,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00068.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 72,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00072.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 76,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00076.npy"
+      },
+      {
+        "episode": 424,
+        "frame": 81,
+        "prompt": "put the bowl on the stove",
+        "teacher": "000424_00081.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 0,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00000.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 5,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00005.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 10,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00010.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 16,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00016.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 21,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00021.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 27,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00027.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 32,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00032.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 37,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00037.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 43,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00043.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 48,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00048.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 54,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00054.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 59,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00059.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 65,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00065.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 70,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00070.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 75,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00075.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 81,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00081.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 86,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00086.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 92,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00092.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 97,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00097.npy"
+      },
+      {
+        "episode": 396,
+        "frame": 103,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000396_00103.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 0,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00000.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 5,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00005.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 10,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00010.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 16,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00016.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 21,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00021.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 27,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00027.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 32,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00032.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 38,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00038.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 43,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00043.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 49,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00049.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 54,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00054.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 60,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00060.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 65,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00065.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 71,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00071.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 76,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00076.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 82,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00082.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 87,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00087.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 93,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00093.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 98,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00098.npy"
+      },
+      {
+        "episode": 389,
+        "frame": 104,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000389_00104.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 0,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00000.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 4,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00004.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 8,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00008.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 13,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00013.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 17,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00017.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 21,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00021.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 26,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00026.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 30,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00030.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 34,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00034.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 39,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00039.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 43,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00043.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 48,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00048.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 52,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00052.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 56,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00056.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 61,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00061.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 65,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00065.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 69,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00069.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 74,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00074.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 78,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00078.npy"
+      },
+      {
+        "episode": 417,
+        "frame": 83,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000417_00083.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 0,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00000.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 4,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00004.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 8,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00008.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 12,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00012.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 17,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00017.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 21,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00021.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 25,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00025.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 30,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00030.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 34,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00034.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 38,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00038.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 43,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00043.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 47,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00047.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 51,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00051.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 56,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00056.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 60,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00060.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 64,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00064.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 69,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00069.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 73,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00073.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 77,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00077.npy"
+      },
+      {
+        "episode": 468,
+        "frame": 82,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000468_00082.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 0,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00000.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 5,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00005.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 10,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00010.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 15,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00015.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 20,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00020.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 25,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00025.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 30,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00030.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 35,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00035.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 40,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00040.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 45,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00045.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 51,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00051.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 56,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00056.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 61,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00061.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 66,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00066.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 71,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00071.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 76,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00076.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 81,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00081.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 86,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00086.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 91,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00091.npy"
+      },
+      {
+        "episode": 470,
+        "frame": 97,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": "000470_00097.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00000.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 10,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00010.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 21,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00021.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 32,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00032.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 43,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00043.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 54,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00054.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 65,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00065.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 76,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00076.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 87,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00087.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 98,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00098.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 109,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00109.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 120,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00120.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 131,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00131.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 142,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00142.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 153,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00153.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 164,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00164.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 175,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00175.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 186,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00186.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 197,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00197.npy"
+      },
+      {
+        "episode": 383,
+        "frame": 208,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000383_00208.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00000.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 10,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00010.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 20,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00020.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 30,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00030.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 40,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00040.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 50,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00050.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 60,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00060.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 70,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00070.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 80,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00080.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 90,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00090.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 101,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00101.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 111,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00111.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 121,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00121.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 131,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00131.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 141,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00141.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 151,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00151.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 161,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00161.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 171,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00171.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 181,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00181.npy"
+      },
+      {
+        "episode": 523,
+        "frame": 192,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000523_00192.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00000.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 9,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00009.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 19,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00019.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 29,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00029.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 39,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00039.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 49,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00049.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 59,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00059.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 69,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00069.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 79,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00079.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 89,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00089.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 98,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00098.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 108,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00108.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 118,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00118.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 128,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00128.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 138,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00138.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 148,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00148.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 158,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00158.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 168,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00168.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 178,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00178.npy"
+      },
+      {
+        "episode": 701,
+        "frame": 188,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000701_00188.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00000.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 9,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00009.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 18,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00018.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 28,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00028.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 37,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00037.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 46,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00046.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 56,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00056.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 65,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00065.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 74,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00074.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 84,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00084.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 93,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00093.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 103,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00103.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 112,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00112.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 121,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00121.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 131,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00131.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 140,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00140.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 149,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00149.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 159,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00159.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 168,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00168.npy"
+      },
+      {
+        "episode": 534,
+        "frame": 178,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000534_00178.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00000.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 9,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00009.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 19,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00019.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 29,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00029.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 38,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00038.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 48,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00048.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 58,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00058.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 67,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00067.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 77,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00077.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 87,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00087.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 96,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00096.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 106,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00106.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 116,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00116.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 125,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00125.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 135,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00135.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 145,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00145.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 154,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00154.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 164,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00164.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 174,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00174.npy"
+      },
+      {
+        "episode": 737,
+        "frame": 184,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": "000737_00184.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 0,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00000.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 4,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00004.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 9,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00009.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 14,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00014.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 18,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00018.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 23,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00023.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 28,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00028.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 33,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00033.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 37,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00037.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 42,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00042.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 47,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00047.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 52,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00052.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 56,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00056.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 61,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00061.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 66,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00066.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 71,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00071.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 75,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00075.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 80,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00080.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 85,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00085.npy"
+      },
+      {
+        "episode": 398,
+        "frame": 90,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000398_00090.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 0,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00000.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 4,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00004.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 9,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00009.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 13,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00013.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 18,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00018.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 22,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00022.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 27,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00027.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 31,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00031.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 36,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00036.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 40,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00040.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 45,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00045.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 49,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00049.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 54,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00054.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 58,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00058.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 63,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00063.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 67,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00067.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 72,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00072.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 76,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00076.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 81,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00081.npy"
+      },
+      {
+        "episode": 501,
+        "frame": 86,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000501_00086.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 0,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00000.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 4,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00004.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 8,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00008.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 12,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00012.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 16,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00016.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 20,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00020.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 24,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00024.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 28,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00028.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 32,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00032.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 36,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00036.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 41,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00041.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 45,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00045.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 49,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00049.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 53,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00053.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 57,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00057.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 61,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00061.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 65,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00065.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 69,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00069.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 73,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00073.npy"
+      },
+      {
+        "episode": 669,
+        "frame": 78,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000669_00078.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 0,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00000.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 4,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00004.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 9,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00009.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 13,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00013.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 18,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00018.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 22,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00022.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 27,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00027.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 32,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00032.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 36,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00036.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 41,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00041.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 45,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00045.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 50,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00050.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 54,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00054.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 59,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00059.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 64,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00064.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 68,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00068.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 73,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00073.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 77,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00077.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 82,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00082.npy"
+      },
+      {
+        "episode": 636,
+        "frame": 87,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000636_00087.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 0,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00000.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 4,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00004.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 8,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00008.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 12,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00012.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 16,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00016.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 21,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00021.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 25,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00025.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 29,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00029.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 33,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00033.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 37,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00037.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 42,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00042.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 46,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00046.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 50,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00050.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 54,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00054.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 58,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00058.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 63,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00063.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 67,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00067.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 71,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00071.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 75,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00075.npy"
+      },
+      {
+        "episode": 597,
+        "frame": 80,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": "000597_00080.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 0,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00000.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 6,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00006.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 13,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00013.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 20,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00020.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 27,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00027.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 34,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00034.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 41,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00041.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 48,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00048.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 55,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00055.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 62,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00062.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 69,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00069.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 76,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00076.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 83,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00083.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 90,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00090.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 97,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00097.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 104,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00104.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 111,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00111.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 118,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00118.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 125,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00125.npy"
+      },
+      {
+        "episode": 685,
+        "frame": 132,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000685_00132.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 0,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00000.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 6,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00006.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 12,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00012.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 18,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00018.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 25,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00025.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 31,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00031.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 37,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00037.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 43,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00043.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 50,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00050.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 56,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00056.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 62,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00062.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 68,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00068.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 75,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00075.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 81,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00081.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 87,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00087.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 93,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00093.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 100,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00100.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 106,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00106.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 112,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00112.npy"
+      },
+      {
+        "episode": 461,
+        "frame": 119,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000461_00119.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 0,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00000.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 9,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00009.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 19,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00019.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 28,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00028.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 38,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00038.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 48,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00048.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 57,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00057.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 67,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00067.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 77,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00077.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 86,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00086.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 96,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00096.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 105,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00105.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 115,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00115.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 125,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00125.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 134,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00134.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 144,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00144.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 154,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00154.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 163,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00163.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 173,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00173.npy"
+      },
+      {
+        "episode": 411,
+        "frame": 183,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000411_00183.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 0,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00000.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 7,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00007.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 14,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00014.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 21,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00021.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 28,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00028.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 35,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00035.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 42,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00042.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 49,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00049.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 56,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00056.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 63,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00063.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 70,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00070.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 77,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00077.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 84,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00084.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 91,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00091.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 98,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00098.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 105,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00105.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 112,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00112.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 119,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00119.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 126,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00126.npy"
+      },
+      {
+        "episode": 553,
+        "frame": 134,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000553_00134.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 0,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00000.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 6,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00006.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 13,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00013.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 20,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00020.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 27,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00027.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 34,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00034.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 41,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00041.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 48,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00048.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 55,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00055.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 62,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00062.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 69,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00069.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 76,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00076.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 83,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00083.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 90,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00090.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 97,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00097.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 104,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00104.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 111,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00111.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 118,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00118.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 125,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00125.npy"
+      },
+      {
+        "episode": 420,
+        "frame": 132,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": "000420_00132.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 0,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00000.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 5,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00005.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 10,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00010.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 15,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00015.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 21,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00021.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 26,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00026.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 31,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00031.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 37,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00037.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 42,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00042.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 47,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00047.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 53,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00053.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 58,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00058.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 63,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00063.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 69,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00069.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 74,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00074.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 79,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00079.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 85,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00085.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 90,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00090.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 95,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00095.npy"
+      },
+      {
+        "episode": 787,
+        "frame": 101,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000787_00101.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 0,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00000.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 6,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00006.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 13,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00013.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 19,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00019.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 26,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00026.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 33,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00033.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 39,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00039.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 46,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00046.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 53,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00053.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 59,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00059.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 66,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00066.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 72,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00072.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 79,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00079.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 86,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00086.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 92,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00092.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 99,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00099.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 106,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00106.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 112,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00112.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 119,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00119.npy"
+      },
+      {
+        "episode": 562,
+        "frame": 126,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000562_00126.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 0,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00000.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 4,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00004.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 8,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00008.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 12,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00012.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 17,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00017.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 21,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00021.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 25,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00025.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 30,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00030.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 34,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00034.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 38,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00038.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 43,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00043.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 47,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00047.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 51,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00051.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 56,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00056.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 60,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00060.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 64,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00064.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 69,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00069.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 73,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00073.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 77,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00077.npy"
+      },
+      {
+        "episode": 393,
+        "frame": 82,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000393_00082.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 0,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00000.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 5,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00005.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 10,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00010.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 16,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00016.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 21,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00021.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 27,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00027.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 32,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00032.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 37,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00037.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 43,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00043.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 48,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00048.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 54,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00054.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 59,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00059.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 65,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00065.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 70,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00070.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 75,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00075.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 81,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00081.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 86,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00086.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 92,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00092.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 97,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00097.npy"
+      },
+      {
+        "episode": 714,
+        "frame": 103,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000714_00103.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 0,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00000.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 5,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00005.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 10,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00010.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 15,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00015.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 21,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00021.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 26,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00026.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 31,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00031.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 36,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00036.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 42,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00042.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 47,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00047.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 52,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00052.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 57,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00057.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 63,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00063.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 68,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00068.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 73,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00073.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 78,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00078.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 84,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00084.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 89,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00089.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 94,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00094.npy"
+      },
+      {
+        "episode": 760,
+        "frame": 100,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": "000760_00100.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 0,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00000.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 4,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00004.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 9,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00009.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 14,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00014.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 18,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00018.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 23,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00023.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 28,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00028.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 33,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00033.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 37,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00037.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 42,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00042.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 47,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00047.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 52,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00052.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 56,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00056.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 61,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00061.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 66,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00066.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 71,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00071.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 75,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00075.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 80,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00080.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 85,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00085.npy"
+      },
+      {
+        "episode": 435,
+        "frame": 90,
+        "prompt": "turn on the stove",
+        "teacher": "000435_00090.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 0,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00000.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 4,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00004.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 8,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00008.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 12,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00012.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 17,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00017.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 21,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00021.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 25,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00025.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 29,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00029.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 34,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00034.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 38,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00038.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 42,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00042.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 46,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00046.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 51,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00051.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 55,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00055.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 59,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00059.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 63,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00063.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 68,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00068.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 72,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00072.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 76,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00076.npy"
+      },
+      {
+        "episode": 700,
+        "frame": 81,
+        "prompt": "turn on the stove",
+        "teacher": "000700_00081.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 0,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00000.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 4,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00004.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 9,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00009.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 13,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00013.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 18,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00018.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 22,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00022.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 27,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00027.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 31,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00031.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 36,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00036.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 40,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00040.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 45,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00045.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 49,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00049.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 54,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00054.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 58,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00058.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 63,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00063.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 67,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00067.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 72,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00072.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 76,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00076.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 81,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00081.npy"
+      },
+      {
+        "episode": 531,
+        "frame": 86,
+        "prompt": "turn on the stove",
+        "teacher": "000531_00086.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 0,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00000.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 4,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00004.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 8,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00008.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 12,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00012.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 17,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00017.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 21,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00021.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 25,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00025.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 30,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00030.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 34,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00034.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 38,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00038.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 43,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00043.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 47,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00047.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 51,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00051.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 56,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00056.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 60,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00060.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 64,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00064.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 69,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00069.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 73,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00073.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 77,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00077.npy"
+      },
+      {
+        "episode": 729,
+        "frame": 82,
+        "prompt": "turn on the stove",
+        "teacher": "000729_00082.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 0,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00000.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 4,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00004.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 8,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00008.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 12,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00012.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 17,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00017.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 21,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00021.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 25,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00025.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 30,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00030.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 34,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00034.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 38,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00038.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 43,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00043.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 47,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00047.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 51,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00051.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 56,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00056.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 60,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00060.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 64,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00064.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 69,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00069.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 73,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00073.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 77,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00077.npy"
+      },
+      {
+        "episode": 728,
+        "frame": 82,
+        "prompt": "turn on the stove",
+        "teacher": "000728_00082.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 0,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00000.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 4,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00004.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 8,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00008.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 13,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00013.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 17,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00017.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 22,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00022.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 26,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00026.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 30,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00030.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 35,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00035.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 39,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00039.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 44,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00044.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 48,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00048.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 53,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00053.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 57,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00057.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 61,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00061.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 66,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00066.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 70,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00070.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 75,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00075.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 79,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00079.npy"
+      },
+      {
+        "episode": 488,
+        "frame": 84,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000488_00084.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 0,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00000.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 4,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00004.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 8,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00008.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 13,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00013.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 17,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00017.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 22,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00022.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 26,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00026.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 31,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00031.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 35,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00035.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 40,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00040.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 44,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00044.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 49,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00049.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 53,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00053.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 58,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00058.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 62,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00062.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 67,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00067.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 71,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00071.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 76,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00076.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 80,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00080.npy"
+      },
+      {
+        "episode": 770,
+        "frame": 85,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000770_00085.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 0,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00000.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 5,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00005.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 10,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00010.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 15,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00015.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 20,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00020.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 25,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00025.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 30,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00030.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 35,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00035.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 40,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00040.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 45,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00045.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 50,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00050.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 55,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00055.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 60,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00060.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 65,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00065.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 70,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00070.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 75,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00075.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 80,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00080.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 85,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00085.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 90,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00090.npy"
+      },
+      {
+        "episode": 433,
+        "frame": 95,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000433_00095.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 0,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00000.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 4,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00004.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 9,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00009.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 14,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00014.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 19,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00019.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 24,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00024.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 29,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00029.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 34,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00034.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 39,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00039.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 44,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00044.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 48,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00048.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 53,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00053.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 58,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00058.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 63,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00063.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 68,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00068.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 73,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00073.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 78,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00078.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 83,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00083.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 88,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00088.npy"
+      },
+      {
+        "episode": 426,
+        "frame": 93,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000426_00093.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 0,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00000.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 3,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00003.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 7,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00007.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 11,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00011.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 15,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00015.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 19,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00019.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 23,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00023.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 26,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00026.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 30,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00030.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 34,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00034.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 38,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00038.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 42,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00042.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 46,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00046.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 49,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00049.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 53,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00053.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 57,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00057.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 61,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00061.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 65,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00065.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 69,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00069.npy"
+      },
+      {
+        "episode": 749,
+        "frame": 73,
+        "prompt": "put the bowl on the plate",
+        "teacher": "000749_00073.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00000.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 7,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00007.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 15,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00015.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 23,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00023.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 30,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00030.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 38,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00038.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 46,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00046.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 53,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00053.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 61,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00061.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 69,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00069.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 76,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00076.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 84,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00084.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 92,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00092.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 99,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00099.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 107,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00107.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 115,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00115.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 122,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00122.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 130,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00130.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 138,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00138.npy"
+      },
+      {
+        "episode": 428,
+        "frame": 146,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000428_00146.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00000.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 8,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00008.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 17,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00017.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 26,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00026.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 35,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00035.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 44,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00044.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 53,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00053.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 62,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00062.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 71,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00071.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 80,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00080.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 88,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00088.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 97,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00097.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 106,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00106.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 115,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00115.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 124,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00124.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 133,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00133.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 142,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00142.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 151,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00151.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 160,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00160.npy"
+      },
+      {
+        "episode": 539,
+        "frame": 169,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000539_00169.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00000.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 9,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00009.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 18,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00018.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 27,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00027.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 36,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00036.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 45,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00045.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 54,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00054.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 64,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00064.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 73,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00073.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 82,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00082.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 91,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00091.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 100,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00100.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 109,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00109.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 119,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00119.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 128,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00128.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 137,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00137.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 146,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00146.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 155,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00155.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 164,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00164.npy"
+      },
+      {
+        "episode": 429,
+        "frame": 174,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000429_00174.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00000.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 8,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00008.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 17,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00017.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 26,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00026.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 35,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00035.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 43,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00043.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 52,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00052.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 61,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00061.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 70,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00070.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 79,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00079.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 87,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00087.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 96,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00096.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 105,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00105.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 114,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00114.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 123,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00123.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 131,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00131.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 140,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00140.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 149,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00149.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 158,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00158.npy"
+      },
+      {
+        "episode": 652,
+        "frame": 167,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000652_00167.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00000.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 8,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00008.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 17,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00017.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 25,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00025.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 34,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00034.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 42,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00042.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 51,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00051.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 59,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00059.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 68,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00068.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 76,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00076.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 85,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00085.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 93,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00093.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 102,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00102.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 110,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00110.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 119,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00119.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 127,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00127.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 136,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00136.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 144,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00144.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 153,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00153.npy"
+      },
+      {
+        "episode": 579,
+        "frame": 162,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": "000579_00162.npy"
+      }
+    ],
+    "val": [
+      {
+        "episode": 525,
+        "frame": 0,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 525,
+        "frame": 45,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 525,
+        "frame": 90,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 525,
+        "frame": 136,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 473,
+        "frame": 0,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 473,
+        "frame": 39,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 473,
+        "frame": 78,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 473,
+        "frame": 117,
+        "prompt": "open the middle drawer of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 740,
+        "frame": 0,
+        "prompt": "put the bowl on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 740,
+        "frame": 35,
+        "prompt": "put the bowl on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 740,
+        "frame": 70,
+        "prompt": "put the bowl on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 740,
+        "frame": 105,
+        "prompt": "put the bowl on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 643,
+        "frame": 0,
+        "prompt": "put the bowl on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 643,
+        "frame": 27,
+        "prompt": "put the bowl on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 643,
+        "frame": 55,
+        "prompt": "put the bowl on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 643,
+        "frame": 83,
+        "prompt": "put the bowl on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 592,
+        "frame": 0,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 592,
+        "frame": 30,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 592,
+        "frame": 60,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 592,
+        "frame": 90,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 656,
+        "frame": 0,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 656,
+        "frame": 31,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 656,
+        "frame": 63,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 656,
+        "frame": 95,
+        "prompt": "put the wine bottle on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 560,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 560,
+        "frame": 58,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 560,
+        "frame": 116,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 560,
+        "frame": 174,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 465,
+        "frame": 0,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 465,
+        "frame": 72,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 465,
+        "frame": 144,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 465,
+        "frame": 217,
+        "prompt": "open the top drawer and put the bowl inside",
+        "teacher": null
+      },
+      {
+        "episode": 493,
+        "frame": 0,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 493,
+        "frame": 29,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 493,
+        "frame": 58,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 493,
+        "frame": 87,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 521,
+        "frame": 0,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 521,
+        "frame": 30,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 521,
+        "frame": 61,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 521,
+        "frame": 92,
+        "prompt": "put the bowl on top of the cabinet",
+        "teacher": null
+      },
+      {
+        "episode": 535,
+        "frame": 0,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": null
+      },
+      {
+        "episode": 535,
+        "frame": 70,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": null
+      },
+      {
+        "episode": 535,
+        "frame": 140,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": null
+      },
+      {
+        "episode": 535,
+        "frame": 210,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": null
+      },
+      {
+        "episode": 752,
+        "frame": 0,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": null
+      },
+      {
+        "episode": 752,
+        "frame": 68,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": null
+      },
+      {
+        "episode": 752,
+        "frame": 136,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": null
+      },
+      {
+        "episode": 752,
+        "frame": 205,
+        "prompt": "push the plate to the front of the stove",
+        "teacher": null
+      },
+      {
+        "episode": 464,
+        "frame": 0,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": null
+      },
+      {
+        "episode": 464,
+        "frame": 26,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": null
+      },
+      {
+        "episode": 464,
+        "frame": 53,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": null
+      },
+      {
+        "episode": 464,
+        "frame": 80,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": null
+      },
+      {
+        "episode": 650,
+        "frame": 0,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": null
+      },
+      {
+        "episode": 650,
+        "frame": 45,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": null
+      },
+      {
+        "episode": 650,
+        "frame": 91,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": null
+      },
+      {
+        "episode": 650,
+        "frame": 137,
+        "prompt": "put the cream cheese in the bowl",
+        "teacher": null
+      },
+      {
+        "episode": 578,
+        "frame": 0,
+        "prompt": "turn on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 578,
+        "frame": 24,
+        "prompt": "turn on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 578,
+        "frame": 48,
+        "prompt": "turn on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 578,
+        "frame": 72,
+        "prompt": "turn on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 705,
+        "frame": 0,
+        "prompt": "turn on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 705,
+        "frame": 31,
+        "prompt": "turn on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 705,
+        "frame": 62,
+        "prompt": "turn on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 705,
+        "frame": 93,
+        "prompt": "turn on the stove",
+        "teacher": null
+      },
+      {
+        "episode": 511,
+        "frame": 0,
+        "prompt": "put the bowl on the plate",
+        "teacher": null
+      },
+      {
+        "episode": 511,
+        "frame": 26,
+        "prompt": "put the bowl on the plate",
+        "teacher": null
+      },
+      {
+        "episode": 511,
+        "frame": 53,
+        "prompt": "put the bowl on the plate",
+        "teacher": null
+      },
+      {
+        "episode": 511,
+        "frame": 80,
+        "prompt": "put the bowl on the plate",
+        "teacher": null
+      },
+      {
+        "episode": 537,
+        "frame": 0,
+        "prompt": "put the bowl on the plate",
+        "teacher": null
+      },
+      {
+        "episode": 537,
+        "frame": 38,
+        "prompt": "put the bowl on the plate",
+        "teacher": null
+      },
+      {
+        "episode": 537,
+        "frame": 77,
+        "prompt": "put the bowl on the plate",
+        "teacher": null
+      },
+      {
+        "episode": 537,
+        "frame": 116,
+        "prompt": "put the bowl on the plate",
+        "teacher": null
+      },
+      {
+        "episode": 773,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 773,
+        "frame": 47,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 773,
+        "frame": 95,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 773,
+        "frame": 143,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 595,
+        "frame": 0,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 595,
+        "frame": 53,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 595,
+        "frame": 106,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      },
+      {
+        "episode": 595,
+        "frame": 160,
+        "prompt": "put the wine bottle on the rack",
+        "teacher": null
+      }
+    ]
+  },
+  "elapsed_seconds": 119.22331585400002,
+  "teacher_peak_mib": 3658.5927734375
+}
