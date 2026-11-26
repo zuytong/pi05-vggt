@@ -1,0 +1,818 @@
+[
+  {
+    "task": "pick_dual_bottles",
+    "revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "archive": {
+      "path": "dataset/pick_dual_bottles/demo_clean.zip",
+      "size_bytes": 312908962,
+      "sha256": "f75cdf16b01db13ebba7ed10c602f21c44951df10756080a9011d99a87d40f47"
+    },
+    "archive_sha256_verified": false,
+    "verification": "HTTPS pinned revision, ZIP member CRC, extracted file SHA256",
+    "demonstrations": 50,
+    "archive_uncompressed_bytes": 459474621,
+    "sample_member": "pick_dual_bottles/aloha_agilex/data/episode_0000000.hdf5",
+    "sample_bytes": 9459444,
+    "sample_crc32": 1495170719,
+    "sample_sha256": "7b3acf728297ca5532c0166ceda5bc2dff497daaae5b079493a7e33c907165c7",
+    "datasets": [
+      {
+        "path": "action/left_arm_joint_states",
+        "shape": [
+          124,
+          6
+        ],
+        "dtype": "float32",
+        "minimum": -0.553077220916748,
+        "maximum": 2.508525848388672
+      },
+      {
+        "path": "action/left_ee_joint_states",
+        "shape": [
+          124,
+          1
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      {
+        "path": "action/left_ee_poses",
+        "shape": [
+          124,
+          7
+        ],
+        "dtype": "float32",
+        "minimum": -0.31380680203437805,
+        "maximum": 1.0363786220550537
+      },
+      {
+        "path": "action/right_arm_joint_states",
+        "shape": [
+          124,
+          6
+        ],
+        "dtype": "float32",
+        "minimum": -0.4379599988460541,
+        "maximum": 2.134528875350952
+      },
+      {
+        "path": "action/right_ee_joint_states",
+        "shape": [
+          124,
+          1
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      {
+        "path": "action/right_ee_poses",
+        "shape": [
+          124,
+          7
+        ],
+        "dtype": "float32",
+        "minimum": -0.3128027617931366,
+        "maximum": 1.0158480405807495
+      },
+      {
+        "path": "additional_info/frequency",
+        "shape": [],
+        "dtype": "int32",
+        "minimum": 15.0,
+        "maximum": 15.0
+      },
+      {
+        "path": "data_format_version",
+        "shape": [],
+        "dtype": "object"
+      },
+      {
+        "path": "instructions",
+        "shape": [],
+        "dtype": "object"
+      },
+      {
+        "path": "state/left_arm_joint_states",
+        "shape": [
+          124,
+          6
+        ],
+        "dtype": "float32",
+        "minimum": -0.553077220916748,
+        "maximum": 2.508525848388672
+      },
+      {
+        "path": "state/left_ee_joint_states",
+        "shape": [
+          124,
+          1
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      {
+        "path": "state/left_ee_poses",
+        "shape": [
+          124,
+          7
+        ],
+        "dtype": "float32",
+        "minimum": -0.31380680203437805,
+        "maximum": 1.0363786220550537
+      },
+      {
+        "path": "state/right_arm_joint_states",
+        "shape": [
+          124,
+          6
+        ],
+        "dtype": "float32",
+        "minimum": -0.4379599988460541,
+        "maximum": 2.134528875350952
+      },
+      {
+        "path": "state/right_ee_joint_states",
+        "shape": [
+          124,
+          1
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      {
+        "path": "state/right_ee_poses",
+        "shape": [
+          124,
+          7
+        ],
+        "dtype": "float32",
+        "minimum": -0.3128027617931366,
+        "maximum": 1.0158480405807495
+      },
+      {
+        "path": "vision/cam_head/colors",
+        "shape": [
+          124
+        ],
+        "dtype": "|S21391"
+      },
+      {
+        "path": "vision/cam_head/extrinsics_matrix",
+        "shape": [
+          124,
+          4,
+          4
+        ],
+        "dtype": "float32",
+        "minimum": -0.6000000834465027,
+        "maximum": 1.350000023841858
+      },
+      {
+        "path": "vision/cam_head/intrinsic_matrix",
+        "shape": [
+          124,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 358.6421813964844
+      },
+      {
+        "path": "vision/cam_head/shape",
+        "shape": [
+          3
+        ],
+        "dtype": "int32",
+        "minimum": 3.0,
+        "maximum": 320.0
+      },
+      {
+        "path": "vision/cam_left_wrist/colors",
+        "shape": [
+          124
+        ],
+        "dtype": "|S15097"
+      },
+      {
+        "path": "vision/cam_left_wrist/extrinsics_matrix",
+        "shape": [
+          124,
+          4,
+          4
+        ],
+        "dtype": "float32",
+        "minimum": -0.9209144711494446,
+        "maximum": 1.1006726026535034
+      },
+      {
+        "path": "vision/cam_left_wrist/intrinsic_matrix",
+        "shape": [
+          124,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 358.6421813964844
+      },
+      {
+        "path": "vision/cam_left_wrist/shape",
+        "shape": [
+          3
+        ],
+        "dtype": "int32",
+        "minimum": 3.0,
+        "maximum": 320.0
+      },
+      {
+        "path": "vision/cam_right_wrist/colors",
+        "shape": [
+          124
+        ],
+        "dtype": "|S20529"
+      },
+      {
+        "path": "vision/cam_right_wrist/extrinsics_matrix",
+        "shape": [
+          124,
+          4,
+          4
+        ],
+        "dtype": "float32",
+        "minimum": -0.9242674708366394,
+        "maximum": 1.0746715068817139
+      },
+      {
+        "path": "vision/cam_right_wrist/intrinsic_matrix",
+        "shape": [
+          124,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 358.6421813964844
+      },
+      {
+        "path": "vision/cam_right_wrist/shape",
+        "shape": [
+          3
+        ],
+        "dtype": "int32",
+        "minimum": 3.0,
+        "maximum": 320.0
+      },
+      {
+        "path": "vision/cam_third_view/colors",
+        "shape": [
+          124
+        ],
+        "dtype": "|S18372"
+      },
+      {
+        "path": "vision/cam_third_view/extrinsics_matrix",
+        "shape": [
+          124,
+          4,
+          4
+        ],
+        "dtype": "float32",
+        "minimum": -0.995037317276001,
+        "maximum": 1.0
+      },
+      {
+        "path": "vision/cam_third_view/intrinsic_matrix",
+        "shape": [
+          124,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 358.6421813964844
+      },
+      {
+        "path": "vision/cam_third_view/shape",
+        "shape": [
+          3
+        ],
+        "dtype": "int32",
+        "minimum": 3.0,
+        "maximum": 320.0
+      }
+    ],
+    "decoded_frames": [
+      {
+        "camera": "vision/cam_head/colors",
+        "frame": 0,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_left_wrist/colors",
+        "frame": 0,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_right_wrist/colors",
+        "frame": 0,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_head/colors",
+        "frame": 62,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_left_wrist/colors",
+        "frame": 62,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_right_wrist/colors",
+        "frame": 62,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_head/colors",
+        "frame": 123,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_left_wrist/colors",
+        "frame": 123,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_right_wrist/colors",
+        "frame": 123,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      }
+    ],
+    "policy_cameras": [
+      "cam_head",
+      "cam_left_wrist",
+      "cam_right_wrist"
+    ],
+    "excluded_camera": "cam_third_view",
+    "frames": 124,
+    "state_shape": [
+      124,
+      14
+    ],
+    "action_shape": [
+      124,
+      14
+    ],
+    "instructions": "[\"Grab the brown bottle with red label with an arm, grab the bottle with ridges near base next.\", \"Lift the smooth bottle with red lid in one hand and the plastic bottle in the other.\", \"Reach for the narrow-necked bottle, then grab the bottle with white printed label.\", \"Grasp the narrow-necked bottle and the smooth green bottle with both arms.\", \"Use each arm to grab the red-capped bottle and the bottle with ridges near base.\", \"Use separate arms to pick the dark drink bottle with logo and the handheld green bottle.\", \"Grab the dark drink bottle with logo first, then grab the green bottle with indented base second.\", \"Catch the hand-sized soda bottle in one hand and the bottle with narrow top too.\", \"Catch the bottle with white neck and red top first, then catch the smooth green plastic bottle.\", \"Take the long thin bottle, then use the other arm for the green bottle with indented base.\", \"Lift the plastic drink bottle and the smooth green plastic bottle simultaneously with both arms.\", \"Secure the long thin bottle in one hand, the green bottle with indented base in other.\", \"Hold the dark drink bottle with logo and the bottle with white printed label separately.\", \"Lift bottle the smooth bottle with red lid, then bottle the medium green bottle with capped neck.\", \"Lift the plastic drink bottle and the green bottle with indented base together with both hands.\", \"Grab the red-capped bottle and the medium-sized green bottle one by one.\", \"Grab the narrow-necked bottle with one hand, then reach for the bottle with white printed label.\", \"Hold the brown bottle with red label and the medium green bottle, one in each hand.\", \"Catch the brown bottle with red label with one arm, then grab the green bottle with indented base.\", \"Pick the bottle with white neck and red top first and then the smooth green plastic bottle.\", \"Pick the narrow-necked bottle in one arm and the handheld green bottle in the other.\", \"Catch the plastic drink bottle with one hand, catch the smooth green plastic bottle with the other.\", \"Use one arm for the long thin bottle and the other for the medium green bottle.\", \"Take the Coca-Cola bottle with one arm, hold the bottle with white printed label too.\", \"Pick the bottle with ridges on bottom with one hand, pick the bottle with narrow top next.\", \"Hold the smooth bottle with red lid in one hand, then hold the medium green bottle with capped neck in the other.\", \"Hold the smooth bottle with red lid in one hand and the medium green bottle in another.\", \"Pick the hand-sized soda bottle first, then pick the plastic bottle.\", \"Hold onto the bottle with white neck and red top and the handheld green bottle using both hands.\", \"Lift the bottle with ridges on bottom with one arm and the handheld green bottle with the other.\", \"Hold the bottle with white neck and red top and the medium green bottle with capped neck using both arms separately.\", \"Grasp the narrow-necked bottle and the medium green bottle at the same time.\", \"Handle the hand-sized soda bottle and the bottle with white printed label together without arm details.\", \"Catch the plastic drink bottle, then catch the bottle with narrow top.\", \"Grab and lift the hand-sized soda bottle, then lift the bottle with ridges near base next.\", \"Hold the bottle with white neck and red top and the plastic bottle using both arms.\", \"Hold the narrow-necked bottle in one hand, the green bottle with indented base in another.\", \"Pick the brown bottle with red label with one hand, the smooth green plastic bottle with another.\", \"Handle the plastic drink bottle, then handle the plastic bottle without arm specifics.\", \"Pick up the red-capped bottle and the handheld green bottle together.\", \"Catch the dark drink bottle with logo, then catch the plastic bottle after.\", \"Pick up the brown bottle with red label and the medium-sized green bottle using separate hands.\", \"Lift both the bottle with white neck and red top and the medium green bottle bottles.\", \"Secure the Coca-Cola bottle and the handheld green bottle using separate hands.\", \"Grab the smooth bottle with red lid with one arm, the smooth green plastic bottle with the other.\", \"Raise the red-capped bottle first, then grab the bottle with white printed label next.\", \"Use each arm to hold the plastic drink bottle and the handheld green bottle.\", \"Grab the bottles the long thin bottle and the green bottle with indented base.\", \"Catch the hand-sized soda bottle in one arm, the plastic bottle in the other.\", \"Lift the narrow-necked bottle in one arm and the bottle with narrow top in the other.\", \"Grab the red-capped bottle with an arm, grab the bottle with narrow top next.\", \"Lift the red-capped bottle in one hand and the smooth green bottle in the other.\", \"Reach for the red-capped bottle, then grab the bottle with rounded neck.\", \"Grasp the brown bottle with red label and the plastic bottle with both arms.\", \"Use each arm to grab the hand-sized soda bottle and the medium green bottle.\", \"Use separate arms to pick the brown bottle with red label and the bottle with white printed label.\", \"Grab the bottle with white neck and red top first, then grab the green bottle with indented base second.\", \"Catch the narrow-necked bottle in one hand and the bottle with ridges near base too.\", \"Catch the smooth bottle with red lid first, then catch the green bottle with indented base.\", \"Take the dark drink bottle with logo, then use the other arm for the smooth green plastic bottle.\", \"Lift the red-capped bottle and the medium green bottle simultaneously with both arms.\", \"Secure the bottle with ridges on bottom in one hand, the bottle with rounded neck in other.\", \"Hold the hand-sized soda bottle and the medium-sized green bottle separately.\", \"Lift bottle the smooth bottle with red lid, then bottle the smooth green plastic bottle.\", \"Lift the hand-sized soda bottle and the bottle with white printed label together with both hands.\", \"Grab the Coca-Cola bottle and the green bottle with indented base one by one.\", \"Grab the plastic drink bottle with one hand, then reach for the bottle with ridges near base.\", \"Hold the narrow-necked bottle and the smooth green plastic bottle, one in each hand.\", \"Catch the bottle with white neck and red top with one arm, then grab the bottle with rounded neck.\", \"Pick the medium dark brown bottle first and then the plastic bottle.\", \"Pick the brown bottle with red label in one arm and the bottle with rounded neck in the other.\", \"Catch the dark drink bottle with logo with one hand, catch the bottle with white printed label with the other.\", \"Use one arm for the red-capped bottle and the other for the smooth green plastic bottle.\", \"Take the dark drink bottle with logo with one arm, hold the smooth green bottle too.\", \"Pick the medium dark brown bottle with one hand, pick the bottle with rounded neck next.\", \"Hold the long thin bottle in one hand, then hold the plastic bottle in the other.\", \"Hold the plastic drink bottle in one hand and the bottle with ridges near base in another.\", \"Pick the bottle with ridges on bottom first, then pick the medium green bottle.\", \"Hold onto the hand-sized soda bottle and the bottle with ridges near base using both hands.\", \"Lift the red-capped bottle with one arm and the medium green bottle with capped neck with the other.\", \"Hold the narrow-necked bottle and the green bottle with indented base using both arms separately.\", \"Grasp the plastic drink bottle and the handheld green bottle at the same time.\", \"Handle the Coca-Cola bottle and the bottle with white printed label together without arm details.\", \"Catch the Coca-Cola bottle, then catch the medium green bottle.\", \"Grab and lift the bottle with white neck and red top, then lift the plastic bottle next.\", \"Hold the brown bottle with red label and the medium-sized green bottle using both arms.\", \"Hold the narrow-necked bottle in one hand, the green bottle with indented base in another.\", \"Pick the long thin bottle with one hand, the bottle with ridges near base with another.\", \"Handle the brown bottle with red label, then handle the medium green bottle with capped neck without arm specifics.\", \"Pick up the bottle with ridges on bottom and the smooth green bottle together.\", \"Catch the brown bottle with red label, then catch the smooth green bottle after.\", \"Pick up the narrow-necked bottle and the green bottle with indented base using separate hands.\", \"Lift both the bottle with white neck and red top and the bottle with ridges near base bottles.\", \"Secure the narrow-necked bottle and the bottle with rounded neck using separate hands.\", \"Grab the red-capped bottle with one arm, the smooth green bottle with the other.\", \"Raise the hand-sized soda bottle first, then grab the bottle with white printed label next.\", \"Use each arm to hold the Coca-Cola bottle and the bottle with narrow top.\", \"Grab the bottles the long thin bottle and the bottle with ridges near base.\", \"Catch the bottle with ridges on bottom in one arm, the handheld green bottle in the other.\", \"Lift the bottle with ridges on bottom in one arm and the medium green bottle in the other.\"]",
+    "frequency": 15
+  },
+  {
+    "task": "stack_bowls_two",
+    "revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "archive": {
+      "path": "dataset/stack_bowls_two/demo_clean.zip",
+      "size_bytes": 610959581,
+      "sha256": "afd9de1ac182f27e17d302f3f1624b5f303d404b089d7d32787d7ad848999095"
+    },
+    "archive_sha256_verified": false,
+    "verification": "HTTPS pinned revision, ZIP member CRC, extracted file SHA256",
+    "demonstrations": 50,
+    "archive_uncompressed_bytes": 971116967,
+    "sample_member": "stack_bowls_two/aloha_agilex/data/episode_0000000.hdf5",
+    "sample_bytes": 17627122,
+    "sample_crc32": 1780332072,
+    "sample_sha256": "4d45c0ef4c2e33d538898b053a144df03ff2d6e1b54fdf63d2aac1660acfcd49",
+    "datasets": [
+      {
+        "path": "action/left_arm_joint_states",
+        "shape": [
+          311,
+          6
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      {
+        "path": "action/left_ee_joint_states",
+        "shape": [
+          311,
+          1
+        ],
+        "dtype": "float32",
+        "minimum": 1.0,
+        "maximum": 1.0
+      },
+      {
+        "path": "action/left_ee_poses",
+        "shape": [
+          311,
+          7
+        ],
+        "dtype": "float32",
+        "minimum": -0.31380489468574524,
+        "maximum": 0.9420036673545837
+      },
+      {
+        "path": "action/right_arm_joint_states",
+        "shape": [
+          311,
+          6
+        ],
+        "dtype": "float32",
+        "minimum": -1.4621161222457886,
+        "maximum": 2.902776002883911
+      },
+      {
+        "path": "action/right_ee_joint_states",
+        "shape": [
+          311,
+          1
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      {
+        "path": "action/right_ee_poses",
+        "shape": [
+          311,
+          7
+        ],
+        "dtype": "float32",
+        "minimum": -0.5095767378807068,
+        "maximum": 1.038557529449463
+      },
+      {
+        "path": "additional_info/frequency",
+        "shape": [],
+        "dtype": "int32",
+        "minimum": 15.0,
+        "maximum": 15.0
+      },
+      {
+        "path": "data_format_version",
+        "shape": [],
+        "dtype": "object"
+      },
+      {
+        "path": "instructions",
+        "shape": [],
+        "dtype": "object"
+      },
+      {
+        "path": "state/left_arm_joint_states",
+        "shape": [
+          311,
+          6
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      {
+        "path": "state/left_ee_joint_states",
+        "shape": [
+          311,
+          1
+        ],
+        "dtype": "float32",
+        "minimum": 1.0,
+        "maximum": 1.0
+      },
+      {
+        "path": "state/left_ee_poses",
+        "shape": [
+          311,
+          7
+        ],
+        "dtype": "float32",
+        "minimum": -0.31380489468574524,
+        "maximum": 0.9420036673545837
+      },
+      {
+        "path": "state/right_arm_joint_states",
+        "shape": [
+          311,
+          6
+        ],
+        "dtype": "float32",
+        "minimum": -1.4621161222457886,
+        "maximum": 2.902776002883911
+      },
+      {
+        "path": "state/right_ee_joint_states",
+        "shape": [
+          311,
+          1
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      {
+        "path": "state/right_ee_poses",
+        "shape": [
+          311,
+          7
+        ],
+        "dtype": "float32",
+        "minimum": -0.5095767378807068,
+        "maximum": 1.0385141372680664
+      },
+      {
+        "path": "vision/cam_head/colors",
+        "shape": [
+          311
+        ],
+        "dtype": "|S16040"
+      },
+      {
+        "path": "vision/cam_head/extrinsics_matrix",
+        "shape": [
+          311,
+          4,
+          4
+        ],
+        "dtype": "float32",
+        "minimum": -0.6000000834465027,
+        "maximum": 1.350000023841858
+      },
+      {
+        "path": "vision/cam_head/intrinsic_matrix",
+        "shape": [
+          311,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 358.6421813964844
+      },
+      {
+        "path": "vision/cam_head/shape",
+        "shape": [
+          3
+        ],
+        "dtype": "int32",
+        "minimum": 3.0,
+        "maximum": 320.0
+      },
+      {
+        "path": "vision/cam_left_wrist/colors",
+        "shape": [
+          311
+        ],
+        "dtype": "|S6105"
+      },
+      {
+        "path": "vision/cam_left_wrist/extrinsics_matrix",
+        "shape": [
+          311,
+          4,
+          4
+        ],
+        "dtype": "float32",
+        "minimum": -0.9208818078041077,
+        "maximum": 1.0070040225982666
+      },
+      {
+        "path": "vision/cam_left_wrist/intrinsic_matrix",
+        "shape": [
+          311,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 358.6421813964844
+      },
+      {
+        "path": "vision/cam_left_wrist/shape",
+        "shape": [
+          3
+        ],
+        "dtype": "int32",
+        "minimum": 3.0,
+        "maximum": 320.0
+      },
+      {
+        "path": "vision/cam_right_wrist/colors",
+        "shape": [
+          311
+        ],
+        "dtype": "|S17309"
+      },
+      {
+        "path": "vision/cam_right_wrist/extrinsics_matrix",
+        "shape": [
+          311,
+          4,
+          4
+        ],
+        "dtype": "float32",
+        "minimum": -0.9210301041603088,
+        "maximum": 1.0251858234405518
+      },
+      {
+        "path": "vision/cam_right_wrist/intrinsic_matrix",
+        "shape": [
+          311,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 358.6421813964844
+      },
+      {
+        "path": "vision/cam_right_wrist/shape",
+        "shape": [
+          3
+        ],
+        "dtype": "int32",
+        "minimum": 3.0,
+        "maximum": 320.0
+      },
+      {
+        "path": "vision/cam_third_view/colors",
+        "shape": [
+          311
+        ],
+        "dtype": "|S16484"
+      },
+      {
+        "path": "vision/cam_third_view/extrinsics_matrix",
+        "shape": [
+          311,
+          4,
+          4
+        ],
+        "dtype": "float32",
+        "minimum": -0.995037317276001,
+        "maximum": 1.0
+      },
+      {
+        "path": "vision/cam_third_view/intrinsic_matrix",
+        "shape": [
+          311,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "minimum": 0.0,
+        "maximum": 358.6421813964844
+      },
+      {
+        "path": "vision/cam_third_view/shape",
+        "shape": [
+          3
+        ],
+        "dtype": "int32",
+        "minimum": 3.0,
+        "maximum": 320.0
+      }
+    ],
+    "decoded_frames": [
+      {
+        "camera": "vision/cam_head/colors",
+        "frame": 0,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_left_wrist/colors",
+        "frame": 0,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_right_wrist/colors",
+        "frame": 0,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_head/colors",
+        "frame": 155,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_left_wrist/colors",
+        "frame": 155,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_right_wrist/colors",
+        "frame": 155,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_head/colors",
+        "frame": 310,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_left_wrist/colors",
+        "frame": 310,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      },
+      {
+        "camera": "vision/cam_right_wrist/colors",
+        "frame": 310,
+        "shape": [
+          240,
+          320,
+          3
+        ]
+      }
+    ],
+    "policy_cameras": [
+      "cam_head",
+      "cam_left_wrist",
+      "cam_right_wrist"
+    ],
+    "excluded_camera": "cam_third_view",
+    "frames": 311,
+    "state_shape": [
+      311,
+      14
+    ],
+    "action_shape": [
+      311,
+      14
+    ],
+    "instructions": "[\"Take the ceramic bowl with earthy brown trim, place it, and stack the blue bowl on top.\", \"Use the arm to place the rounded bowl with light blue color, then stack the ceramic bowl with earthy brown trim on top.\", \"Grab the medium-sized bowl for holding food with the right arm, place it, and stack the glazed bowl with curved sides with the right arm.\", \"Pick the glazed bowl with curved sides, position the blue bowl, and place it over the glazed bowl with curved sides.\", \"the blue bowl with slightly rounded base goes at the bottom, the ceramic bowl rests above.\", \"Take the small bowl with brown edge, align the medium-sized bowl for holding food, and stack them.\", \"Grab the bowl with brown outer rim, set it down, then place the blue bowl over it.\", \"Position the rounded bowl with light blue color with the arm, then set the blue bowl above it.\", \"Lift the glazed bowl with curved sides, then stack it on the curved bowl light blue shade.\", \"Align the medium-sized bowl for holding food over the small bowl with brown edge, then complete the stack.\", \"Pick up the medium-sized bowl for holding food and set the small bowl with brown edge on it.\", \"Grab the ceramic bowl with earthy brown trim, then carefully place the ceramic bowl on top.\", \"Lift the small bowl with brown edge, grab the ceramic bowl with earthy brown trim, and set the ceramic bowl with earthy brown trim on the small bowl with brown edge.\", \"Grasp the dark inside bowl light blue outside, then use the arm to align and stack the medium-sized bowl for holding food.\", \"Stack the blue bowl carefully over the rounded bowl with light blue color.\", \"Pick up the blue bowl with slightly rounded base, grab the curved bowl light blue shade, and stack the curved bowl light blue shade on the blue bowl with slightly rounded base.\", \"Lift the blue bowl, put it on the table, and stack the blue bowl with slightly rounded base above.\", \"Place the glazed bowl with curved sides down, then set the ceramic bowl on top of the glazed bowl with curved sides.\", \"Grab the bowl with brown outer rim, position it, and place the blue bowl on top.\", \"Take the ceramic bowl, position it, then stack the curved bowl light blue shade directly above.\", \"Pick up the rounded bowl with light blue color, place it down, then position the bowl with brown outer rim on top.\", \"Lift the dark inside bowl light blue outside and position it neatly over the curved bowl light blue shade.\", \"Lift the medium-sized bowl for holding food using the right arm, set it down, and stack the rounded bowl with light blue color using the right arm.\", \"Lift the blue bowl with slightly rounded base, lay it down, and stack the blue bowl with slightly rounded base on top.\", \"Lift the curved bowl light blue shade, position the curved bowl light blue shade above it, and stack.\", \"Hold the bowl with shiny texture steady and slide the medium-sized bowl for holding food on.\", \"Position the bowl with brown outer rim and stack the rounded bowl with light blue color securely onto it.\", \"Position the medium-sized bowl for holding food carefully on the small bowl with brown edge.\", \"Align the medium-sized bowl for holding food and the bowl with shiny texture, then stack the bowl with shiny texture on the medium-sized bowl for holding food.\", \"Place the rounded bowl with light blue color down, then set the bowl with brown outer rim above it.\", \"Stack the small bowl with brown edge securely on top of the curved bowl light blue shade.\", \"Use the right arm for the ceramic bowl, place it, and stack the blue bowl with the right arm.\", \"Pick the glazed bowl with curved sides, then stack the dark inside bowl light blue outside on it.\", \"Position the blue bowl, lift the blue bowl, and place the blue bowl on the blue bowl.\", \"With the right arm, lift the ceramic bowl with earthy brown trim and stack the bowl with shiny texture using the right arm.\", \"Grab the blue bowl, lift it up, position the ceramic bowl, and stack them.\", \"Set down the rounded bowl with light blue color and drop the medium-sized bowl for holding food on top.\", \"Hold the blue bowl and stack the rounded bowl with light blue color neatly atop.\", \"Put the curved bowl light blue shade first, then bring the dark inside bowl light blue outside to stack above.\", \"Pick the dark inside bowl light blue outside, position on the table, and place the curved bowl light blue shade over it.\", \"Place the curved bowl light blue shade on the surface, then stack the bowl with brown outer rim above it.\", \"Place the blue bowl with slightly rounded base down and stack the ceramic bowl with earthy brown trim on top.\", \"Set the blue bowl over the curved bowl light blue shade to create the stack.\", \"Take the blue bowl, place the glazed bowl with curved sides above, and let go.\", \"Arrange the medium-sized bowl for holding food, lift the medium-sized bowl for holding food with the arm, and stack them.\", \"Pick up the dark inside bowl light blue outside using the right arm, then stack the small bowl with brown edge using the right arm.\", \"Grab the blue bowl, then stack the small bowl with brown edge on top.\", \"Lift the bowl with shiny texture, stack it precisely on top of the rounded bowl with light blue color.\", \"Set the rounded bowl with light blue color down, then add the bowl with shiny texture over it.\", \"Take the ceramic bowl, place it, and stack the blue bowl with slightly rounded base on top.\", \"Use the arm to place the ceramic bowl with earthy brown trim, then stack the glazed bowl with curved sides on top.\", \"Grab the rounded bowl with light blue color with the right arm, place it, and stack the medium-sized bowl for holding food with the right arm.\", \"Pick the small bowl with brown edge, position the medium-sized bowl for holding food, and place it over the small bowl with brown edge.\", \"the bowl with brown outer rim goes at the bottom, the small bowl with brown edge rests above.\", \"Take the blue bowl, align the rounded bowl with light blue color, and stack them.\", \"Grab the blue bowl with slightly rounded base, set it down, then place the curved bowl light blue shade over it.\", \"Position the bowl with brown outer rim with the arm, then set the ceramic bowl above it.\", \"Lift the blue bowl, then stack it on the small bowl with brown edge.\", \"Align the bowl with brown outer rim over the glazed bowl with curved sides, then complete the stack.\", \"Pick up the bowl with brown outer rim and set the small bowl with brown edge on it.\", \"Grab the small bowl with brown edge, then carefully place the curved bowl light blue shade on top.\", \"Lift the curved bowl light blue shade, grab the bowl with shiny texture, and set the bowl with shiny texture on the curved bowl light blue shade.\", \"Grasp the bowl with shiny texture, then use the arm to align and stack the blue bowl.\", \"Stack the medium-sized bowl for holding food carefully over the small bowl with brown edge.\", \"Pick up the bowl with shiny texture, grab the blue bowl, and stack the blue bowl on the bowl with shiny texture.\", \"Lift the ceramic bowl with earthy brown trim, put it on the table, and stack the bowl with shiny texture above.\", \"Place the dark inside bowl light blue outside down, then set the medium-sized bowl for holding food on top of the dark inside bowl light blue outside.\", \"Grab the ceramic bowl with earthy brown trim, position it, and place the ceramic bowl on top.\", \"Take the rounded bowl with light blue color, position it, then stack the rounded bowl with light blue color directly above.\", \"Pick up the ceramic bowl with earthy brown trim, place it down, then position the small bowl with brown edge on top.\", \"Lift the medium-sized bowl for holding food and position it neatly over the glazed bowl with curved sides.\", \"Lift the glazed bowl with curved sides using the right arm, set it down, and stack the dark inside bowl light blue outside using the right arm.\", \"Lift the ceramic bowl, lay it down, and stack the blue bowl with slightly rounded base on top.\", \"Lift the medium-sized bowl for holding food, position the curved bowl light blue shade above it, and stack.\", \"Hold the blue bowl with slightly rounded base steady and slide the glazed bowl with curved sides on.\", \"Position the bowl with shiny texture and stack the blue bowl securely onto it.\", \"Position the small bowl with brown edge carefully on the rounded bowl with light blue color.\", \"Align the ceramic bowl with earthy brown trim and the blue bowl, then stack the blue bowl on the ceramic bowl with earthy brown trim.\", \"Place the curved bowl light blue shade down, then set the rounded bowl with light blue color above it.\", \"Stack the dark inside bowl light blue outside securely on top of the dark inside bowl light blue outside.\", \"Use the right arm for the medium-sized bowl for holding food, place it, and stack the rounded bowl with light blue color with the right arm.\", \"Pick the dark inside bowl light blue outside, then stack the curved bowl light blue shade on it.\", \"Position the blue bowl, lift the glazed bowl with curved sides, and place the glazed bowl with curved sides on the blue bowl.\", \"With the right arm, lift the blue bowl and stack the blue bowl with slightly rounded base using the right arm.\", \"Grab the dark inside bowl light blue outside, lift it up, position the dark inside bowl light blue outside, and stack them.\", \"Set down the blue bowl and drop the bowl with brown outer rim on top.\", \"Hold the blue bowl with slightly rounded base and stack the small bowl with brown edge neatly atop.\", \"Put the glazed bowl with curved sides first, then bring the glazed bowl with curved sides to stack above.\", \"Pick the bowl with brown outer rim, position on the table, and place the ceramic bowl with earthy brown trim over it.\", \"Place the ceramic bowl on the surface, then stack the blue bowl with slightly rounded base above it.\", \"Place the rounded bowl with light blue color down and stack the blue bowl on top.\", \"Set the medium-sized bowl for holding food over the bowl with shiny texture to create the stack.\", \"Take the small bowl with brown edge, place the small bowl with brown edge above, and let go.\", \"Arrange the ceramic bowl with earthy brown trim, lift the small bowl with brown edge with the arm, and stack them.\", \"Pick up the ceramic bowl using the right arm, then stack the glazed bowl with curved sides using the right arm.\", \"Grab the small bowl with brown edge, then stack the small bowl with brown edge on top.\", \"Lift the medium-sized bowl for holding food, stack it precisely on top of the dark inside bowl light blue outside.\", \"Set the ceramic bowl with earthy brown trim down, then add the blue bowl with slightly rounded base over it.\", \"Take the bowl with brown outer rim, place it, and stack the bowl with shiny texture on top.\", \"Use the arm to place the bowl with shiny texture, then stack the rounded bowl with light blue color on top.\"]",
+    "frequency": 15
+  }
+]

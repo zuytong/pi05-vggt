@@ -13,3 +13,10 @@
 learning/comparison_results/** -text
 learning/comparison_results/export-manifest.json text eol=lf
 results/repeated_baselines/** -text
+results/robotwin/** -text
+results/long/bcd_training_seeds/** -text
+results/long/position/** -text
+results/long/train43_bd/** -text
+results/long/train43_c/** -text
+results/long/video_diagnosis/** -text
+robotwin/evidence/** -text

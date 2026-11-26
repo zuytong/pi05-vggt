@@ -1,0 +1,578 @@
+[
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "B42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 300,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300013.mp4",
+    "source_sha256": "cccd628e0957feb16db1a29f8763045512530ce37c3272c908c234afd5168253"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "B42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 440,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300013.mp4",
+    "source_sha256": "cccd628e0957feb16db1a29f8763045512530ce37c3272c908c234afd5168253"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "B42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 480,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300013.mp4",
+    "source_sha256": "cccd628e0957feb16db1a29f8763045512530ce37c3272c908c234afd5168253"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "B42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 1200,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300013.mp4",
+    "source_sha256": "cccd628e0957feb16db1a29f8763045512530ce37c3272c908c234afd5168253"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "C42 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 300,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300013.mp4",
+    "source_sha256": "fd8490ea0455ce4b235306bb1213d3709d166cabec6f1922cef218b29be90058"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "C42 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 440,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300013.mp4",
+    "source_sha256": "fd8490ea0455ce4b235306bb1213d3709d166cabec6f1922cef218b29be90058"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "C42 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 468,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300013.mp4",
+    "source_sha256": "fd8490ea0455ce4b235306bb1213d3709d166cabec6f1922cef218b29be90058"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "C42 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 468,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300013.mp4",
+    "source_sha256": "fd8490ea0455ce4b235306bb1213d3709d166cabec6f1922cef218b29be90058"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "B43",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 300,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300013.mp4",
+    "source_sha256": "d42923854ff36920d511b9c7b68e8286f3da06409616d6ed6a10f4b490b11c25"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "B43",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 440,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300013.mp4",
+    "source_sha256": "d42923854ff36920d511b9c7b68e8286f3da06409616d6ed6a10f4b490b11c25"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "B43",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 480,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300013.mp4",
+    "source_sha256": "d42923854ff36920d511b9c7b68e8286f3da06409616d6ed6a10f4b490b11c25"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "B43",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 1200,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300013.mp4",
+    "source_sha256": "d42923854ff36920d511b9c7b68e8286f3da06409616d6ed6a10f4b490b11c25"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "C43 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 300,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300013.mp4",
+    "source_sha256": "3a8bb9ed52c4735c59761113648b3ec2914f587e60b367302a9a4add0af47477"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "C43 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 440,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300013.mp4",
+    "source_sha256": "3a8bb9ed52c4735c59761113648b3ec2914f587e60b367302a9a4add0af47477"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "C43 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 480,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300013.mp4",
+    "source_sha256": "3a8bb9ed52c4735c59761113648b3ec2914f587e60b367302a9a4add0af47477"
+  },
+  {
+    "sheet": "stack_gain42_300013.png",
+    "condition": "C43 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300013,
+    "pre_action": 1200,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300013.mp4",
+    "source_sha256": "3a8bb9ed52c4735c59761113648b3ec2914f587e60b367302a9a4add0af47477"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "B42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 300,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300028.mp4",
+    "source_sha256": "3a111ff7141f1e78ecc1c78073a946013fb2c731355d61ea045bc063550cc5ad"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "B42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 440,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300028.mp4",
+    "source_sha256": "3a111ff7141f1e78ecc1c78073a946013fb2c731355d61ea045bc063550cc5ad"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "B42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 465,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300028.mp4",
+    "source_sha256": "3a111ff7141f1e78ecc1c78073a946013fb2c731355d61ea045bc063550cc5ad"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "B42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 465,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300028.mp4",
+    "source_sha256": "3a111ff7141f1e78ecc1c78073a946013fb2c731355d61ea045bc063550cc5ad"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "C42 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 300,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300028.mp4",
+    "source_sha256": "84f775f2d0376cb2da69c39719ab25eb394a72b63d4cfb748a0ea89190ad0034"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "C42 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 440,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300028.mp4",
+    "source_sha256": "84f775f2d0376cb2da69c39719ab25eb394a72b63d4cfb748a0ea89190ad0034"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "C42 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 480,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300028.mp4",
+    "source_sha256": "84f775f2d0376cb2da69c39719ab25eb394a72b63d4cfb748a0ea89190ad0034"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "C42 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 1200,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300028.mp4",
+    "source_sha256": "84f775f2d0376cb2da69c39719ab25eb394a72b63d4cfb748a0ea89190ad0034"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "B43",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 300,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300028.mp4",
+    "source_sha256": "ae3a2a522fbabc319b90a69197ea4d0a8d85748197bdcc4d32ac35b694097aa2"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "B43",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 440,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300028.mp4",
+    "source_sha256": "ae3a2a522fbabc319b90a69197ea4d0a8d85748197bdcc4d32ac35b694097aa2"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "B43",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 480,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300028.mp4",
+    "source_sha256": "ae3a2a522fbabc319b90a69197ea4d0a8d85748197bdcc4d32ac35b694097aa2"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "B43",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 1200,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300028.mp4",
+    "source_sha256": "ae3a2a522fbabc319b90a69197ea4d0a8d85748197bdcc4d32ac35b694097aa2"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "C43 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 300,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300028.mp4",
+    "source_sha256": "7971f67f9d425ccbc78fb6452d85cae8b149772aa9fda993a10bc2d60550ae6a"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "C43 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 440,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300028.mp4",
+    "source_sha256": "7971f67f9d425ccbc78fb6452d85cae8b149772aa9fda993a10bc2d60550ae6a"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "C43 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 480,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300028.mp4",
+    "source_sha256": "7971f67f9d425ccbc78fb6452d85cae8b149772aa9fda993a10bc2d60550ae6a"
+  },
+  {
+    "sheet": "stack_loss42_300028.png",
+    "condition": "C43 .01",
+    "task": "stack_blocks_three",
+    "environment_seed": 300028,
+    "pre_action": 1200,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300028.mp4",
+    "source_sha256": "7971f67f9d425ccbc78fb6452d85cae8b149772aa9fda993a10bc2d60550ae6a"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 250,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300011.mp4",
+    "source_sha256": "44bc75b68aab41a79db390d27bf85f451565fbe8fd138094ac33be36fbeecd5f"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 400,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300011.mp4",
+    "source_sha256": "44bc75b68aab41a79db390d27bf85f451565fbe8fd138094ac33be36fbeecd5f"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 550,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300011.mp4",
+    "source_sha256": "44bc75b68aab41a79db390d27bf85f451565fbe8fd138094ac33be36fbeecd5f"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 1200,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300011.mp4",
+    "source_sha256": "44bc75b68aab41a79db390d27bf85f451565fbe8fd138094ac33be36fbeecd5f"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "C42 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 250,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300011.mp4",
+    "source_sha256": "b3b5f7669df1f69783998ed1f52e9773792caf94571ce9f33a68a462904649d1"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "C42 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 400,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300011.mp4",
+    "source_sha256": "b3b5f7669df1f69783998ed1f52e9773792caf94571ce9f33a68a462904649d1"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "C42 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 550,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300011.mp4",
+    "source_sha256": "b3b5f7669df1f69783998ed1f52e9773792caf94571ce9f33a68a462904649d1"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "C42 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 860,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300011.mp4",
+    "source_sha256": "b3b5f7669df1f69783998ed1f52e9773792caf94571ce9f33a68a462904649d1"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 250,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300011.mp4",
+    "source_sha256": "25ef136baecf2ae0d25d40af89627468a767efa7e31d92dba1ca451b99a83b73"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 400,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300011.mp4",
+    "source_sha256": "25ef136baecf2ae0d25d40af89627468a767efa7e31d92dba1ca451b99a83b73"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 550,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300011.mp4",
+    "source_sha256": "25ef136baecf2ae0d25d40af89627468a767efa7e31d92dba1ca451b99a83b73"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 770,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300011.mp4",
+    "source_sha256": "25ef136baecf2ae0d25d40af89627468a767efa7e31d92dba1ca451b99a83b73"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "C43 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 250,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300011.mp4",
+    "source_sha256": "82991d04cbf215161848ccd749a86d33ef02f9b4fd24246240d384a7be3457ce"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "C43 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 400,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300011.mp4",
+    "source_sha256": "82991d04cbf215161848ccd749a86d33ef02f9b4fd24246240d384a7be3457ce"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "C43 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 550,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300011.mp4",
+    "source_sha256": "82991d04cbf215161848ccd749a86d33ef02f9b4fd24246240d384a7be3457ce"
+  },
+  {
+    "sheet": "ranking_opposite_300011.png",
+    "condition": "C43 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300011,
+    "pre_action": 1200,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300011.mp4",
+    "source_sha256": "82991d04cbf215161848ccd749a86d33ef02f9b4fd24246240d384a7be3457ce"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 250,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300015.mp4",
+    "source_sha256": "dcce8e5d313abfbcf2556b89ec7e9c1bfcda5750732a1996b5d7f129a7eb07e7"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 400,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300015.mp4",
+    "source_sha256": "dcce8e5d313abfbcf2556b89ec7e9c1bfcda5750732a1996b5d7f129a7eb07e7"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 550,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300015.mp4",
+    "source_sha256": "dcce8e5d313abfbcf2556b89ec7e9c1bfcda5750732a1996b5d7f129a7eb07e7"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 566,
+    "source_video": "spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300015.mp4",
+    "source_sha256": "dcce8e5d313abfbcf2556b89ec7e9c1bfcda5750732a1996b5d7f129a7eb07e7"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "C42 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 250,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300015.mp4",
+    "source_sha256": "dc85f99e609868390c2324e335850d65d4708124f813f2f6100483d7e08c35c9"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "C42 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 400,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300015.mp4",
+    "source_sha256": "dc85f99e609868390c2324e335850d65d4708124f813f2f6100483d7e08c35c9"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "C42 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 550,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300015.mp4",
+    "source_sha256": "dc85f99e609868390c2324e335850d65d4708124f813f2f6100483d7e08c35c9"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "C42 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 1200,
+    "source_video": "spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300015.mp4",
+    "source_sha256": "dc85f99e609868390c2324e335850d65d4708124f813f2f6100483d7e08c35c9"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 250,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300015.mp4",
+    "source_sha256": "3b217e32cb80018edc818d72ccd7674b8da6159f9a1be3457ebacec8f2d0a652"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 400,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300015.mp4",
+    "source_sha256": "3b217e32cb80018edc818d72ccd7674b8da6159f9a1be3457ebacec8f2d0a652"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 550,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300015.mp4",
+    "source_sha256": "3b217e32cb80018edc818d72ccd7674b8da6159f9a1be3457ebacec8f2d0a652"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 1200,
+    "source_video": "spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300015.mp4",
+    "source_sha256": "3b217e32cb80018edc818d72ccd7674b8da6159f9a1be3457ebacec8f2d0a652"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "C43 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 250,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300015.mp4",
+    "source_sha256": "a488c2da31b6d161afa0ff825dd7edcc7cf7bcb57485833b35d8b03d96ed254a"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "C43 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 400,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300015.mp4",
+    "source_sha256": "a488c2da31b6d161afa0ff825dd7edcc7cf7bcb57485833b35d8b03d96ed254a"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "C43 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 550,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300015.mp4",
+    "source_sha256": "a488c2da31b6d161afa0ff825dd7edcc7cf7bcb57485833b35d8b03d96ed254a"
+  },
+  {
+    "sheet": "ranking_loss42_300015.png",
+    "condition": "C43 .01",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300015,
+    "pre_action": 1200,
+    "source_video": "spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300015.mp4",
+    "source_sha256": "a488c2da31b6d161afa0ff825dd7edcc7cf7bcb57485833b35d8b03d96ed254a"
+  }
+]

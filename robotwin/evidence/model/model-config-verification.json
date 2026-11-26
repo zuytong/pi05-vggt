@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "samples_verified": 120,
+  "action_roundtrip_max_abs_difference": 1.1920928999487046e-07,
+  "quantile_normalization": true,
+  "core_model_files_identical": {
+    "models/pi0.py": "24b32d7c6ed5e409459afa8ca5af96a4dae09c2dcdf48e828907e411f4f12342",
+    "models/gemma.py": "7e42ada4ae7e9995f0ef3e33a0c224758323c2015e2d9d72ec15726a8a001d2a",
+    "models/siglip.py": "14b4df0be280d5769fb0dc31a40cde27525dbb1980cc998c28475d62fa3cad32",
+    "models/tokenizer.py": "965be8b3c393a6811875bbc32da9e01a5d01cc2f87802de801cf7293e049748c"
+  },
+  "model_spec": {
+    "checkpoint": "/data/pi_robotwin_vggt/checkpoints/29999",
+    "step": 29999,
+    "asset_id": "RoboTwin_lerobot_v30",
+    "adapt_to_pi": false,
+    "use_delta_joint_actions": true,
+    "action_horizon": 50,
+    "normalization_sha256": "473106fbe03310541a089a43495ecf29810a4d5e3111894d4b1c504f7639d3ac",
+    "archive_sha256": "957b07d4319746c70ed5173c2b0ae11b96872410d139931de603d9b4c974ee1c"
+  }
+}

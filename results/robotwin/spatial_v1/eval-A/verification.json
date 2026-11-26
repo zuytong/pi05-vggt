@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "episodes": 20,
+  "successes": 15,
+  "by_task": {
+    "stack_blocks_three": {
+      "successes": 8,
+      "episodes": 10
+    },
+    "blocks_ranking_size": {
+      "successes": 7,
+      "episodes": 10
+    }
+  },
+  "case_catalog_sha256": "0d6d9e2c8458bb278e3cc340ddd5d8544672395339ffc1481c0ef1c5f9294cc9",
+  "seconds": 2121.1477255749924,
+  "resumed": false,
+  "current_invocation_seconds": 2125.225115114001
+}

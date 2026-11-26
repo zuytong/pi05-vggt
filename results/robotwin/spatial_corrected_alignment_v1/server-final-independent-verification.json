@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-26T00:08:28.618806+08:00",
+  "exit_code": 0,
+  "independently_recomputed_comparison_matches": true,
+  "new_episodes": 200,
+  "new_videos_probed": 200,
+  "new_state_traces_audited": 200,
+  "technical_errors": 0,
+  "training": [
+    {
+      "seed": 42,
+      "updates": 500,
+      "checkpoint_sha256": "4915d7952a3cbbe197bdc7788b4baaeebd864a882a7be72285163742f2a820a0"
+    },
+    {
+      "seed": 43,
+      "updates": 500,
+      "checkpoint_sha256": "59e57ab2002921d413fbca039c3961515bf8d0ab829edd04e0e23b40df0e283f"
+    }
+  ],
+  "locked_inputs_verified": 380,
+  "corrected_teacher_targets_rehashed": 240,
+  "GPU_compute_processes": ""
+}

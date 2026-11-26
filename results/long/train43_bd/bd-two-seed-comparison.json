@@ -1,0 +1,648 @@
+{
+  "training_seed": 43,
+  "episodes_per_group": 1000,
+  "unique_initial_states": 500,
+  "by_policy_seed": {
+    "0": {
+      "episodes": 500,
+      "B_successes": 473,
+      "D_successes": 474,
+      "B_to_D_improvement": 18,
+      "B_to_D_regression": 17,
+      "delta_pp": 0.2,
+      "paired_bootstrap_95_pp": [
+        -2.2,
+        2.6
+      ],
+      "tasks": {
+        "0": {
+          "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+          "episodes": 50,
+          "B_successes": 47,
+          "D_successes": 49,
+          "B_to_D_improvement": 2,
+          "B_to_D_regression": 0,
+          "delta_pp": 4.0
+        },
+        "1": {
+          "prompt": "put both the cream cheese box and the butter in the basket",
+          "episodes": 50,
+          "B_successes": 50,
+          "D_successes": 50,
+          "B_to_D_improvement": 0,
+          "B_to_D_regression": 0,
+          "delta_pp": 0.0
+        },
+        "2": {
+          "prompt": "turn on the stove and put the moka pot on it",
+          "episodes": 50,
+          "B_successes": 50,
+          "D_successes": 50,
+          "B_to_D_improvement": 0,
+          "B_to_D_regression": 0,
+          "delta_pp": 0.0
+        },
+        "3": {
+          "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+          "episodes": 50,
+          "B_successes": 50,
+          "D_successes": 46,
+          "B_to_D_improvement": 0,
+          "B_to_D_regression": 4,
+          "delta_pp": -8.0
+        },
+        "4": {
+          "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "episodes": 50,
+          "B_successes": 49,
+          "D_successes": 47,
+          "B_to_D_improvement": 1,
+          "B_to_D_regression": 3,
+          "delta_pp": -4.0
+        },
+        "5": {
+          "prompt": "pick up the book and place it in the back compartment of the caddy",
+          "episodes": 50,
+          "B_successes": 50,
+          "D_successes": 49,
+          "B_to_D_improvement": 0,
+          "B_to_D_regression": 1,
+          "delta_pp": -2.0
+        },
+        "6": {
+          "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+          "episodes": 50,
+          "B_successes": 47,
+          "D_successes": 48,
+          "B_to_D_improvement": 3,
+          "B_to_D_regression": 2,
+          "delta_pp": 2.0
+        },
+        "7": {
+          "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+          "episodes": 50,
+          "B_successes": 49,
+          "D_successes": 48,
+          "B_to_D_improvement": 0,
+          "B_to_D_regression": 1,
+          "delta_pp": -2.0
+        },
+        "8": {
+          "prompt": "put both moka pots on the stove",
+          "episodes": 50,
+          "B_successes": 35,
+          "D_successes": 39,
+          "B_to_D_improvement": 8,
+          "B_to_D_regression": 4,
+          "delta_pp": 8.0
+        },
+        "9": {
+          "prompt": "put the yellow and white mug in the microwave and close it",
+          "episodes": 50,
+          "B_successes": 46,
+          "D_successes": 48,
+          "B_to_D_improvement": 4,
+          "B_to_D_regression": 2,
+          "delta_pp": 4.0
+        }
+      },
+      "flips": [
+        {
+          "task_id": 0,
+          "initial_state": 18,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 0,
+          "initial_state": 39,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 3,
+          "initial_state": 23,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 3,
+          "initial_state": 36,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 3,
+          "initial_state": 42,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 3,
+          "initial_state": 48,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 4,
+          "initial_state": 6,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 4,
+          "initial_state": 16,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 4,
+          "initial_state": 26,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 4,
+          "initial_state": 31,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 5,
+          "initial_state": 18,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 6,
+          "initial_state": 10,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 6,
+          "initial_state": 26,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 6,
+          "initial_state": 27,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 6,
+          "initial_state": 30,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 6,
+          "initial_state": 38,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 7,
+          "initial_state": 41,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 8,
+          "initial_state": 3,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 8,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 9,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 12,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 16,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 17,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 20,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 8,
+          "initial_state": 26,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 31,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 8,
+          "initial_state": 41,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 44,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 8,
+          "initial_state": 48,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 9,
+          "initial_state": 11,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 25,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 27,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 30,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 9,
+          "initial_state": 37,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 45,
+          "B": true,
+          "D": false
+        }
+      ]
+    },
+    "1": {
+      "episodes": 500,
+      "B_successes": 474,
+      "D_successes": 469,
+      "B_to_D_improvement": 15,
+      "B_to_D_regression": 20,
+      "delta_pp": -1.0,
+      "paired_bootstrap_95_pp": [
+        -3.4,
+        1.2
+      ],
+      "tasks": {
+        "0": {
+          "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+          "episodes": 50,
+          "B_successes": 48,
+          "D_successes": 47,
+          "B_to_D_improvement": 1,
+          "B_to_D_regression": 2,
+          "delta_pp": -2.0
+        },
+        "1": {
+          "prompt": "put both the cream cheese box and the butter in the basket",
+          "episodes": 50,
+          "B_successes": 50,
+          "D_successes": 50,
+          "B_to_D_improvement": 0,
+          "B_to_D_regression": 0,
+          "delta_pp": 0.0
+        },
+        "2": {
+          "prompt": "turn on the stove and put the moka pot on it",
+          "episodes": 50,
+          "B_successes": 50,
+          "D_successes": 48,
+          "B_to_D_improvement": 0,
+          "B_to_D_regression": 2,
+          "delta_pp": -4.0
+        },
+        "3": {
+          "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+          "episodes": 50,
+          "B_successes": 50,
+          "D_successes": 49,
+          "B_to_D_improvement": 0,
+          "B_to_D_regression": 1,
+          "delta_pp": -2.0
+        },
+        "4": {
+          "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "episodes": 50,
+          "B_successes": 48,
+          "D_successes": 47,
+          "B_to_D_improvement": 2,
+          "B_to_D_regression": 3,
+          "delta_pp": -2.0
+        },
+        "5": {
+          "prompt": "pick up the book and place it in the back compartment of the caddy",
+          "episodes": 50,
+          "B_successes": 49,
+          "D_successes": 49,
+          "B_to_D_improvement": 1,
+          "B_to_D_regression": 1,
+          "delta_pp": 0.0
+        },
+        "6": {
+          "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+          "episodes": 50,
+          "B_successes": 46,
+          "D_successes": 46,
+          "B_to_D_improvement": 3,
+          "B_to_D_regression": 3,
+          "delta_pp": 0.0
+        },
+        "7": {
+          "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+          "episodes": 50,
+          "B_successes": 49,
+          "D_successes": 50,
+          "B_to_D_improvement": 1,
+          "B_to_D_regression": 0,
+          "delta_pp": 2.0
+        },
+        "8": {
+          "prompt": "put both moka pots on the stove",
+          "episodes": 50,
+          "B_successes": 36,
+          "D_successes": 37,
+          "B_to_D_improvement": 5,
+          "B_to_D_regression": 4,
+          "delta_pp": 2.0
+        },
+        "9": {
+          "prompt": "put the yellow and white mug in the microwave and close it",
+          "episodes": 50,
+          "B_successes": 48,
+          "D_successes": 46,
+          "B_to_D_improvement": 2,
+          "B_to_D_regression": 4,
+          "delta_pp": -4.0
+        }
+      },
+      "flips": [
+        {
+          "task_id": 0,
+          "initial_state": 39,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 0,
+          "initial_state": 40,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 0,
+          "initial_state": 49,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 2,
+          "initial_state": 35,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 2,
+          "initial_state": 48,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 3,
+          "initial_state": 36,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 4,
+          "initial_state": 31,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 4,
+          "initial_state": 42,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 4,
+          "initial_state": 44,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 4,
+          "initial_state": 45,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 4,
+          "initial_state": 47,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 5,
+          "initial_state": 5,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 5,
+          "initial_state": 32,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 6,
+          "initial_state": 3,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 6,
+          "initial_state": 12,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 6,
+          "initial_state": 23,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 6,
+          "initial_state": 33,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 6,
+          "initial_state": 36,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 6,
+          "initial_state": 37,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 7,
+          "initial_state": 31,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 8,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 14,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 15,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 8,
+          "initial_state": 21,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 29,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 8,
+          "initial_state": 43,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 8,
+          "initial_state": 44,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 8,
+          "initial_state": 45,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 8,
+          "initial_state": 49,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 11,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 9,
+          "initial_state": 18,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 9,
+          "initial_state": 23,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 9,
+          "initial_state": 30,
+          "B": true,
+          "D": false
+        },
+        {
+          "task_id": 9,
+          "initial_state": 34,
+          "B": false,
+          "D": true
+        },
+        {
+          "task_id": 9,
+          "initial_state": 37,
+          "B": false,
+          "D": true
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "B_successes": 947,
+    "D_successes": 943,
+    "delta_pp": -0.4,
+    "initial_state_bootstrap_95_pp": [
+      -2.2,
+      1.4
+    ]
+  }
+}

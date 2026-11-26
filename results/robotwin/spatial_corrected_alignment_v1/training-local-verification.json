@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-25T17:36:48.350921+08:00",
+  "archive_sha256": "906b4da0db449a3194701aae46f3d02f06f6d8340c9bd9597b05fe0177a510ee",
+  "archive_files_verified": 11,
+  "checkpoints_hash_verified": 2,
+  "large_checkpoints_kept_only_in_backup_archive": true,
+  "files": [
+    {
+      "file": "seed42/training-controls.json",
+      "sha256": "edacb078869141a6f4c110a12d16139bcc5ad807f06e77102952d01541f1d48e",
+      "bytes": 226,
+      "extracted_to_project": true
+    },
+    {
+      "file": "seed42/train-C/adapters_0500.npz",
+      "sha256": "4915d7952a3cbbe197bdc7788b4baaeebd864a882a7be72285163742f2a820a0",
+      "bytes": 359638694,
+      "extracted_to_project": false
+    },
+    {
+      "file": "seed42/train-C/verification.json",
+      "sha256": "c39fa828550f5e9643ecc4b17b4de6679277455066628d704fd25796b651c0b8",
+      "bytes": 1131,
+      "extracted_to_project": true
+    },
+    {
+      "file": "seed42/train-C/updates.jsonl",
+      "sha256": "09b9e4c52f9c32188700d8906d868a3420a301ca0a5a39624c17e762c8d4b62b",
+      "bytes": 154517,
+      "extracted_to_project": true
+    },
+    {
+      "file": "logs/train-42.log",
+      "sha256": "c72e29903c43858edd2ec5ea4d5b510618086bfc93ee6982b54e00583bd17a69",
+      "bytes": 155280,
+      "extracted_to_project": true
+    },
+    {
+      "file": "seed43/training-controls.json",
+      "sha256": "ce34f1aee0e362ffb38ac7199fe067c9cf9357127325bfe851b133754491c5f7",
+      "bytes": 226,
+      "extracted_to_project": true
+    },
+    {
+      "file": "seed43/train-C/adapters_0500.npz",
+      "sha256": "59e57ab2002921d413fbca039c3961515bf8d0ab829edd04e0e23b40df0e283f",
+      "bytes": 359638694,
+      "extracted_to_project": false
+    },
+    {
+      "file": "seed43/train-C/verification.json",
+      "sha256": "e326a638a1b1ac86e0b7544dc4fefffd7a6c418ea15576d9d299b96c2f607872",
+      "bytes": 1131,
+      "extracted_to_project": true
+    },
+    {
+      "file": "seed43/train-C/updates.jsonl",
+      "sha256": "92be052f519a7adee634ca167818d896ef2c2700ab2dcc16c770fea9edcd2797",
+      "bytes": 154445,
+      "extracted_to_project": true
+    },
+    {
+      "file": "logs/train-43.log",
+      "sha256": "55962b93bcd30984f9573ae40e6292056c9c1cb8384879067bdb4007c62069ac",
+      "bytes": 155208,
+      "extracted_to_project": true
+    },
+    {
+      "file": "audit/checkpoint-finite-controls.json",
+      "sha256": "1abe6cfbf9b83bccbb8f9852f6b37ffb5b828779bf09cf03bbfe03190c75cf66",
+      "bytes": 469,
+      "extracted_to_project": true
+    }
+  ]
+}

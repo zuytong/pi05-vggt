@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "conditions": {
+    "42": {
+      "B": {
+        "action_loss": 0.000635368068014941,
+        "samples": 40,
+        "by_task": {
+          "stack_blocks_three": 0.0006836815509814187,
+          "blocks_ranking_size": 0.0005870545850484632
+        },
+        "checkpoint_sha256": "7774e578335c5906cbc971e9e8adae2d8ee0376d54ed1708acbc5b25c9ce3aa4"
+      },
+      "C_0_1": {
+        "action_loss": 0.000898596970091603,
+        "samples": 40,
+        "by_task": {
+          "stack_blocks_three": 0.0009225040914316196,
+          "blocks_ranking_size": 0.0008746898487515864
+        },
+        "checkpoint_sha256": "895f01d9c5a1501e2286c563c906b91392e31b00d29428d76172e449f9c6099d"
+      },
+      "C_0_01": {
+        "action_loss": 0.0006673650941593223,
+        "samples": 40,
+        "by_task": {
+          "stack_blocks_three": 0.000722205391866737,
+          "blocks_ranking_size": 0.0006125247964519076
+        },
+        "checkpoint_sha256": "0ae6b1d7b16ee836f273c74a706cadd1c900883f3d367c2246bdf90ddd0e87b4"
+      }
+    },
+    "43": {
+      "B": {
+        "action_loss": 0.0004892842271146947,
+        "samples": 40,
+        "by_task": {
+          "stack_blocks_three": 0.0004363116790045751,
+          "blocks_ranking_size": 0.0005422567752248142
+        },
+        "checkpoint_sha256": "f3e8a886aa026e6ecebc005d6f4f431a988af256eb23dc167b2aca84f2b84e3c"
+      },
+      "C_0_1": {
+        "action_loss": 0.0009465583651035558,
+        "samples": 40,
+        "by_task": {
+          "stack_blocks_three": 0.0009262451894755941,
+          "blocks_ranking_size": 0.0009668715407315176
+        },
+        "checkpoint_sha256": "8d77c671e20f785b3f5a9ca3c18704f663969a60c5369244a0f2e1990b94182a"
+      },
+      "C_0_01": {
+        "action_loss": 0.0005044809263381467,
+        "samples": 40,
+        "by_task": {
+          "stack_blocks_three": 0.0004691684673161944,
+          "blocks_ranking_size": 0.0005397933853600989
+        },
+        "checkpoint_sha256": "3c13096db32a0b1e8c3c1cf80a7ab8bcdeb93e11ca5d01d0dadc8d0f1c0326a9"
+      }
+    }
+  },
+  "source": "One compiled captured-visual graph with the same validation RNG and inputs for all six checkpoints",
+  "lower_weight_improves_both_C_references": true,
+  "lower_weight_within_ten_percent_of_B_both_seeds": true,
+  "candidate_for_fresh_case_rollout_review": true,
+  "new_rollout_episodes": 0,
+  "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+  "frozen_unchanged": true,
+  "scope": "Offline validation does not establish closed-loop success gains"
+}

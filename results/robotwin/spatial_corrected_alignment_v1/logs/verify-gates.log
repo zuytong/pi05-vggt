@@ -1,0 +1,1 @@
+{"passed": true, "checks": ["raw-controls.json", "preprocessing-controls.json", "cache-guard-controls.json", "gpu-controls-seed42.json", "gpu-controls-seed43.json"], "reviewed_before_training": true, "only_learning_change": "Teacher interpolation align_corners=True to False", "alignment_weight": 0.01}

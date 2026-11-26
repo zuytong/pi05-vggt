@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-25T15:29:05.865883+08:00",
+  "scope": "Analysis code verified against eighty earlier real episodes; not the pending full result",
+  "observed_prior_episodes": 80,
+  "observed_prior_unique_states": 20,
+  "aggregate": {
+    "episodes_per_method": 40,
+    "unique_initial_states": 20,
+    "successes": {
+      "B": 26,
+      "C_0_01": 27
+    },
+    "success_rate_percent": {
+      "B": 65.0,
+      "C_0_01": 67.5
+    },
+    "mean_C_minus_B_pp": 2.5,
+    "paired_case_bootstrap_95_percent_interval_pp": [
+      -10.0,
+      15.0
+    ],
+    "gains_in_both_training_seeds": [
+      [
+        "blocks_ranking_size",
+        300006
+      ]
+    ],
+    "losses_in_both_training_seeds": [],
+    "opposite_changes_across_training_seeds": [
+      [
+        "blocks_ranking_size",
+        300004
+      ]
+    ],
+    "scope": "Task-stratified paired-case uncertainty conditional on the two observed checkpoints per method"
+  }
+}

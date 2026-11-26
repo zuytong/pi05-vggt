@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "scope": "Historical seed42 fixtures only, not C43 outcomes",
+  "all_three_comparisons_match_saved_analysis": true,
+  "mismatched_episode_seed_rejected": true,
+  "migration_smoke_success_and_seeds_match": true,
+  "migration_smoke_steps": {
+    "B": {
+      "original": 211,
+      "restored": 211
+    },
+    "D": {
+      "original": 214,
+      "restored": 211
+    }
+  },
+  "cross_instance_reference_selected_by_user": true
+}

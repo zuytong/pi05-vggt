@@ -1,0 +1,1374 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-24T02:02:22.929215+08:00",
+  "fresh_episodes": 100,
+  "fresh_videos": 100,
+  "fresh_video_frames": 73775,
+  "historical": {
+    "clean_50": {
+      "complete": true,
+      "records": 120,
+      "unique_initial_states": 20,
+      "successes": {
+        "A": 19,
+        "B42": 17,
+        "C42": 19,
+        "B43": 19,
+        "C43": 19,
+        "D42": 19
+      }
+    },
+    "spatial_500": {
+      "complete": true,
+      "records": 100,
+      "unique_initial_states": 20,
+      "successes": {
+        "A": 15,
+        "B42": 13,
+        "C42": 10,
+        "B43": 15,
+        "C43": 12
+      }
+    }
+  },
+  "distinct_primary_records": 320,
+  "unique_initial_states": 60,
+  "verified_video_files": 320,
+  "markdown_links_checked": 205,
+  "outputs": {
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\README.md": {
+      "bytes": 10387,
+      "sha256": "92c91eba186a476cd76202a4333b97adbe76679fdc057d4a2e78435b22c1747c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\robotwin\\README.md": {
+      "bytes": 24940,
+      "sha256": "923b0c149832254ba33df81dc67b460a4692e613a13fea5233f953902d8bd90c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\README.md": {
+      "bytes": 5143,
+      "sha256": "799de60751774928364304ba62637ce3240ab1f65cec26c2b1b578c0246c70a8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\robotwin\\analyze_fresh_results.py": {
+      "bytes": 11064,
+      "sha256": "55bd092f687007e9448b911611f75397b1d310046a508aa0bcbdec50f0e7a909"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\README.md": {
+      "bytes": 4018,
+      "sha256": "5e4dad0730293872e0301e02e0baee32c7a712b5cedde8074516a3112554639b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\analysis.json": {
+      "bytes": 80873,
+      "sha256": "27c58fbae26c093b409e5e39571d0b8417c9603a668984a8f35a35f353b64573"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\case-tables.md": {
+      "bytes": 10798,
+      "sha256": "8bd1cfe91b7597ab42503547d9f29b9b98c1dfaeb3fe00789de0fbc114d72c35"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\success-rates.png": {
+      "bytes": 103540,
+      "sha256": "0e3f83cffd43018f7ca7d9da2d677dae99d8c90f3a9f1cebe64b545468b1904b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\success-rates.svg": {
+      "bytes": 88580,
+      "sha256": "4cd5edae588168ec473c64e668a5bb9d59baf067d4523afa86f978221d50c371"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\video-verification.json": {
+      "bytes": 19621,
+      "sha256": "1d63f34a62b516b8584416c30afa77f87fe30282f5c91cb38459b3d666b09c4a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\server-final-verification.json": {
+      "bytes": 149,
+      "sha256": "16428cf219f13dc8dc6423839bec4bae797900e7917482834c5edba58e6ffa3f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\shutdown-readiness.json": {
+      "bytes": 334,
+      "sha256": "b9529e8ea0e25f39005e8ff5b452d84e3f58f5e69557f034ac7ed20444e5f51e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\\u4f4e\u6743\u91cd\u65b0\u521d\u6001\u5b9e\u9a8c\u5206\u6790.md": {
+      "bytes": 8770,
+      "sha256": "5a0de6c3f233c932ace7c5737822e762229cfe88d348b106b8edb5d0e0d169f4"
+    }
+  },
+  "video_inventory": {
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100000.mp4": {
+      "bytes": 353793,
+      "sha256": "0cc9973897f6004018eff38c0a63ba4279e1278d486c6f9fedfca0f019941f4e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100000.mp4": {
+      "bytes": 367008,
+      "sha256": "d6dab67573772beba260f6b1abebc63ccb2c58cb339b1e9d8c5c7b737169597d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100000.mp4": {
+      "bytes": 382538,
+      "sha256": "2112646859b368c4932aea5e17fb5ac6c91308faa6729dac9e725edf16ff0dd2"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100000.mp4": {
+      "bytes": 370029,
+      "sha256": "747dedfb4479544cb05e194f9a90a3b7a27ce66d35d1c73d6eb658618baec50c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100000.mp4": {
+      "bytes": 380108,
+      "sha256": "5346d5a386f6ad3fbb642ee2a315a792990734704fb17612a059c5cbe5adc9bd"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100000.mp4": {
+      "bytes": 371191,
+      "sha256": "b673f8b1ecedc771f88a1a2819e5b0f5e5721af10c8d1700d86b781cba56005a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100001.mp4": {
+      "bytes": 368561,
+      "sha256": "65929088e5e039bd54d492e3ebad43a83527667cb4e15b16b13c0281906394c7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100001.mp4": {
+      "bytes": 376292,
+      "sha256": "bab8181f7e91e78d97128d86f55a64f06e19a225ac18ba3e928b967a23eaa707"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100001.mp4": {
+      "bytes": 384660,
+      "sha256": "51a4269c4ce69db71211388ffe7d09e164b3f2d6dd93e7a0698048b951af5214"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100001.mp4": {
+      "bytes": 374525,
+      "sha256": "4231a1b6b83690e1b8698632acfc57a43d8ef3117a2ca080b93c8b4bddf808af"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100001.mp4": {
+      "bytes": 377202,
+      "sha256": "f246d8a46aebdf2d952aa368b5035c3d7f227f716c76fbd175dcd22a9c811678"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100001.mp4": {
+      "bytes": 382994,
+      "sha256": "bef8bb260e89a26bca384488626fd3917cc1fe658d7f67e5def64e3b4af11af6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100002.mp4": {
+      "bytes": 348884,
+      "sha256": "3c4c8bc16fb35bb646b3a25179f7d792ef167141755781d6ad5b95a5e4b02b86"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100002.mp4": {
+      "bytes": 351053,
+      "sha256": "955571c2ac7de3391b298b463067303fc5523203e71f22e84982f24f318a8a58"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100002.mp4": {
+      "bytes": 358606,
+      "sha256": "67a430e393246421931f49653790cf1dc0038a8e608662acb0284fbedf1f566b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100002.mp4": {
+      "bytes": 355286,
+      "sha256": "77b294a15970b5fd5801d76c289155f7b61a0754d7a3218c67eaa3314f92038d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100002.mp4": {
+      "bytes": 356436,
+      "sha256": "f418ba8495a0b7b63073b820e2f51167831a071e5bffb7140ac3fda82cf7e227"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100002.mp4": {
+      "bytes": 355537,
+      "sha256": "7adcc427ffaa50ae93f5feeb7658097b9c98da3db911354ef5595b93fdca7cde"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100003.mp4": {
+      "bytes": 288920,
+      "sha256": "23596e201b1f4a1f79d29862a383bb012cfc08fdb85cfa6176d48bd87090f671"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100003.mp4": {
+      "bytes": 288910,
+      "sha256": "8ef020de8d1816547fc12ae9fc56725d04abc6d0e525d08455c3d47ba8ed6ab9"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100003.mp4": {
+      "bytes": 288376,
+      "sha256": "46d8d27781500ca9244006cdab7fadbe0d336a589e0b8d2267d35325a3605ea5"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100003.mp4": {
+      "bytes": 287310,
+      "sha256": "55faca6ece6e699d8c5c04e9bc0dbce108b5e77b198b9a0c2f14fd32c33e643e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100003.mp4": {
+      "bytes": 292045,
+      "sha256": "293a5ac99053dba8442f627e399f059b3def8673b067f939d2574c47a25773a4"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100003.mp4": {
+      "bytes": 293311,
+      "sha256": "ee73142c98be20484146c1016bf562628b18321120362a93c1c26e298f3c7110"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100004.mp4": {
+      "bytes": 291578,
+      "sha256": "b3c334cd9372d90e5e90769914a45f475bf6cbb4e556b1fc937b1d51d95f89e8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100004.mp4": {
+      "bytes": 297895,
+      "sha256": "2f1c6a5296a0a4edd2cf4a00f9ec5c1fe473a82caf9e30c40212ce170f823298"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100004.mp4": {
+      "bytes": 298632,
+      "sha256": "f19f5bddcaa904c4703c903b575363e7a10cfd7bf86196917d678d811ee8fdc3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100004.mp4": {
+      "bytes": 293739,
+      "sha256": "1147b7b8c05fecd01011d196678c59aa04270451cb660360c1827bf6e3e02a0b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100004.mp4": {
+      "bytes": 300172,
+      "sha256": "1ac900973e6d58cc4d694d7fa180e43f91881e82e641e467c7c5277e2052a580"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100004.mp4": {
+      "bytes": 304133,
+      "sha256": "4efa3f9c3715c4e2f3161bd001636e94590aa0b054bacec66de56783bddc387c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100005.mp4": {
+      "bytes": 333829,
+      "sha256": "cf9dc2c9395d8c6f07e8076fd7e725aa6534cd60985f379b25b6c90c00e29bf7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100005.mp4": {
+      "bytes": 338539,
+      "sha256": "096e36a91930eb01545353f1a9d40845e754f6a9cbd93abfb2c487133ee1f433"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100005.mp4": {
+      "bytes": 339966,
+      "sha256": "0018bfd395558a1fc4ab4beaacc77d413bd70a97538ed9f46c11db5ba6098998"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100005.mp4": {
+      "bytes": 333842,
+      "sha256": "f9a17ac1227ab861f32932b5741c3401c0e12d50b5b89087c310af15dc53635b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100005.mp4": {
+      "bytes": 336871,
+      "sha256": "697f0bc6ab0e041be95451568346221860baa737a324e79b6076d468ab372d74"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100005.mp4": {
+      "bytes": 343321,
+      "sha256": "3b6ebbc7078a628d0f5b754fd6728aa0ba4e90a27aaad06a1b9388d594efaa18"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100006.mp4": {
+      "bytes": 333375,
+      "sha256": "7404855242a09e7b374e99c12e1a19f74fdc6318586c95592ab25116afc4d284"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100006.mp4": {
+      "bytes": 352118,
+      "sha256": "de551a9fe34cbd88826b6bf7e09b98cd933470fe64c516415520a94a8b0af5a2"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100006.mp4": {
+      "bytes": 350674,
+      "sha256": "30b3eb72e6fb309986870cca43b40db209f89f3fc185aa2c7a4d49c7069a10c5"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100006.mp4": {
+      "bytes": 344679,
+      "sha256": "c1347188db5aabd7de43e3d6b5d47c3cc0ecc7dc2aa94ca19c6b79085cba4cac"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100006.mp4": {
+      "bytes": 342549,
+      "sha256": "8bd1f451df4122fb8eef7deea937f137a18e8d5c46436cbfe17ec5db14783458"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100006.mp4": {
+      "bytes": 358376,
+      "sha256": "533683a5a549de798ab77f0f35b9aefe0ca766e241ee1f7826f7dc762e6379ba"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100007.mp4": {
+      "bytes": 270496,
+      "sha256": "24e7baed4901b1a04f15e1ff25562920cc61ce54a459dba69b3db362fa7883dc"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100007.mp4": {
+      "bytes": 272433,
+      "sha256": "2f9ddcad351b8a39e48185bc110fdcee62dbb32cd0305b7b112e7dc0da063d9d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100007.mp4": {
+      "bytes": 276940,
+      "sha256": "3918899af8e36eb9fcac855cf3d681aa4fe71d164b0d723ffddd148c21344027"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100007.mp4": {
+      "bytes": 276498,
+      "sha256": "d7800cf067f083de5b6ac9b13854612d89ff4833ccbdca21d6c9e642da41fd59"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100007.mp4": {
+      "bytes": 275796,
+      "sha256": "196f1c2295ec5c0dd5c1797386691f34c6747a58bc48311b8c977f1a5c5411c3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100007.mp4": {
+      "bytes": 278245,
+      "sha256": "7c3c7251ea91c27d54d59feeb901530b88a362dfda9fcf92f08c0481868ca443"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100008.mp4": {
+      "bytes": 354964,
+      "sha256": "e8719f1dda28708aca1ec50a453a1ea87c5d8021e846e60910501d53653dae0d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100008.mp4": {
+      "bytes": 360323,
+      "sha256": "a880a69b49ee88f3cc67160fb734fe6cf67588f376401adde3e7e4a9baa83c54"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100008.mp4": {
+      "bytes": 367002,
+      "sha256": "20976c458fd7a15e2749c8866b9bdb74fa4011e640168325dc8865567a4d2a41"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100008.mp4": {
+      "bytes": 362046,
+      "sha256": "bb5fdaa21ea6b7a49b115945a946aa39b260c63c642df649b69dcb0395cf42f8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100008.mp4": {
+      "bytes": 366692,
+      "sha256": "04ea3d0dc728d7fafc3d94cfa0902804bac185cfa6221760df21783d0edcfb01"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100008.mp4": {
+      "bytes": 368170,
+      "sha256": "84bb8c70cf0851c30e6aaec9523027bf6c2b213e460c0034dbb2c09fee7de9c4"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\pick_dual_bottles-100009.mp4": {
+      "bytes": 864147,
+      "sha256": "f7ccb78fcab3fa7d0e62cddbaeebf718f288f5b8e61a6ef56af8f9fbfedcf020"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\pick_dual_bottles-100009.mp4": {
+      "bytes": 917155,
+      "sha256": "6d9c7bee00cf64bd01f70d5529c4b2cd552cbebf9f8921e98c048039484a546c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\pick_dual_bottles-100009.mp4": {
+      "bytes": 920794,
+      "sha256": "cc8edaa26c3d23102378998fb59cddfa0949e13b4df83b29c3e4dd84b069e8c0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\pick_dual_bottles-100009.mp4": {
+      "bytes": 873142,
+      "sha256": "2f1af5a98a7afcbc8113a7d3fae8ab33cd936d0708207da738a8732f3cdc5fdc"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\pick_dual_bottles-100009.mp4": {
+      "bytes": 867098,
+      "sha256": "88fd7ec91349e613d496fe0db0eaf6864cc5ea58551fe62b58c7192155f9ca57"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\pick_dual_bottles-100009.mp4": {
+      "bytes": 871643,
+      "sha256": "96a38bec4d1bc514e44880b2667351f4ed7546cc58842bfae95aca5a1de4d479"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100000.mp4": {
+      "bytes": 652753,
+      "sha256": "7d964780c376fec7ba840e44399a7c32560824e6da0f1d11385c0c3e8cd25f5b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100000.mp4": {
+      "bytes": 663346,
+      "sha256": "72605d6cdf8f69ccd43ba1fb9dc037e54521e7b2ce5967c9c1d82e7bbe76e4b0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100000.mp4": {
+      "bytes": 637748,
+      "sha256": "fd95f5f7c7c19abdae056a4da8761c08f039b79f0bc3c31b6511ac784a6ae4fc"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100000.mp4": {
+      "bytes": 664826,
+      "sha256": "70c354c50ec77c1ec3f476733b751ccb5ccaa6b1989fa61237dd241c5e30bd73"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100000.mp4": {
+      "bytes": 637165,
+      "sha256": "82db5d7bf8114f91e4b64a8d8d3d8f4f431ba263858f26574bfaa26592446969"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100000.mp4": {
+      "bytes": 647803,
+      "sha256": "f2742bae64928f169902e71e28e299e9a09c5ddae088dd28f5a079bc0a9a8e68"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100001.mp4": {
+      "bytes": 512776,
+      "sha256": "619b0688a87e243be8493e9ba328bf603fca861ea370cff5c2b7e6487012fb42"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100001.mp4": {
+      "bytes": 531018,
+      "sha256": "39c65f7c30b7edaca5f0c654b246dee17a187728950072340c896552e0bb393e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100001.mp4": {
+      "bytes": 516166,
+      "sha256": "667e34d63ca7dead5ebb8bbfb0e35bef7778a091b20553a2db426e4d02d6cc95"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100001.mp4": {
+      "bytes": 503947,
+      "sha256": "c79349804519e86c84784cc9a8da43fdfad155c22faf3ebc33de05799b5b74a1"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100001.mp4": {
+      "bytes": 510078,
+      "sha256": "4c74c606f331c591c7e61474f7b65e3e32e6b239821f86c51abc5035d73983d1"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100001.mp4": {
+      "bytes": 515895,
+      "sha256": "9633290eb7d1287302c9e2dc40f51649c88873f863ead7799ec8eb952f9b3025"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100002.mp4": {
+      "bytes": 641759,
+      "sha256": "0e55bf886e7163e9686eef2f14ec20ed55512cdd8b7f5b6b6c83202418f34481"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100002.mp4": {
+      "bytes": 650293,
+      "sha256": "21bb3d6918997dc32ea00dcaff49327f2eed2fec40181685f1236b009830dc28"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100002.mp4": {
+      "bytes": 669376,
+      "sha256": "3ca5536d64da00a62c1877d93bbceb3eef46260017487a0b04b379c1abc15b95"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100002.mp4": {
+      "bytes": 662869,
+      "sha256": "764b4dcde177f083e6a7946b455ea37054137d14f7e3199d774a492444aaddee"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100002.mp4": {
+      "bytes": 654967,
+      "sha256": "1bd42b98a9e21dd9e90b180b2c87cb9c0a6f32c6677f39f904da83d30c2c6fa5"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100002.mp4": {
+      "bytes": 656840,
+      "sha256": "6431f738f462a01de4766f958ce6ecabe2e8907598e7b0338553b8a2b687246f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100003.mp4": {
+      "bytes": 584257,
+      "sha256": "a32e14fe22c3d4a30820ad90f67f2f9c3b1872279f49337945b2af19ac4e3185"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100003.mp4": {
+      "bytes": 580099,
+      "sha256": "4c28c72069ca5f26fa94b74ba296ab2853d0dd4f286f323b50343c08d432b723"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100003.mp4": {
+      "bytes": 582432,
+      "sha256": "d2ac2e8411161be26aed0a36d11300d46d28228942a84fac6569fd6af7db5517"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100003.mp4": {
+      "bytes": 577563,
+      "sha256": "246e6a5ceac941af308a5dd76e6d8b4def27e27d170f144ec0a561268d3046f7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100003.mp4": {
+      "bytes": 583145,
+      "sha256": "bbfbbb34992beb54af9ce4869071bc7ddab3c33204f258989d7c6d54e3fad4e7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100003.mp4": {
+      "bytes": 586625,
+      "sha256": "86e77495edbba6ef0fa371b19cab527aa6853f50444662ee9c014d0bf973585b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100004.mp4": {
+      "bytes": 672384,
+      "sha256": "351e44b3634515d678a16482dd6b2015fe5d3ff29ab8f52c4e2b07691711a802"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100004.mp4": {
+      "bytes": 1354724,
+      "sha256": "c8428118d60a47d457bf5a27a56f331e9ca1c19cb3888a08d4a49fe1393da5e6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100004.mp4": {
+      "bytes": 664797,
+      "sha256": "9b1bb54dccb109639c769f7ab500d6266b5fdf1e808b1b8efb97facb9ce95764"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100004.mp4": {
+      "bytes": 652565,
+      "sha256": "3ccd73d1ef24251535bf71fe317311b568a101f9704da06928fc36913bda8f25"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100004.mp4": {
+      "bytes": 651019,
+      "sha256": "054512e409951df60efe069ebeaa298d7bfcc3dd19b922b09334c3776e73d251"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100004.mp4": {
+      "bytes": 667803,
+      "sha256": "db9e2551d35d7dec7628d2d3ba6a785dd1c9ff5601a599ab758013ead3633148"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100009.mp4": {
+      "bytes": 607357,
+      "sha256": "540aec66305343611ec98c4fd4e8f7e882facf7cf3f8d30fa77e603c88f68e9b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100009.mp4": {
+      "bytes": 1563726,
+      "sha256": "23dd4da72fe1de6781a0b9a652530cca953eefd0b094d98c93e00c491dceffbb"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100009.mp4": {
+      "bytes": 582898,
+      "sha256": "94f91b7b2ee5b8899ed69ae5a9153ac72dc948150ad03a12d970f8720782623d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100009.mp4": {
+      "bytes": 600664,
+      "sha256": "1c7d1ef52c21cd0b2151e824a5311448c4201be6afb923b9253ae9fc30774b29"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100009.mp4": {
+      "bytes": 597008,
+      "sha256": "05d0952a560295c2ee4847a044cbb02e5b5343c9bbefbdd1bccd0e30665bd13c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100009.mp4": {
+      "bytes": 588190,
+      "sha256": "7bba0a830ea671ba3a8a0f9adaffefd350a23bffcbd485292e4fbd707b3b4fa0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100011.mp4": {
+      "bytes": 567159,
+      "sha256": "a14771f1d715ed93dd78f201f9a0e2a0265d38d7b31d34c9c942ccac119be01a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100011.mp4": {
+      "bytes": 566289,
+      "sha256": "2b48b6c0478f9fbb24f872cd46c07a7f0a0ebeba998ff325cd327b44e782223d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100011.mp4": {
+      "bytes": 593627,
+      "sha256": "5460e6c250c62536ad376de114ab77e512d26b5a5b7499f14cf1334c8c1ce6c6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100011.mp4": {
+      "bytes": 574679,
+      "sha256": "ffd216e3e59209725b1348494f46f680704e8cba92415b70031882dfb01f1883"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100011.mp4": {
+      "bytes": 572055,
+      "sha256": "6555f0b92cecb5ef9813d4792465de1cc66905f14755943749eed0ceadd16054"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100011.mp4": {
+      "bytes": 575099,
+      "sha256": "978ccfe0c0f6e65a58c27151e647f6f085f34e6a67d22ba5cb83e5345001afa9"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100014.mp4": {
+      "bytes": 612048,
+      "sha256": "da7657ddaa7b53c620ff67a6f6bc2e18bea8f4624f4655ece521480b7913ab27"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100014.mp4": {
+      "bytes": 615958,
+      "sha256": "17ccc61e02d891104c17990c1a4b46023a7762db7a11eca0a9ae6cc74524ddbb"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100014.mp4": {
+      "bytes": 622942,
+      "sha256": "1d91b53af6897af11c6340c0e594cd6a4995cbeb295561ba9168528882c35911"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100014.mp4": {
+      "bytes": 617770,
+      "sha256": "cb70e4d1157daaaf71bce85028cb1dcc7859d39693fa07e6f041cd99848eda99"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100014.mp4": {
+      "bytes": 635007,
+      "sha256": "d4a299bbdd392b151031f275b092dd8dbf478d204a8bedb2a82f9c9724f70ee6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100014.mp4": {
+      "bytes": 620210,
+      "sha256": "d8682fe0876ee0a06a03fc71abe7ae2bac8a5548e557e80613af631dfb6be160"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100015.mp4": {
+      "bytes": 654658,
+      "sha256": "9110b386550a40af2b57fca584504463c055f3e967dee3fad113aebed67852e6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100015.mp4": {
+      "bytes": 647818,
+      "sha256": "c9ef2cbe8e4491847c7ebad74947f5a0de1fc8a3cc5bdb7a2589262f1be7484f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100015.mp4": {
+      "bytes": 657371,
+      "sha256": "4dc7c217ef9f4ad6833cf46be16ae07a1455c040136f0e066c043980e11cfd0b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100015.mp4": {
+      "bytes": 644162,
+      "sha256": "327bacd80a0415c9d3fe67993842007ba1b8633cce20c36feed6962c7b2d23a0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100015.mp4": {
+      "bytes": 660513,
+      "sha256": "ecbe941f1f0f3c5f5229d2f3f8d487c22834125fba1dc1884ed84da76086af7a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100015.mp4": {
+      "bytes": 656628,
+      "sha256": "8f8bd0ba2cb51f4237384beddb2b8ccffea289f3cbe5c66a67c7d024212d87f6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-A\\stack_bowls_two-100016.mp4": {
+      "bytes": 667722,
+      "sha256": "152642e5d2e41413950e4c373573580e6d3508b8fb2ba40d4487f910c9e87035"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-B\\stack_bowls_two-100016.mp4": {
+      "bytes": 674764,
+      "sha256": "b376690777fdc19f0d24e3478902612bfbaf33bc5028d1796366b404ad76a645"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-C\\stack_bowls_two-100016.mp4": {
+      "bytes": 674486,
+      "sha256": "7b0172e09dd24b6f674db93d12fa934809d74cbcd9f2e3cfc48e28d8845106df"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-B\\stack_bowls_two-100016.mp4": {
+      "bytes": 663446,
+      "sha256": "5170be9ea5c416d55a784ca00b09566b1d51ef0b3b37ab4e3e51222aa0667522"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\followup_43_v1\\eval-C\\stack_bowls_two-100016.mp4": {
+      "bytes": 685413,
+      "sha256": "44e6304f258ec9c941762a77538e6f2de622b8ec20cf15a37cac2b506d09a11d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\pilot_v1\\eval-D\\stack_bowls_two-100016.mp4": {
+      "bytes": 670274,
+      "sha256": "2763681271ede69251a616136e27d3fce6c23d59e2370ca0c020696960dd3068"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200000.mp4": {
+      "bytes": 685674,
+      "sha256": "e6a1c73a3d2e0f955f32e0fcfe0566a621bbe2511b8021ceeacdfb7f92adfb57"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200000.mp4": {
+      "bytes": 1171946,
+      "sha256": "7645d12c5c8602c01786bc4d57bd0470758b9e10363d18faa319c36d40d9b15d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200000.mp4": {
+      "bytes": 2278369,
+      "sha256": "2f9c8f73a33ed417a76a0a5c70115e396d2bc4e79fd8da892f6b0324a2a7b4fa"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200000.mp4": {
+      "bytes": 681138,
+      "sha256": "93fbce996d44b53109a981b6ab9009d8df1b5fa075af75f8e6d46c58101cfac5"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200000.mp4": {
+      "bytes": 815124,
+      "sha256": "8b2fb246b57d67ef06ff0ad6285d415dce8e4fcacd32dac489fbaa4c5cb37014"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200002.mp4": {
+      "bytes": 943470,
+      "sha256": "7549aac6d4f9faa2fb891d8a7e8f6141a233a79703330235d1482ca93bdd9e09"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200002.mp4": {
+      "bytes": 944086,
+      "sha256": "5108415ea3ce9bec5096edefff2f101f9b3c99fafc60fb9e47fd3a65ac6c9a86"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200002.mp4": {
+      "bytes": 2210891,
+      "sha256": "59704c8417525c5ec028f6603bcd71312f683fe4cbb31d97bb351af86a3aece3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200002.mp4": {
+      "bytes": 941605,
+      "sha256": "2abcbc160a40089e965039ec1a24d52b5c7f21a0cc7887928e2daf3d840dac62"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200002.mp4": {
+      "bytes": 1897841,
+      "sha256": "4e10b5b31e549ef21013549f6266c571c08a723f70607f777bd066181d984f10"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200003.mp4": {
+      "bytes": 1152700,
+      "sha256": "cf86ec189c9ff158614798a592e7a9886c494f40fd351aa7d27f8f9bb5b7ddc7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200003.mp4": {
+      "bytes": 2327247,
+      "sha256": "c5f5ee6f155972dc8d8abe37b0108746f3612ddcd43950c8fd4d163cc945e8d3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200003.mp4": {
+      "bytes": 2448303,
+      "sha256": "65e75fa974ea39b86d44244a79483762a89e5b1a548cab21ac12099c7b66aaf4"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200003.mp4": {
+      "bytes": 2339867,
+      "sha256": "334e913a3d941a23e5556e6db3d54eee352d753af813e0b1b649e34e2cb8b5c5"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200003.mp4": {
+      "bytes": 2114677,
+      "sha256": "6d5570b19f4edcbf6f6f6de69cb4fe93028a621e798cb0e835940e4d6939db58"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200004.mp4": {
+      "bytes": 866523,
+      "sha256": "72263027be9108e21e492ba90a2145406f1b1eda6fd5d84e10c60dd1d8748d70"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200004.mp4": {
+      "bytes": 850319,
+      "sha256": "009e5a178f8ce0cad34b5eb70c72b451716966be42599139c309fd5b2a80d530"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200004.mp4": {
+      "bytes": 855684,
+      "sha256": "35196e52c7faacdfaca1660c38a6ed2ab2efd2d46a2f0fc0d71dc585df5cd0e0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200004.mp4": {
+      "bytes": 860405,
+      "sha256": "032d2c5c1926e07009c5d69b5afce4148acb99a5e00174e7b5c68c1e751b3657"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200004.mp4": {
+      "bytes": 850317,
+      "sha256": "111b18ab91a14fa0725d09e820c029ed9739da3c029de11e388d936773a521e7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200005.mp4": {
+      "bytes": 889332,
+      "sha256": "ccd1de2b110e1ecc6bd34316f2cf468bf80a530ff41fe3b169e05581d8db87db"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200005.mp4": {
+      "bytes": 906419,
+      "sha256": "67531af12b975064895d95f9e60e94959c1ec68ad6325145b8d691d052f819da"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200005.mp4": {
+      "bytes": 893370,
+      "sha256": "625363231fdecc9dfb28b75b90cc50ffe2572dc57b80c59396e97e6ccb41c885"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200005.mp4": {
+      "bytes": 919368,
+      "sha256": "909cf38ff264790d6894a47c366f6133b9e77cfa1f4c92cc053d8973799c7cb3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200005.mp4": {
+      "bytes": 911654,
+      "sha256": "c19a0315580455d97531d3db92a20d5e382fe5b892cc0f7b26d611ef27faf597"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200006.mp4": {
+      "bytes": 810854,
+      "sha256": "3b300cc73e36b91a73d385023765e4c838754661ac500ffb85ddf1194c684376"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200006.mp4": {
+      "bytes": 808285,
+      "sha256": "604d44fc0638f9d3f4035a2cfbe2561f208cad827bbae0ff0b3264488a69cca9"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200006.mp4": {
+      "bytes": 1856381,
+      "sha256": "0545b28703e847822635399443a1c2c436ebc2b58db3b1a402629d0769379e8b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200006.mp4": {
+      "bytes": 808454,
+      "sha256": "bacf570a29e3b4759122a76f4e49d87fdfa995456d17a487bffc1ce1a4f6f0c1"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200006.mp4": {
+      "bytes": 1332318,
+      "sha256": "ede8111004fa33d693f499fd5c79ff1923dcc05149449e545389b8c9d4edf293"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200007.mp4": {
+      "bytes": 1932937,
+      "sha256": "29acebfd6c134f7ff2a58c01cf89b4ab7954e4cc2dad036168b807b8d2e4f60d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200007.mp4": {
+      "bytes": 1928949,
+      "sha256": "382c278ab7611a0a30c0ebaee42c32a028562909d2c1fd4db32785528654eae1"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200007.mp4": {
+      "bytes": 1907611,
+      "sha256": "acef1c75854dbee477434c5f50c2366d2621c4ecc0acc59bc76e248fc9f5fe60"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200007.mp4": {
+      "bytes": 1910756,
+      "sha256": "058d101071beb31ccf03d5cc5f9a024e076b93a7f8d1d07ec5b9b343e8fef9fd"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200007.mp4": {
+      "bytes": 1954634,
+      "sha256": "44c6c8d0491386eb03f1fe84ffb0d70a17338d7a0ff59c799d32afd2b6afda0f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200008.mp4": {
+      "bytes": 2583543,
+      "sha256": "5cf0acc96449a28685dbd9e71ed72bd90c5affca6fd1b61237d7ef5c303ad3ee"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200008.mp4": {
+      "bytes": 1936059,
+      "sha256": "399cebced324c8e343faa91d216c9b25e16cf474f62a1636c15df2820bfdb334"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200008.mp4": {
+      "bytes": 1951065,
+      "sha256": "c9853fd397177f4e9ee0120f0d8102a1cb313e27270702932746a6600848f3f9"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200008.mp4": {
+      "bytes": 2233276,
+      "sha256": "b7b4ffea0de90da3356a0d172681509df877e2106f60f58e3d1dbcdfab51d358"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200008.mp4": {
+      "bytes": 2029040,
+      "sha256": "330b22442890e9e179d16056d8c3e8fa4498b61ac497c7f5cd7cdf20546e28ed"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200010.mp4": {
+      "bytes": 928187,
+      "sha256": "69f91716faa288032ba4b1c32c66a630ad3b2f44763d7e5351ab074342bcfcdf"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200010.mp4": {
+      "bytes": 928094,
+      "sha256": "3685579e2bd681b2927bf086bd1dfe038afb715cfac98fbcd5212caf30a431a3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200010.mp4": {
+      "bytes": 928875,
+      "sha256": "b1dcc148c2216a99599feb19a080af0d402ec136216c527a5a45fd51bde3c9fc"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200010.mp4": {
+      "bytes": 916455,
+      "sha256": "de9916ade0246cd85901256ed36f68c173bf19f3b72652f214b58b0dd68d0090"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200010.mp4": {
+      "bytes": 2621381,
+      "sha256": "844c76fc727922e6130a190600b8e2de9b18038324e106d65378252897c7df4c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\blocks_ranking_size-200011.mp4": {
+      "bytes": 2175003,
+      "sha256": "38c772400c8b06a4264874b7ca3f612e2db529b481e2f8cffb17c6216bd1e9e0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\blocks_ranking_size-200011.mp4": {
+      "bytes": 2303937,
+      "sha256": "26d945b7853994b45b14fee7c7cb395fa81d6e27b7cc7abbb931efa57f1347dc"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\blocks_ranking_size-200011.mp4": {
+      "bytes": 1925660,
+      "sha256": "d560d3504e28ab0afa725a0cb7c4ebab968019e13a4c9111459a5eca2abb98d3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\blocks_ranking_size-200011.mp4": {
+      "bytes": 1565685,
+      "sha256": "f894044f1eaf8bbe32586cc7f86b966174fed63220a6e5cbad1544d18d181bac"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\blocks_ranking_size-200011.mp4": {
+      "bytes": 2067592,
+      "sha256": "9ab890f01ea98d90f074dcc5e1d2c527f9b5ce1687aa202902d2c7a7251380ad"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200000.mp4": {
+      "bytes": 2055112,
+      "sha256": "9cd4026a68e728a418144f666e4c0d8e59faba6fe664b6e6ee9cf911f1056ddd"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200000.mp4": {
+      "bytes": 2408451,
+      "sha256": "d5ce890b935ee666a3112ecc475d6388b0bb810b2c582b1138f1855b7f4cfff9"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200000.mp4": {
+      "bytes": 1163547,
+      "sha256": "ec524dc5cc34222e6d4342326297b5c9f1f353708c8e915bada24a27e1f3d22c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200000.mp4": {
+      "bytes": 1099865,
+      "sha256": "6aaa793bfd79ea470d557752bafffc5072eac0dd0f2d43da4fcdb93976399497"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200000.mp4": {
+      "bytes": 1132528,
+      "sha256": "d28e471e98938db43b319e58f7820663c7d5403341ec3ff9e08bcd132515ca59"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200001.mp4": {
+      "bytes": 2134005,
+      "sha256": "ffe27ed90187acd1402eb4bd3c30df732bf3af2ddb9f48556077c0fc982fdd3f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200001.mp4": {
+      "bytes": 1576352,
+      "sha256": "98724bc4ee9421ac2b8b7483866efb7aa823fdc97c5a71146831c9ea4bb073fe"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200001.mp4": {
+      "bytes": 2247397,
+      "sha256": "5931291e326bb1b0a8e21cb980d3d36f16f4f896c2d0354de5008a72513476f8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200001.mp4": {
+      "bytes": 1900650,
+      "sha256": "e4f04070731ad50a1595ea921e6684c8272a56c270415ebb76e65c9a7f173764"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200001.mp4": {
+      "bytes": 2168857,
+      "sha256": "f80cdb57b45a39bcbd076a3eff440b51121dd0522a09936f7331688454bf3497"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200002.mp4": {
+      "bytes": 1078297,
+      "sha256": "96c0b2db4e24272ffb6ac8887328d8fbc8f064f1f048540323897d4493a32a6f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200002.mp4": {
+      "bytes": 1074933,
+      "sha256": "2cc111c9e6fa85610f4bb18fb1c78c19255a1933bf36859ed16de99edd74d7b1"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200002.mp4": {
+      "bytes": 1087366,
+      "sha256": "ac248a276a04559343513880ffd9cddd26298a184fd0b369c290a305be775205"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200002.mp4": {
+      "bytes": 1081683,
+      "sha256": "b1e0380aa4645500c3e9c48daa3acd1d67c3e2e9475c68954f5b0b8cc29300b8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200002.mp4": {
+      "bytes": 1152135,
+      "sha256": "2d99c8c495e2c9124d348c8f73aa775caa2d8bf850f0862f2d0f36ccc503b77d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200004.mp4": {
+      "bytes": 1012346,
+      "sha256": "1b5f68bfb8bccc78bd63b4d30823a85dee8e8e432d1e967a806bdd234cf0e32c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200004.mp4": {
+      "bytes": 1031948,
+      "sha256": "82378832b55eaacb3d6efad2c48539576a87a78e3606c7fb852998c86b029b60"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200004.mp4": {
+      "bytes": 2105724,
+      "sha256": "ea84e6fd914cddf0e716bfa012bb62240eecd9f96f2f7ba4cf9fbce67539a297"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200004.mp4": {
+      "bytes": 1018778,
+      "sha256": "6a06f1998dd9071e15ddb105220e3b3a0fb6b7abbe9bddea3e54e2a9c5ff08ce"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200004.mp4": {
+      "bytes": 1038512,
+      "sha256": "8017acb4c6890426ed565151f8f9bbef9a1baaee032f72532b687bc7d1863f24"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200005.mp4": {
+      "bytes": 1101709,
+      "sha256": "803429186b9cd8ad3fed6ea3d10e7f35b3105db8f782b643bbaafa4a4fe55db2"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200005.mp4": {
+      "bytes": 1111528,
+      "sha256": "47a1260407a668cabbf3f0e51115c2c50f85683fe8837bfb6a999925cf55139d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200005.mp4": {
+      "bytes": 1100226,
+      "sha256": "c02965900cc8a2c3f683669affa881ff919eae539843a085c29ea470dc367064"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200005.mp4": {
+      "bytes": 1110102,
+      "sha256": "15948bf5c39b65d62c0f91fde0495f1cf217e0088fe66c8009fbba0925bc00c4"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200005.mp4": {
+      "bytes": 1122797,
+      "sha256": "e366e5d16ada06fcd87d60fc3f8e1e59e24861c1352e6518393c304676211cd5"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200006.mp4": {
+      "bytes": 1828772,
+      "sha256": "b8eff3b987926bbaa6c71d7054f1238294789c73c48c88b1555c3058334e079e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200006.mp4": {
+      "bytes": 1143140,
+      "sha256": "1aa5409201c142c280116200c4c546065167f4d859cccaf67add5ff3d97a6b3a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200006.mp4": {
+      "bytes": 1106736,
+      "sha256": "2ed23f343897fcfa886429a64bff23652d0a40727ba316311af27bf254ea0cc7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200006.mp4": {
+      "bytes": 2761290,
+      "sha256": "e04804f841365cc106ee7ecbda8bd6f94fa37312ac37769d1c47713194e45e59"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200006.mp4": {
+      "bytes": 1119679,
+      "sha256": "aaaa0e4c6c41ad332fb31ec6edfcd4b9c20d29c563956e3c5d7d25b236a0b1f9"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200007.mp4": {
+      "bytes": 1047139,
+      "sha256": "6dbc902e3fab1aabfdbafe3882ae9397da9b6f1f280258679a5fb31f399a941c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200007.mp4": {
+      "bytes": 1045144,
+      "sha256": "298b98a6c411d599b3720f541c0355a203f3de08c8bf9039f4d8f37f25f98944"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200007.mp4": {
+      "bytes": 1054864,
+      "sha256": "c21fc6f3266e1c7d815d980bafb7bb130235fd73ebe69596c4dbd31fd724cd41"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200007.mp4": {
+      "bytes": 1058140,
+      "sha256": "aa1a86a934442fa613a4889f8aad00a61c50b993f4986047d24ab4b12d892c52"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200007.mp4": {
+      "bytes": 1055714,
+      "sha256": "5271d168295e2b23fd97f11cc8df3b80a35fcb3c459bbd583a162cba65fba59e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200008.mp4": {
+      "bytes": 1130667,
+      "sha256": "dab114eebea635bf015e882fab911f2a241e83cad655e42548704b95c37f83fb"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200008.mp4": {
+      "bytes": 1102765,
+      "sha256": "8f4b7e4430e96a857e524fb0466bb358c1ef441aca3b0e0c475a06734f5e9e19"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200008.mp4": {
+      "bytes": 1086745,
+      "sha256": "e81933db9de5729cb8921c6459e70e4b84a6e824a16e4bb72e203d791c5fc904"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200008.mp4": {
+      "bytes": 1099063,
+      "sha256": "0497928e952eabe05f647164b49a17062459498a613df690bed8232585f3d1a6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200008.mp4": {
+      "bytes": 1143490,
+      "sha256": "f86d2d93ce38c28e8a99ac905b91b1255ea4b74efd73f26771e6a252fc7d5d58"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200009.mp4": {
+      "bytes": 1108015,
+      "sha256": "a6be0f7236c03f71e7a2ad973b8c44bfe5924882535004da28eade89442ddc75"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200009.mp4": {
+      "bytes": 1139242,
+      "sha256": "2051b77ca50d41ddd41f5ea0090cd4f75b040cf76d124d8048aa9191046b7d8c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200009.mp4": {
+      "bytes": 1170460,
+      "sha256": "0fb84b28ba9fd613cc335c6336510605af3b47aac037da969394e3600027aac4"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200009.mp4": {
+      "bytes": 1151146,
+      "sha256": "e188db186a12e77c9958bc7095108156c23078cbe19300779f31f8ae87f228cd"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200009.mp4": {
+      "bytes": 1757993,
+      "sha256": "3994ac2173531c85b7e21893e4089c4ab14cfbd833620b88e965e6189c3f0df9"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\eval-A\\stack_blocks_three-200010.mp4": {
+      "bytes": 1004713,
+      "sha256": "9f605813cbf072d2ba36624a47566da19ad68ca96c3afbf5aa1133f0b381f2d3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-B\\stack_blocks_three-200010.mp4": {
+      "bytes": 1105366,
+      "sha256": "44dc2c9cfb63f7f86a514f9d1fd150a73cdc46c5b3617cea3f46fc8281f683d7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed42\\eval-C\\stack_blocks_three-200010.mp4": {
+      "bytes": 2368447,
+      "sha256": "ec1889df94314774a43d193dbaff7d7b4f8b107773234ba20090ef2cced1536b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-B\\stack_blocks_three-200010.mp4": {
+      "bytes": 1094900,
+      "sha256": "6bbedd7f725fa680806011800347e437b0c91af39ce6eca9155c3943d7550c34"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_v1\\seed43\\eval-C\\stack_blocks_three-200010.mp4": {
+      "bytes": 1094624,
+      "sha256": "a8be6c6ba7f909dd37c4b520ba6e5c04da4e9a94bbb9a1436d5ccc908c4df9a8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300000.mp4": {
+      "bytes": 1361625,
+      "sha256": "ffa64d55f5228c96413026d497c634b60a3b5f55d53dba75a0d2830475a99632"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300001.mp4": {
+      "bytes": 1966202,
+      "sha256": "c1101fa872fe16040a9b1ef5fb7bacc768621a5357d46326421ae82de04807cb"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300002.mp4": {
+      "bytes": 1998922,
+      "sha256": "eea498783280d13a4940eeb041a6a227e30dfbd670320fac6f4f6492d12241ce"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300003.mp4": {
+      "bytes": 1853258,
+      "sha256": "afddc02b0336de9a6bf1fae644b7d6a250bfade1706be8cd2f55aee7da871c19"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300004.mp4": {
+      "bytes": 2494838,
+      "sha256": "fcbc7ade3adc804068e1d689d233b3fd05d99e76fae54d1c6637f74729065368"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300005.mp4": {
+      "bytes": 903431,
+      "sha256": "00c974958939755845ea426c3e4974420d3f29c883a7d4e8be31a297c5cd6dbb"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300006.mp4": {
+      "bytes": 1713663,
+      "sha256": "2f1a889efe785a51b6249adf1361afa27233599848b6132066543f8a002e0c82"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300007.mp4": {
+      "bytes": 1142761,
+      "sha256": "67707d892f2a794530ce7dc5d006786f0ea2d1bc3522f9170f760b4c9d44bf36"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300008.mp4": {
+      "bytes": 2013978,
+      "sha256": "8650efacc89ad22938706d954229aba1555759e343c603807f9ca65818cb947b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\blocks_ranking_size-300009.mp4": {
+      "bytes": 2173737,
+      "sha256": "8e6729b70ffd910e1cd49e7916e7657c9daf2340fcdd001e70bc634424b48983"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300000.mp4": {
+      "bytes": 1096166,
+      "sha256": "cbbdac5027ebe05acbf582533b2e2a7db990e824d2c303ce4695d7bbc28ce480"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300001.mp4": {
+      "bytes": 1082429,
+      "sha256": "656bb2814d339f080d18bfafee1728feb9fa6a80b61317222ee116ec60b91ac4"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300002.mp4": {
+      "bytes": 2320148,
+      "sha256": "f4b374d302fe0142494a2d99f373d9a3a4e6c922e44b1422fdff8d5033baf27f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300003.mp4": {
+      "bytes": 1071032,
+      "sha256": "ac98ccf21fe7dfebbafc7131f1b371e257d606e3da0553668aefebe896268f88"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300004.mp4": {
+      "bytes": 1042472,
+      "sha256": "d15cd96c5bc88c32c4a8b5fe014723b1737a3c9958ce88e4cbdfa4b44e2d036f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300005.mp4": {
+      "bytes": 968493,
+      "sha256": "440eaca60216316e58a68428cbc29c2a3482966a42e596ae71c43a7256cbd27a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300006.mp4": {
+      "bytes": 1035410,
+      "sha256": "b14a9fbc67c28f42981f35d6f1dece1a5cd5a73ac1546cb3447322143343c876"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300007.mp4": {
+      "bytes": 953241,
+      "sha256": "7bf065badf293e1f995c251a316f3f050d37b0bc442756048f73647e4ed35a5e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300008.mp4": {
+      "bytes": 1174959,
+      "sha256": "0b916434189af5309e920e5a7dfd143163c9b8b1ddabb94a38edeb59c93aa663"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-A\\stack_blocks_three-300009.mp4": {
+      "bytes": 1058048,
+      "sha256": "d3f4621d4ff2b8ec11252108abc2288a608a9d3f576da9ddf7f3b0066bee36cb"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300000.mp4": {
+      "bytes": 2443286,
+      "sha256": "12d5a7832ec6d65b908c530f0ed9ddce27002f4cbcfc820131c3cbdb2fc7c7a0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300001.mp4": {
+      "bytes": 2401982,
+      "sha256": "443da4b49f5de6913e4ff0c3151fa5fe8ed4bad4589e1e2be47c5b94051f9294"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300002.mp4": {
+      "bytes": 1990829,
+      "sha256": "b00a688850d17a0b5db9541c69984bf418284e40d8527c35981b35e0c9bbd981"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300003.mp4": {
+      "bytes": 1641714,
+      "sha256": "43cc55b3d1bd8811317937b7edc4b8c82ea7965f84982cd419524fa95245d624"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300004.mp4": {
+      "bytes": 2413966,
+      "sha256": "94bfbcd21e00ff2fc611c13488c34396d89ba6a7b8a92cf2f6013ff6f548525a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300005.mp4": {
+      "bytes": 878805,
+      "sha256": "655372144c928a6584aacd3867fe58417651d8f2d694a1137b9113fc12a028e6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300006.mp4": {
+      "bytes": 2544769,
+      "sha256": "6f367923291292de94badbc643ff6c55e39eee74fa23d33d29a7ee1635694dea"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300007.mp4": {
+      "bytes": 1146762,
+      "sha256": "ab26648964e912811aba4a37c2e9bb662da306ea4bd9cc600fb72bf3c9ea61af"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300008.mp4": {
+      "bytes": 820338,
+      "sha256": "7c1241870d3434566ce84ae63dfd88afa5ce3312f0d1a164e84d828bacf06b76"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\blocks_ranking_size-300009.mp4": {
+      "bytes": 2448354,
+      "sha256": "9577485369e10e5df9873bfcda0bb2ce668668cd3855a54f66f358509924638a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300000.mp4": {
+      "bytes": 2474224,
+      "sha256": "36266f642dfe0f268c4331ef649e3d769eb7b44942f8b218a805b3644bf3da6d"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300001.mp4": {
+      "bytes": 1055247,
+      "sha256": "f9ca707775fe19b483c2199a62debebcf8d905bbe4ee1cd10dcd06d870864146"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300002.mp4": {
+      "bytes": 2328498,
+      "sha256": "972eb99c3c8c274e40c8eb117dc43809b2c4fe8868be84226778bc2e1f435927"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300003.mp4": {
+      "bytes": 1105694,
+      "sha256": "de85fa18fcd59e635ba823b4da0b68862043b058193adeb169030a8c38e27876"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300004.mp4": {
+      "bytes": 1046461,
+      "sha256": "fe6cfbf7ed7de3e2e210593d7bada0e0e63b6035d86d11d58dc22a499316e7c7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300005.mp4": {
+      "bytes": 1095170,
+      "sha256": "30e5a53de47ceb549ba6b023c28117f55ab46788aa5e0161057bfb82dee83293"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300006.mp4": {
+      "bytes": 1062311,
+      "sha256": "7e8660ad46e578179e7e07e9c9518e824192013e42850a11f5ffee86e06fe422"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300007.mp4": {
+      "bytes": 995368,
+      "sha256": "3bb5cb26d45ab22043511d5cd0815907a4cf1fbc6383008eba2ceff9e6cda96f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300008.mp4": {
+      "bytes": 1196243,
+      "sha256": "0b481052583cd89accd83f6f60ca9ab0a886e4e8e05a5628f0df03f5fff61aa3"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B42\\stack_blocks_three-300009.mp4": {
+      "bytes": 1057990,
+      "sha256": "eeed15d0778ca3ad30a237a8adad8d1b3919ddaba883e160398b8955476d5d8c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300000.mp4": {
+      "bytes": 1392013,
+      "sha256": "69b3b3e2b6f45cf2f48e2846dc12bb1b3f65fa13f1c2e9ac24f9290be97736f0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300001.mp4": {
+      "bytes": 1198667,
+      "sha256": "2a4ce02ade95a6252fb71619614c11139e1cf9a2a29cf31dffd89706aca52a82"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300002.mp4": {
+      "bytes": 1955986,
+      "sha256": "d598da0e0d57d68e5c9cd14be691e2e9a65b453b14cd8dd4b97a864c0c8ce113"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300003.mp4": {
+      "bytes": 1247820,
+      "sha256": "5cd71f88acec9fdb559ab223807044e9f7ffe5f0f0fc686a7c2cf2fcd5d0f317"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300004.mp4": {
+      "bytes": 1116914,
+      "sha256": "268aa5ed5be0e069eb8700e089b1d4ec91fa267c3b177e31730d6333aaaaeba6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300005.mp4": {
+      "bytes": 909230,
+      "sha256": "d6d122096026c6d358ffb9d3c8efdf2ec2db9afb78995d1c9405981f4a036041"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300006.mp4": {
+      "bytes": 1818720,
+      "sha256": "5313c902239b8359c70690b6c6bdef74a8bef080ccbb8b74a0b17d6b1e6eabb6"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300007.mp4": {
+      "bytes": 1163954,
+      "sha256": "caa62011cc9ae8fecd29749b6248a8cf7d8b6c787345e2e4dd0349b06f4686ad"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300008.mp4": {
+      "bytes": 2106998,
+      "sha256": "3a1bb6f11a481b23842f4318df5cda1135b7dcb4b7b293c4951b7e6ee96a4e1e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\blocks_ranking_size-300009.mp4": {
+      "bytes": 904025,
+      "sha256": "e5b71596398de25177df998a3b9f67793fb785807b82fe8f2377f2f6f35eccd8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300000.mp4": {
+      "bytes": 2528797,
+      "sha256": "2c2e66c1d46048a86d0f1ed5ba90e07d1c515e9da3ab853840798e4535b74417"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300001.mp4": {
+      "bytes": 1078283,
+      "sha256": "c26f28e145d87ff5a1b28b57f1601909dd270621a68a2e34a360a912ed549eff"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300002.mp4": {
+      "bytes": 2406756,
+      "sha256": "6cd1060afda05018f01b684e80de2f9ff8bf03e4f952cd3898bec5836723ad29"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300003.mp4": {
+      "bytes": 1126570,
+      "sha256": "876e95bdd1eef783d206015043e407e7502ddb1857c703d99e9024d9a5bfbbc0"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300004.mp4": {
+      "bytes": 1040461,
+      "sha256": "9525599dd6eed34d23300a6c9956cde82406673197b90f17f8ac00e85edcfe87"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300005.mp4": {
+      "bytes": 976767,
+      "sha256": "3b405b7f1e125537bfbbb423bfbf3a248ff0bc70c5d4b3f4ec3efd0e5dcdfbbd"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300006.mp4": {
+      "bytes": 1072832,
+      "sha256": "dc481504dd364f0898179935ddab896c81f81800cc1b4c8760fd90f959ee001a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300007.mp4": {
+      "bytes": 1001425,
+      "sha256": "38325d34bdd33c5a1d49513a2ae74485e07bb545797e7044d547dee2b0ded3b7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300008.mp4": {
+      "bytes": 1188975,
+      "sha256": "d21bb67bfa450c3d01e1457cdc2fe9d930edea0a9252e5f351c1f59309da72c5"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-B43\\stack_blocks_three-300009.mp4": {
+      "bytes": 1136499,
+      "sha256": "963370c187e07959aca1aab714d825471c9febc67c5ccc467a75caf1c3922635"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300000.mp4": {
+      "bytes": 1846663,
+      "sha256": "ec3fc7e13b55dca4336fb525e61095d5b2b58b8606df6b4a3060af2581eb7b05"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300001.mp4": {
+      "bytes": 2439483,
+      "sha256": "965fb04a4023315392347620984f48499f4803191b545548783babd883af7a5c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300002.mp4": {
+      "bytes": 2293170,
+      "sha256": "f508f625e0d1d9b56a0122d2ebf31498bde38890cf6de27f0c363903bb51a18b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300003.mp4": {
+      "bytes": 941569,
+      "sha256": "355f973fd152137aa5ac0bff9a999c3e5ae882c41d6cf091c9e35b03761e4bad"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300004.mp4": {
+      "bytes": 1128846,
+      "sha256": "bdd552134ef8ff711d31c42461789ae11ad678b4aa60c7c2163571823fc66db8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300005.mp4": {
+      "bytes": 904952,
+      "sha256": "7738c9c7f31a12eec81ca2178112443c25d947b584045bde894115cf0ffc4be5"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300006.mp4": {
+      "bytes": 1177710,
+      "sha256": "25a2afd1a8b4d2f0b75c15f525564b717fb4fc14e744e4b1bfe840e472cb07de"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300007.mp4": {
+      "bytes": 1140982,
+      "sha256": "ff078556d7c96e1f5d1a3e66623c46c089f8b2caf2cc310b008d6cd72678d75e"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300008.mp4": {
+      "bytes": 1943043,
+      "sha256": "471dbb703b20c72d028cd899388425dfa0ffbebb6d475cc662afcc9d06b17e3f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\blocks_ranking_size-300009.mp4": {
+      "bytes": 2250530,
+      "sha256": "7649f0c06b5790cc0426f4406220dc7e8c00c63b4fa7f5b95f405c0d630096ad"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300000.mp4": {
+      "bytes": 3177762,
+      "sha256": "9feb1feba35c9cd7b04f06399ff0c8587be8d4cdfd230fe05d657ecf1d720c47"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300001.mp4": {
+      "bytes": 1101015,
+      "sha256": "c3a09800152ddc283cd38286117bf1d53d85d1f5a860b5141cf0a6001a28a189"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300002.mp4": {
+      "bytes": 2411748,
+      "sha256": "3b4f0af694f458d6be60b64c007e8abfcd0b11f3c0c3512777791464769163b1"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300003.mp4": {
+      "bytes": 1116216,
+      "sha256": "f8bbc3ae308bea85ff0d1495c86783bf31ef235c2888285bdd094079deebb565"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300004.mp4": {
+      "bytes": 1036429,
+      "sha256": "82a7be49153d74e660984d86f49999cb8f1443b56085bc50b686c2e226ed6663"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300005.mp4": {
+      "bytes": 1092033,
+      "sha256": "facac4908ec623d1110e3eef09936cdda132bce424a11d71c484525cf5c090fd"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300006.mp4": {
+      "bytes": 1073010,
+      "sha256": "61d1c08ddf0c47cb85f99c7c0326c3b32ff9469f146e08c870937ce099706218"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300007.mp4": {
+      "bytes": 1014394,
+      "sha256": "90f16327ac31580ebf50ae6ae03f5f659b01aa0977c349ac4f9a41604d75e482"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300008.mp4": {
+      "bytes": 1201902,
+      "sha256": "1e0ac9474215f7ac6ff6742b64eec2bda8c722b8718bf1a4d6fc0a4f101f97dd"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-42\\stack_blocks_three-300009.mp4": {
+      "bytes": 1072502,
+      "sha256": "1964e10941b84e82b6e80b3213c8b782038b3449fa8bb7753f88aae084d041f9"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300000.mp4": {
+      "bytes": 1851669,
+      "sha256": "8599900cececaf713465bcbde50c407925e5abdc49be2bc4ae96f7798bb05b9f"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300001.mp4": {
+      "bytes": 1242733,
+      "sha256": "4a3fe81c288d508e76f5c5f8e44b64d60cc4f60779bef6680e1e95c862299a9b"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300002.mp4": {
+      "bytes": 2095761,
+      "sha256": "726190a2259541551d034b2ccd4cce82485e52cafb38570ac5b04f1d936625f1"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300003.mp4": {
+      "bytes": 858875,
+      "sha256": "fdb941f5cb21611b6708f0e767c8eaa8c0a923b8cca93d7c819f5e2f9ce8ae78"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300004.mp4": {
+      "bytes": 1397799,
+      "sha256": "15974bea67643d8107522ede0ec6b6c172013bec48479eb5c493062b75322616"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300005.mp4": {
+      "bytes": 919802,
+      "sha256": "91e779fa809b315b9082a0189105064114c417f8a43ae2cb0402c060e127f8a2"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300006.mp4": {
+      "bytes": 1281497,
+      "sha256": "dbed17f7c9cc2e9f524b99102bcff69b3940c48d25b9c442ce3ecc7fe526f729"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300007.mp4": {
+      "bytes": 1145537,
+      "sha256": "26b3657d51c1f46e0f2d45638043227be62265973a9e9e990aa8ebec0567ddd7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300008.mp4": {
+      "bytes": 1846530,
+      "sha256": "cd86d83e9cde5fb2a5db39cab8eb48391bf2024964a990f7660a004130e5137a"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\blocks_ranking_size-300009.mp4": {
+      "bytes": 927946,
+      "sha256": "c91f02e59313c6cdb4af60c070d1361e7ea9046fa528e992419dda20e4c8efeb"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300000.mp4": {
+      "bytes": 2786874,
+      "sha256": "d7dabad56e2a80fb501965915ed5c813e36b6c549e443dca761cd2f20170d9de"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300001.mp4": {
+      "bytes": 1092733,
+      "sha256": "ceb3607d7479441cb189b7be6b03ef8c20b9996f3018ba450da716cbf3b386d8"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300002.mp4": {
+      "bytes": 2401421,
+      "sha256": "8a374900a76e9bebf0dcaa4162a1158a29bb6f9c5d6705333bea52c673a21a01"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300003.mp4": {
+      "bytes": 1121946,
+      "sha256": "3048c953e29cd96c69c345602be225a5892f6212cc7766450e33dc05e95f23b7"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300004.mp4": {
+      "bytes": 1036222,
+      "sha256": "cb26be7291777bbbe9ce022fdd7d1fe2e724a8166ff60374d06630ea55ea5b90"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300005.mp4": {
+      "bytes": 1187380,
+      "sha256": "90d9c98eb96817446d4ff3e9bf731c6ced90aed648101558ec81891a52c1f394"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300006.mp4": {
+      "bytes": 1071749,
+      "sha256": "46e8959e8f88adab712e2c32047de8872e5b6e227f01852760022c3ef5fe7933"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300007.mp4": {
+      "bytes": 998672,
+      "sha256": "b13f4fefd7c8679b4e0875c7acfbf558c4fb2937b1c37ece66c899709facb00c"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300008.mp4": {
+      "bytes": 1192586,
+      "sha256": "7bb6ee50581a5055341654527d79097b8f63bf4591bec029cf3f02058aaa9354"
+    },
+    "E:\\AAAwork\\PI_study\\pi05-vggt\\results\\robotwin\\spatial_fresh_v1\\eval-C01-43\\stack_blocks_three-300009.mp4": {
+      "bytes": 1074318,
+      "sha256": "037232d23871178e69211a396f06e54f28aedd382da76f51ee4993600dfc60bf"
+    }
+  }
+}

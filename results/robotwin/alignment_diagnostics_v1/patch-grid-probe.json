@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "device": "CPU",
+  "method": "Apply the exact cached-teacher torch bilinear interpolation to normalized patch-center coordinate channels",
+  "current_align_corners": true,
+  "teacher_grid": 37,
+  "student_grid": 16,
+  "x_offsets_source_pixels": [
+    -5.675675868988037,
+    -4.918918609619141,
+    -4.162158966064453,
+    -3.4054040908813477,
+    -2.648639678955078,
+    -1.8918895721435547,
+    -1.1351299285888672,
+    -0.37837982177734375,
+    0.37837982177734375,
+    1.1351394653320312,
+    1.8918991088867188,
+    2.6486587524414062,
+    3.4054183959960938,
+    4.162178039550781,
+    4.918937683105469,
+    5.675678253173828
+  ],
+  "maximum_x_offset_source_pixels": 5.675678253173828,
+  "maximum_y_offset_valid_rows_source_pixels": 4.162178039550781,
+  "alternative_align_corners_false_maximum_offset_source_pixels": 9.5367431640625e-06,
+  "teacher_targets_modified": false,
+  "student_source_square_pixels": 320,
+  "caveat": "Patch centers are geometry metadata; learned receptive fields can extend beyond patches"
+}

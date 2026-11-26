@@ -1,0 +1,9 @@
+{
+  "restarted_at": "2026-11-23T18:09:34.344307+08:00",
+  "budget_deadline": "2026-11-23T21:21:19.926022+08:00",
+  "remaining_seconds": 11505,
+  "session": "robotwin_spatial_resume",
+  "environment_repair_verified": true,
+  "no_BC_training_repeated": true,
+  "retained_failed_attempts": 2
+}

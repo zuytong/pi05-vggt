@@ -1,0 +1,34 @@
+[
+  {
+    "task": "stack_blocks_three",
+    "episode": "episode_0000001",
+    "frame": 123,
+    "path": "raw/stack_blocks_three/episode_0000001.hdf5",
+    "prompt": "Relocate red block, green block, and blue block to the table's center, stacking blue block over green block and green block over red block.",
+    "teacher": "stack_blocks_three_episode_0000001_0123.npy"
+  },
+  {
+    "task": "stack_blocks_three",
+    "episode": "episode_0000032",
+    "frame": 115,
+    "path": "raw/stack_blocks_three/episode_0000032.hdf5",
+    "prompt": "Place red block, green block, and blue block at the center, then stack blue block onto green block and green block onto red block.",
+    "teacher": "stack_blocks_three_episode_0000032_0115.npy"
+  },
+  {
+    "task": "blocks_ranking_size",
+    "episode": "episode_0000031",
+    "frame": 112,
+    "path": "raw/blocks_ranking_size/episode_0000031.hdf5",
+    "prompt": "Use the right arm, the right arm, and the left arm to bring large block, medium block, small block to the center.",
+    "teacher": "blocks_ranking_size_episode_0000031_0112.npy"
+  },
+  {
+    "task": "blocks_ranking_size",
+    "episode": "episode_0000001",
+    "frame": 114,
+    "path": "raw/blocks_ranking_size/episode_0000001.hdf5",
+    "prompt": "Use the left arm, the right arm, the right arm to place large block, medium block, and small block by size at the center.",
+    "teacher": "blocks_ranking_size_episode_0000001_0114.npy"
+  }
+]

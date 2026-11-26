@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-11-23",
+  "run_directory": "/data/pi_robotwin_vggt/experiments/spatial_low_alignment_v1",
+  "reference_run": "/data/pi_robotwin_vggt/experiments/spatial_v1",
+  "diagnostic_run": "/data/pi_robotwin_vggt/experiments/spatial_diagnostics_v1",
+  "authorization": "The user approved the staged diagnosis followed by a single-factor lower-alignment-weight test",
+  "launch_gate": "Both diagnostic seeds complete with strict B/C0 equivalence; review the same-parameter gradient measurements before launch",
+  "training_seeds": [42, 43],
+  "updates_per_seed": 500,
+  "learning_change": "Alignment loss weight 0.1 to 0.01",
+  "starting_point": "The same official RoboTwin checkpoint with fresh matched LoRA and projector initialization, not continuation from C500",
+  "unchanged": ["training and validation trajectories", "training sample sequence", "noise seeds", "optimizer and learning rate", "model and teacher source", "alignment layer", "LoRA rank", "teacher interpolation grid and target cache"],
+  "checkpoint_retention": "Save only the predetermined final update; retain all update logs, initial parameter hashes and verification reports",
+  "validation": "Reevaluate all 40 validation anchors for original B, original C0.1 and new C0.01 at both seeds through one shared compiled action-loss function",
+  "candidate_review_rule": "C0.01 improves over C0.1 in both seeds and is within ten percent of B action-validation loss in both seeds",
+  "interpretation": "This gate supports reviewing a new fixed-case rollout experiment; validation losses do not establish closed-loop success gains",
+  "new_rollout_episodes": 0,
+  "automatic_D_training": false,
+  "automatic_hyperparameter_search": false,
+  "maximum_compute_seconds": 1800,
+  "shared_deadline": "One hour after the diagnosis launch; this stage does not extend that deadline",
+  "minimum_free_bytes_after_planned_checkpoints": 2147483648
+}

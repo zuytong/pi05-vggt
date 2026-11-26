@@ -1,0 +1,26 @@
+{
+  "user_authorized_resume": true,
+  "authorization_date": "2026-11-23",
+  "instruction": "Continue the subsequent experiments",
+  "groups": [
+    "B",
+    "C"
+  ],
+  "training_seeds": [
+    42,
+    43
+  ],
+  "updates_per_group_per_seed": 500,
+  "new_evaluation_episodes": 80,
+  "strategy_seed": 0,
+  "reuse_baseline_and_frozen_cases": true,
+  "change_frozen_model_or_data_processing": false,
+  "download_additional_data": false,
+  "run_D_or_search_hyperparameters": false,
+  "previous_started_at": "2026-11-21T22:47:01+08:00",
+  "previous_stopped_at": "2026-11-21T23:27:55+08:00",
+  "previous_execution_seconds": 2454,
+  "remaining_execution_seconds": 11946,
+  "budget_rule": "The original four-hour compute allowance excludes the user-requested pause",
+  "technical_error": "Stop and preserve completed artifacts; do not replace cases"
+}

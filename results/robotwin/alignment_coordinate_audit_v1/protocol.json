@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-11-25T16:38:07+0800",
+  "purpose": "Read-only audit of actual teacher/student image geometry, layout, masks and consumed targets",
+  "training_runs": 0,
+  "writes_to_existing_cache": false,
+  "cpu_geometry_probes": true,
+  "optional_real_teacher_validation_samples": 4,
+  "output": "/home/ubuntu/robotwin_evaluations/alignment_coordinate_audit_v1",
+  "initial_sha256": {
+    "/data/pi_robotwin_vggt/experiments/spatial_v1/data/manifest.json": "d8f941e5134a9cdcf086a9f7e66fc9fcf711a9817570470cfbf076d2d12fe81f",
+    "/data/pi_robotwin_vggt/experiments/spatial_v1/data/teacher/specification.json": "4195d030b0f414179f107c41e5fd89d2810ed46d9189b8b36e79cefcaa1c8de7",
+    "/data/pi_robotwin_vggt/experiments/spatial_v1/data/teacher-verification.json": "5137cf3fba9965865ce8df7b506f9b15e23f4754b516c264e65882cc14cc7788",
+    "/data/pi_robotwin_vggt/experiments/spatial_v1/data/valid-patches.npy": "a832883b4d1faaaf579e45a2ba7d75e4cd5d5efe4955674a8944496b9fadb925",
+    "/data/pi_robotwin_vggt/experiments/spatial_v1/tools/probe_teacher.py": "dce45200ee71058c023883a15efd5742ea6fa84f63824f66b0a4806b3ef2ed2a",
+    "/data/pi_robotwin_vggt/experiments/spatial_v1/tools/cache_teacher.py": "75715fdf7c43975f5a943a767ab3e68fc09d1e5f2eab546d0ba86c966df8ee94"
+  }
+}

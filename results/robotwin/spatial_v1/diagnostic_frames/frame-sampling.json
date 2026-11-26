@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "files": [
+    "stack_blocks_three-200004.png",
+    "stack_blocks_three-200010.png",
+    "blocks_ranking_size-200002.png",
+    "blocks_ranking_size-200006.png"
+  ],
+  "selection": "Four seed-42 B-success C-failure cases; A, B42 and C42 head-camera samples",
+  "timing": "Frame index n precedes action n+1; traces record state after each action"
+}

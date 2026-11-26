@@ -1,0 +1,15 @@
+{
+  "status": "launched",
+  "started_at": "2026-11-21T11:02:31.441806+08:00",
+  "session": "pi_c43_followup",
+  "runtime_cap_hours": 6,
+  "new_training_group": "C",
+  "training_seed": 43,
+  "evaluation_policy_seeds": [
+    0,
+    1
+  ],
+  "episodes_planned": 1000,
+  "D_re_evaluation": false,
+  "cross_instance_reference_acknowledged": true
+}

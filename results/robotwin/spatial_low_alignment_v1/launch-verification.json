@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "started_at": "2026-11-23T21:41:38.996991+08:00",
+  "maximum_finish_at": "2026-11-23T22:12:23.996991+08:00",
+  "shared_deadline": "2026-11-23T22:30:14.470683+08:00",
+  "source_archive_sha256": "587bd6b52ac9581ed048b92cd337262bc990e487eef3daec4492249923e17672",
+  "strict_equivalence_passed": true,
+  "diagnostic_gradient_review": {
+    "42": {
+      "samples": 8,
+      "median_cosine": -0.027339412830770016,
+      "negative_cosine_fraction": 0.625,
+      "median_weighted_norm_ratio_0_1": 0.8357695332219367,
+      "median_weighted_norm_ratio_0_01": 0.08357695332219367,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43": {
+      "samples": 8,
+      "median_cosine": -0.024336358532309532,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.4179783082207491,
+      "median_weighted_norm_ratio_0_01": 0.041797830822074916,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    }
+  },
+  "decision": "Test the one prescribed smaller coefficient with the original teacher targets; evaluate validation only",
+  "free_bytes_before": 3480010752,
+  "planned_checkpoint_bytes": 719277388,
+  "minimum_reserve_bytes": 2147483648,
+  "new_rollouts": 0,
+  "session": "robotwin_low_alignment_validation"
+}

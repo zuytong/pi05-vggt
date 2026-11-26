@@ -1,0 +1,215 @@
+{
+  "status": "validated",
+  "date": "2026-11-19",
+  "mode": "offline",
+  "current_failure_videos_reviewed": 110,
+  "current_failure_decoded_frames": 57200,
+  "review_method": "Manual temporal review of 53 indexed frames per current failure; 53 matched reference videos reviewed using temporal sheets.",
+  "continuous_full_frame_playback_claimed": false,
+  "reference_videos_reviewed": 53,
+  "verified_local_video_files": 540,
+  "category_counts": {
+    "grasp_stall": {
+      "B": 25,
+      "D": 21,
+      "total": 46
+    },
+    "collision_topple": {
+      "B": 4,
+      "D": 0,
+      "total": 4
+    },
+    "drop_or_topple": {
+      "B": 3,
+      "D": 8,
+      "total": 11
+    },
+    "closure_stall": {
+      "B": 4,
+      "D": 4,
+      "total": 8
+    },
+    "placement_stall": {
+      "B": 11,
+      "D": 15,
+      "total": 26
+    },
+    "near_goal_unconfirmed": {
+      "B": 4,
+      "D": 4,
+      "total": 8
+    },
+    "unstable_placement": {
+      "B": 0,
+      "D": 5,
+      "total": 5
+    },
+    "placement_outside_target": {
+      "B": 1,
+      "D": 0,
+      "total": 1
+    },
+    "transport_stall": {
+      "B": 1,
+      "D": 0,
+      "total": 1
+    }
+  },
+  "exclusive_failure_counts": {
+    "B": {
+      "grasp_stall": 10,
+      "collision_topple": 3,
+      "near_goal_unconfirmed": 4,
+      "placement_stall": 8,
+      "placement_outside_target": 1,
+      "drop_or_topple": 2,
+      "transport_stall": 1,
+      "closure_stall": 4
+    },
+    "D": {
+      "drop_or_topple": 5,
+      "grasp_stall": 8,
+      "closure_stall": 4,
+      "placement_stall": 11,
+      "near_goal_unconfirmed": 4,
+      "unstable_placement": 5
+    }
+  },
+  "late_progress_secondary_flag": 37,
+  "task_results": [
+    {
+      "task_id": 0,
+      "name": "字母汤罐＋番茄酱入篮",
+      "B42": 93,
+      "D42": 97,
+      "B43": 95,
+      "D43": 96,
+      "effect42_successes": 4,
+      "effect43_successes": 1,
+      "effect_change_successes": -3
+    },
+    {
+      "task_id": 1,
+      "name": "奶酪盒＋黄油入篮",
+      "B42": 99,
+      "D42": 100,
+      "B43": 100,
+      "D43": 100,
+      "effect42_successes": 1,
+      "effect43_successes": 0,
+      "effect_change_successes": -1
+    },
+    {
+      "task_id": 2,
+      "name": "开炉后放摩卡壶",
+      "B42": 96,
+      "D42": 98,
+      "B43": 100,
+      "D43": 98,
+      "effect42_successes": 2,
+      "effect43_successes": -2,
+      "effect_change_successes": -4
+    },
+    {
+      "task_id": 3,
+      "name": "碗放底层抽屉并关合",
+      "B42": 96,
+      "D42": 99,
+      "B43": 100,
+      "D43": 95,
+      "effect42_successes": 3,
+      "effect43_successes": -5,
+      "effect_change_successes": -8
+    },
+    {
+      "task_id": 4,
+      "name": "白、黄两杯放指定盘",
+      "B42": 98,
+      "D42": 94,
+      "B43": 97,
+      "D43": 94,
+      "effect42_successes": -4,
+      "effect43_successes": -3,
+      "effect_change_successes": 1
+    },
+    {
+      "task_id": 5,
+      "name": "书放收纳架后格",
+      "B42": 99,
+      "D42": 99,
+      "B43": 99,
+      "D43": 98,
+      "effect42_successes": 0,
+      "effect43_successes": -1,
+      "effect_change_successes": -1
+    },
+    {
+      "task_id": 6,
+      "name": "白杯放盘＋布丁放盘右侧",
+      "B42": 89,
+      "D42": 97,
+      "B43": 93,
+      "D43": 94,
+      "effect42_successes": 8,
+      "effect43_successes": 1,
+      "effect_change_successes": -7
+    },
+    {
+      "task_id": 7,
+      "name": "字母汤罐＋奶酪入篮",
+      "B42": 99,
+      "D42": 99,
+      "B43": 98,
+      "D43": 98,
+      "effect42_successes": 0,
+      "effect43_successes": 0,
+      "effect_change_successes": 0
+    },
+    {
+      "task_id": 8,
+      "name": "两只摩卡壶放炉上",
+      "B42": 73,
+      "D42": 77,
+      "B43": 71,
+      "D43": 76,
+      "effect42_successes": 4,
+      "effect43_successes": 5,
+      "effect_change_successes": 1
+    },
+    {
+      "task_id": 9,
+      "name": "目标杯入微波炉并关门",
+      "B42": 96,
+      "D42": 93,
+      "B43": 94,
+      "D43": 94,
+      "effect42_successes": -3,
+      "effect43_successes": 0,
+      "effect_change_successes": 3
+    }
+  ],
+  "termination": {
+    "rule": "520 action steps",
+    "failure_count": 110,
+    "wall_clock_timeout": false
+  },
+  "training_seed_effects_pp": {
+    "42": 1.5,
+    "43": -0.4
+  },
+  "effect_change_successes": -19,
+  "drawer_and_pudding_change_successes": -15,
+  "unconfirmed": [
+    "Exact simulator success subpredicates",
+    "Contact and joint states",
+    "Separate effects of training RNG components",
+    "Isolated PE effect at training seed 43"
+  ],
+  "paired_training_verification": {
+    "status": "passed",
+    "paired_steps": 1000,
+    "identical_initial_adapters": true,
+    "identical_sample_order": true,
+    "sample_positions_different_from_seed42": 1000
+  }
+}

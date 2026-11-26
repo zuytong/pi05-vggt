@@ -1,0 +1,6 @@
+{
+  "revision": "ea8b21121ebb3cd201ff5b3fe361944ac94eda3f",
+  "original_sha256": "76a12a3ce2254c019e5c291e29c99b421dabbb0c6e0b9ec24db9155b2dcf81f5",
+  "configured_sha256": "7cebb5b4fb0a66d4ae46024bd1b1ff2a59f8a5904ddc2c749a9a5a47b118c46f",
+  "change": "OIDN to OptiX; same renderer configuration for all experiment groups"
+}

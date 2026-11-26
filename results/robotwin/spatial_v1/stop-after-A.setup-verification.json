@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-11-21T23:11:16.283555+08:00",
+  "queued_BC_cancelled": true,
+  "stop_guard_started": true,
+  "source_sha256": "e0fd96c01a9b464122f61fbf79939fd445d437637d081b49be4d3e713bb1ced2",
+  "will_stop_data_download_after_A": true,
+  "will_preserve_all_artifacts": true
+}

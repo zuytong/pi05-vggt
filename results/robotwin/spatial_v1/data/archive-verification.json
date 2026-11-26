@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "path": "dataset/stack_blocks_three/demo_clean.zip",
+      "size_bytes": 937479510,
+      "sha256": "39b52a471bbaca4f8ab19ecb6550e27976829db98d85a7404b4dc36c8d06da85",
+      "local_path": "/data/pi_robotwin_vggt/experiments/spatial_v1/data/verified-archives/stack_blocks_three.zip",
+      "full_archive_sha256_verified": true
+    },
+    {
+      "path": "dataset/blocks_ranking_size/demo_clean.zip",
+      "size_bytes": 872909162,
+      "sha256": "53877a55e1f42b3a9ce625995417291bce12789726ddc9d4cc1ab4a708cf411e",
+      "local_path": "/data/pi_robotwin_vggt/experiments/spatial_v1/data/verified-archives/blocks_ranking_size.zip",
+      "full_archive_sha256_verified": true
+    }
+  ],
+  "transport": "Four workers with eight-MiB ranges, partial-byte retries and full LFS SHA256 validation",
+  "frozen_data_preparation_sha256": "d5510c5fe4f2ec815353a8ac642e6431fec7fda072c0a67bd72f9bd89fe74620"
+}

@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "matching_rgb_accepted": true,
+  "different_rgb_rejected_before_actions": true,
+  "scope": "Actual evaluator guard AST; full simulator is checked during the upcoming fixed-case run"
+}

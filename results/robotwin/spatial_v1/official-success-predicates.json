@@ -1,0 +1,10 @@
+{
+  "stack_blocks_three": {
+    "source_sha256": "b19f1f1c5a3a2c7c7312a4e1b2e577ccd269ebb0c444c287fecbc16ff5b47fb9",
+    "function": "def check_success(self):\n        block1_pose = self.block1.get_pose().p\n        block2_pose = self.block2.get_pose().p\n        block3_pose = self.block3.get_pose().p\n        eps = [0.025, 0.025, 0.012]\n\n        return (np.all(abs(block2_pose - np.array(block1_pose[:2].tolist() + [block1_pose[2] + 0.05])) < eps)\n                and np.all(abs(block3_pose - np.array(block2_pose[:2].tolist() + [block2_pose[2] + 0.05])) < eps)\n                and self.is_left_gripper_open() and self.is_right_gripper_open())"
+  },
+  "blocks_ranking_size": {
+    "source_sha256": "18ddb8ca5465f450ef03db292bcfc22e8e795fcb397f104fc24213a5fa063696",
+    "function": "def check_success(self):\n        block1_pose = self.block1.get_pose().p\n        block2_pose = self.block2.get_pose().p\n        block3_pose = self.block3.get_pose().p\n\n        eps = [0.13, 0.03]\n\n        return (np.all(abs(block1_pose[:2] - block2_pose[:2]) < eps)\n                and np.all(abs(block2_pose[:2] - block3_pose[:2]) < eps) and block1_pose[0] < block2_pose[0]\n                and block2_pose[0] < block3_pose[0] and self.is_left_gripper_open() and self.is_right_gripper_open())"
+  }
+}

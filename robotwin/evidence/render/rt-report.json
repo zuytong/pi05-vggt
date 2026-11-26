@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "display_present": false,
+  "sapien_version": "3.0.0b1",
+  "gpu": "NVIDIA GeForce RTX 5090, 595.58.03, 32607 MiB",
+  "frame_shape": [
+    240,
+    320,
+    3
+  ],
+  "red_pixels": 3470,
+  "rgb_std": 28.77502389593395,
+  "shader": "rt",
+  "seconds": 2.3670960050003487
+}

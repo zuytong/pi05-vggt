@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "zero_lora_max_abs_difference": 0.0,
+  "action_shape": [
+    50,
+    14
+  ],
+  "seed_reset_repeatable": true,
+  "image_masks": [
+    true,
+    true,
+    true
+  ]
+}

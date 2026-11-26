@@ -1,0 +1,808 @@
+{
+  "passed": true,
+  "videos": 100,
+  "frames": 73775,
+  "verified_at": "2026-11-24T01:50:33+0800",
+  "records": [
+    {
+      "path": "eval-A/blocks_ranking_size-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "679",
+      "expected_frames": 679
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "461",
+      "expected_frames": 461
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "583",
+      "expected_frames": 583
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-A/blocks_ranking_size-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "455",
+      "expected_frames": 455
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "469",
+      "expected_frames": 469
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "459",
+      "expected_frames": 459
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "451",
+      "expected_frames": 451
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "418",
+      "expected_frames": 418
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "455",
+      "expected_frames": 455
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "439",
+      "expected_frames": 439
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "481",
+      "expected_frames": 481
+    },
+    {
+      "path": "eval-A/stack_blocks_three-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "457",
+      "expected_frames": 457
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "449",
+      "expected_frames": 449
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "582",
+      "expected_frames": 582
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "417",
+      "expected_frames": 417
+    },
+    {
+      "path": "eval-B42/blocks_ranking_size-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "457",
+      "expected_frames": 457
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "459",
+      "expected_frames": 459
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "437",
+      "expected_frames": 437
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "457",
+      "expected_frames": 457
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "456",
+      "expected_frames": 456
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "445",
+      "expected_frames": 445
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "489",
+      "expected_frames": 489
+    },
+    {
+      "path": "eval-B42/stack_blocks_three-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "451",
+      "expected_frames": 451
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "698",
+      "expected_frames": 698
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "630",
+      "expected_frames": 630
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "606",
+      "expected_frames": 606
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "567",
+      "expected_frames": 567
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "471",
+      "expected_frames": 471
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "598",
+      "expected_frames": 598
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B43/blocks_ranking_size-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "469",
+      "expected_frames": 469
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "460",
+      "expected_frames": 460
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "484",
+      "expected_frames": 484
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "440",
+      "expected_frames": 440
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "429",
+      "expected_frames": 429
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "455",
+      "expected_frames": 455
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "444",
+      "expected_frames": 444
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "490",
+      "expected_frames": 490
+    },
+    {
+      "path": "eval-B43/stack_blocks_three-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "478",
+      "expected_frames": 478
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "448",
+      "expected_frames": 448
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "573",
+      "expected_frames": 573
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "460",
+      "expected_frames": 460
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "581",
+      "expected_frames": 581
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "583",
+      "expected_frames": 583
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-42/blocks_ranking_size-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "468",
+      "expected_frames": 468
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "460",
+      "expected_frames": 460
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "440",
+      "expected_frames": 440
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "453",
+      "expected_frames": 453
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "457",
+      "expected_frames": 457
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "443",
+      "expected_frames": 443
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "489",
+      "expected_frames": 489
+    },
+    {
+      "path": "eval-C01-42/stack_blocks_three-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "457",
+      "expected_frames": 457
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "613",
+      "expected_frames": 613
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "407",
+      "expected_frames": 407
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "470",
+      "expected_frames": 470
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "607",
+      "expected_frames": 607
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "583",
+      "expected_frames": 583
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-43/blocks_ranking_size-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "469",
+      "expected_frames": 469
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300000.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300001.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "466",
+      "expected_frames": 466
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300002.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "1200",
+      "expected_frames": 1200
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300003.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "461",
+      "expected_frames": 461
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300004.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "452",
+      "expected_frames": 452
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300005.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "475",
+      "expected_frames": 475
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300006.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "455",
+      "expected_frames": 455
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300007.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "444",
+      "expected_frames": 444
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300008.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "487",
+      "expected_frames": 487
+    },
+    {
+      "path": "eval-C01-43/stack_blocks_three-300009.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 240,
+      "nb_frames": "449",
+      "expected_frames": 449
+    }
+  ]
+}

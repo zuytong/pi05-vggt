@@ -1,0 +1,362 @@
+[
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 300,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300006.mp4",
+    "source_sha256": "6f367923291292de94badbc643ff6c55e39eee74fa23d33d29a7ee1635694dea"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 500,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300006.mp4",
+    "source_sha256": "6f367923291292de94badbc643ff6c55e39eee74fa23d33d29a7ee1635694dea"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 1200,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300006.mp4",
+    "source_sha256": "6f367923291292de94badbc643ff6c55e39eee74fa23d33d29a7ee1635694dea"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 300,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300006.mp4",
+    "source_sha256": "25a2afd1a8b4d2f0b75c15f525564b717fb4fc14e744e4b1bfe840e472cb07de"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 500,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300006.mp4",
+    "source_sha256": "25a2afd1a8b4d2f0b75c15f525564b717fb4fc14e744e4b1bfe840e472cb07de"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 581,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300006.mp4",
+    "source_sha256": "25a2afd1a8b4d2f0b75c15f525564b717fb4fc14e744e4b1bfe840e472cb07de"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 300,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B43/blocks_ranking_size-300006.mp4",
+    "source_sha256": "5313c902239b8359c70690b6c6bdef74a8bef080ccbb8b74a0b17d6b1e6eabb6"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 500,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B43/blocks_ranking_size-300006.mp4",
+    "source_sha256": "5313c902239b8359c70690b6c6bdef74a8bef080ccbb8b74a0b17d6b1e6eabb6"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 1200,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B43/blocks_ranking_size-300006.mp4",
+    "source_sha256": "5313c902239b8359c70690b6c6bdef74a8bef080ccbb8b74a0b17d6b1e6eabb6"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "C01_43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 300,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-43/blocks_ranking_size-300006.mp4",
+    "source_sha256": "dbed17f7c9cc2e9f524b99102bcff69b3940c48d25b9c442ce3ecc7fe526f729"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "C01_43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 500,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-43/blocks_ranking_size-300006.mp4",
+    "source_sha256": "dbed17f7c9cc2e9f524b99102bcff69b3940c48d25b9c442ce3ecc7fe526f729"
+  },
+  {
+    "sheet": "ranking_300006.png",
+    "condition": "C01_43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300006,
+    "pre_action": 607,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-43/blocks_ranking_size-300006.mp4",
+    "source_sha256": "dbed17f7c9cc2e9f524b99102bcff69b3940c48d25b9c442ce3ecc7fe526f729"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 300,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300004.mp4",
+    "source_sha256": "94bfbcd21e00ff2fc611c13488c34396d89ba6a7b8a92cf2f6013ff6f548525a"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 500,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300004.mp4",
+    "source_sha256": "94bfbcd21e00ff2fc611c13488c34396d89ba6a7b8a92cf2f6013ff6f548525a"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 1200,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300004.mp4",
+    "source_sha256": "94bfbcd21e00ff2fc611c13488c34396d89ba6a7b8a92cf2f6013ff6f548525a"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 300,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300004.mp4",
+    "source_sha256": "bdd552134ef8ff711d31c42461789ae11ad678b4aa60c7c2163571823fc66db8"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 500,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300004.mp4",
+    "source_sha256": "bdd552134ef8ff711d31c42461789ae11ad678b4aa60c7c2163571823fc66db8"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 573,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300004.mp4",
+    "source_sha256": "bdd552134ef8ff711d31c42461789ae11ad678b4aa60c7c2163571823fc66db8"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 300,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B43/blocks_ranking_size-300004.mp4",
+    "source_sha256": "268aa5ed5be0e069eb8700e089b1d4ec91fa267c3b177e31730d6333aaaaeba6"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 500,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B43/blocks_ranking_size-300004.mp4",
+    "source_sha256": "268aa5ed5be0e069eb8700e089b1d4ec91fa267c3b177e31730d6333aaaaeba6"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "B43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 567,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B43/blocks_ranking_size-300004.mp4",
+    "source_sha256": "268aa5ed5be0e069eb8700e089b1d4ec91fa267c3b177e31730d6333aaaaeba6"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "C01_43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 300,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-43/blocks_ranking_size-300004.mp4",
+    "source_sha256": "15974bea67643d8107522ede0ec6b6c172013bec48479eb5c493062b75322616"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "C01_43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 500,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-43/blocks_ranking_size-300004.mp4",
+    "source_sha256": "15974bea67643d8107522ede0ec6b6c172013bec48479eb5c493062b75322616"
+  },
+  {
+    "sheet": "ranking_300004.png",
+    "condition": "C01_43",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300004,
+    "pre_action": 1200,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-43/blocks_ranking_size-300004.mp4",
+    "source_sha256": "15974bea67643d8107522ede0ec6b6c172013bec48479eb5c493062b75322616"
+  },
+  {
+    "sheet": "ranking_300003.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300003,
+    "pre_action": 450,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300003.mp4",
+    "source_sha256": "43cc55b3d1bd8811317937b7edc4b8c82ea7965f84982cd419524fa95245d624"
+  },
+  {
+    "sheet": "ranking_300003.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300003,
+    "pre_action": 533,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300003.mp4",
+    "source_sha256": "43cc55b3d1bd8811317937b7edc4b8c82ea7965f84982cd419524fa95245d624"
+  },
+  {
+    "sheet": "ranking_300003.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300003,
+    "pre_action": 650,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300003.mp4",
+    "source_sha256": "43cc55b3d1bd8811317937b7edc4b8c82ea7965f84982cd419524fa95245d624"
+  },
+  {
+    "sheet": "ranking_300003.png",
+    "condition": "B42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300003,
+    "pre_action": 1200,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42/blocks_ranking_size-300003.mp4",
+    "source_sha256": "43cc55b3d1bd8811317937b7edc4b8c82ea7965f84982cd419524fa95245d624"
+  },
+  {
+    "sheet": "ranking_300003.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300003,
+    "pre_action": 448,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300003.mp4",
+    "source_sha256": "355f973fd152137aa5ac0bff9a999c3e5ae882c41d6cf091c9e35b03761e4bad"
+  },
+  {
+    "sheet": "ranking_300003.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300003,
+    "pre_action": 448,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300003.mp4",
+    "source_sha256": "355f973fd152137aa5ac0bff9a999c3e5ae882c41d6cf091c9e35b03761e4bad"
+  },
+  {
+    "sheet": "ranking_300003.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300003,
+    "pre_action": 448,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300003.mp4",
+    "source_sha256": "355f973fd152137aa5ac0bff9a999c3e5ae882c41d6cf091c9e35b03761e4bad"
+  },
+  {
+    "sheet": "ranking_300003.png",
+    "condition": "C01_42",
+    "task": "blocks_ranking_size",
+    "environment_seed": 300003,
+    "pre_action": 448,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/blocks_ranking_size-300003.mp4",
+    "source_sha256": "355f973fd152137aa5ac0bff9a999c3e5ae882c41d6cf091c9e35b03761e4bad"
+  },
+  {
+    "sheet": "stack_300000.png",
+    "condition": "A",
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "pre_action": 400,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-A/stack_blocks_three-300000.mp4",
+    "source_sha256": "cbbdac5027ebe05acbf582533b2e2a7db990e824d2c303ce4695d7bbc28ce480"
+  },
+  {
+    "sheet": "stack_300000.png",
+    "condition": "A",
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "pre_action": 437,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-A/stack_blocks_three-300000.mp4",
+    "source_sha256": "cbbdac5027ebe05acbf582533b2e2a7db990e824d2c303ce4695d7bbc28ce480"
+  },
+  {
+    "sheet": "stack_300000.png",
+    "condition": "A",
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "pre_action": 452,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-A/stack_blocks_three-300000.mp4",
+    "source_sha256": "cbbdac5027ebe05acbf582533b2e2a7db990e824d2c303ce4695d7bbc28ce480"
+  },
+  {
+    "sheet": "stack_300000.png",
+    "condition": "A",
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "pre_action": 455,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-A/stack_blocks_three-300000.mp4",
+    "source_sha256": "cbbdac5027ebe05acbf582533b2e2a7db990e824d2c303ce4695d7bbc28ce480"
+  },
+  {
+    "sheet": "stack_300000.png",
+    "condition": "C01_42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "pre_action": 400,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/stack_blocks_three-300000.mp4",
+    "source_sha256": "9feb1feba35c9cd7b04f06399ff0c8587be8d4cdfd230fe05d657ecf1d720c47"
+  },
+  {
+    "sheet": "stack_300000.png",
+    "condition": "C01_42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "pre_action": 437,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/stack_blocks_three-300000.mp4",
+    "source_sha256": "9feb1feba35c9cd7b04f06399ff0c8587be8d4cdfd230fe05d657ecf1d720c47"
+  },
+  {
+    "sheet": "stack_300000.png",
+    "condition": "C01_42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "pre_action": 452,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/stack_blocks_three-300000.mp4",
+    "source_sha256": "9feb1feba35c9cd7b04f06399ff0c8587be8d4cdfd230fe05d657ecf1d720c47"
+  },
+  {
+    "sheet": "stack_300000.png",
+    "condition": "C01_42",
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "pre_action": 1200,
+    "source_video": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42/stack_blocks_three-300000.mp4",
+    "source_sha256": "9feb1feba35c9cd7b04f06399ff0c8587be8d4cdfd230fe05d657ecf1d720c47"
+  }
+]

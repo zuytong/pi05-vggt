@@ -1,0 +1,178 @@
+{
+  "status": "passed",
+  "catalog_videos": 400,
+  "failure_videos_decoded": 64,
+  "manual_review_method": "Six indexed frames per failed clip; denser review of two occluded microwave cases; seven matched success/failure pairs.",
+  "full_video_continuous_manual_review": false,
+  "failure_categories": {
+    "second_pot_away_from_stove": 34,
+    "late_placement_pending": 13,
+    "visible_topple_or_drop": 5,
+    "cup_outside_microwave": 4,
+    "cup_held_at_mouth": 6,
+    "cup_occluded_goal_unconfirmed": 2
+  },
+  "groups": [
+    {
+      "task_id": 8,
+      "policy_seed": 0,
+      "group": "B",
+      "episodes": 50,
+      "successes": 36,
+      "visual_failure_categories": {
+        "second_pot_away_from_stove": 8,
+        "late_placement_pending": 4,
+        "visible_topple_or_drop": 2
+      }
+    },
+    {
+      "task_id": 8,
+      "policy_seed": 0,
+      "group": "C",
+      "episodes": 50,
+      "successes": 39,
+      "visual_failure_categories": {
+        "second_pot_away_from_stove": 8,
+        "visible_topple_or_drop": 2,
+        "late_placement_pending": 1
+      }
+    },
+    {
+      "task_id": 8,
+      "policy_seed": 1,
+      "group": "B",
+      "episodes": 50,
+      "successes": 37,
+      "visual_failure_categories": {
+        "second_pot_away_from_stove": 8,
+        "late_placement_pending": 4,
+        "visible_topple_or_drop": 1
+      }
+    },
+    {
+      "task_id": 8,
+      "policy_seed": 1,
+      "group": "C",
+      "episodes": 50,
+      "successes": 36,
+      "visual_failure_categories": {
+        "second_pot_away_from_stove": 10,
+        "late_placement_pending": 4
+      }
+    },
+    {
+      "task_id": 9,
+      "policy_seed": 0,
+      "group": "B",
+      "episodes": 50,
+      "successes": 48,
+      "visual_failure_categories": {
+        "cup_outside_microwave": 1,
+        "cup_held_at_mouth": 1
+      }
+    },
+    {
+      "task_id": 9,
+      "policy_seed": 0,
+      "group": "C",
+      "episodes": 50,
+      "successes": 49,
+      "visual_failure_categories": {
+        "cup_held_at_mouth": 1
+      }
+    },
+    {
+      "task_id": 9,
+      "policy_seed": 1,
+      "group": "B",
+      "episodes": 50,
+      "successes": 48,
+      "visual_failure_categories": {
+        "cup_outside_microwave": 1,
+        "cup_held_at_mouth": 1
+      }
+    },
+    {
+      "task_id": 9,
+      "policy_seed": 1,
+      "group": "C",
+      "episodes": 50,
+      "successes": 43,
+      "visual_failure_categories": {
+        "cup_outside_microwave": 2,
+        "cup_held_at_mouth": 3,
+        "cup_occluded_goal_unconfirmed": 2
+      }
+    }
+  ],
+  "paired_flips": [
+    {
+      "task_id": 8,
+      "policy_seed": 0,
+      "B_failure_C_success": [
+        9,
+        14,
+        21,
+        38,
+        45,
+        47,
+        49
+      ],
+      "B_success_C_failure": [
+        3,
+        12,
+        19,
+        44
+      ]
+    },
+    {
+      "task_id": 8,
+      "policy_seed": 1,
+      "B_failure_C_success": [
+        4,
+        9,
+        12,
+        15,
+        28,
+        33,
+        42
+      ],
+      "B_success_C_failure": [
+        3,
+        20,
+        23,
+        36,
+        38,
+        39,
+        44,
+        46
+      ]
+    },
+    {
+      "task_id": 9,
+      "policy_seed": 0,
+      "B_failure_C_success": [
+        30,
+        37
+      ],
+      "B_success_C_failure": [
+        45
+      ]
+    },
+    {
+      "task_id": 9,
+      "policy_seed": 1,
+      "B_failure_C_success": [
+        17
+      ],
+      "B_success_C_failure": [
+        8,
+        19,
+        23,
+        37,
+        48,
+        49
+      ]
+    }
+  ]
+}

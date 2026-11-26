@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "group": "C",
+  "steps": 500,
+  "seed": 42,
+  "initial_adapter_sha256": "7fefa8cd71da6438c798a1ac76262232f2d8055324fc1adf11d309666a3288d5",
+  "initial_projector_sha256": "d8b5ea4dfdf0859f9b4a39d10948bccec0324bdf3fc6b5830ee91ab06d1f473b",
+  "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+  "frozen_unchanged": true,
+  "order_sha256": "7adaf139f70367e8815e0678a7eaebe44e0f6d89feafd71b7933fa772d50d833",
+  "sample_sequence_sha256": "ac167f13d8691b2eb585a4aa4724d5021f36d5b464cbe12a2b32fba6bda766f8",
+  "alignment_student_gradient": 0.005727758165448904,
+  "validation_action_loss": 0.0006677221062091121,
+  "dataset_manifest_sha256": "d8f941e5134a9cdcf086a9f7e66fc9fcf711a9817570470cfbf076d2d12fe81f",
+  "seconds": 232.62912957500157,
+  "alignment_weight": 0.01,
+  "align_corners": false,
+  "final_checkpoint_sha256": "4915d7952a3cbbe197bdc7788b4baaeebd864a882a7be72285163742f2a820a0",
+  "teacher_cache_report_sha256": "8c84499cad327d706dd25aaee1b31105edff2b3552ea3d942a1050d57f0ee4e5",
+  "matched_old_C_controls": true,
+  "checkpoint_retention": "Fixed final update 500"
+}

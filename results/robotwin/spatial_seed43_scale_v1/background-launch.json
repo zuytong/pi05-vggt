@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-11-24T11:55:21.328524+08:00",
+  "estimated_finish_window": [
+    "2026-11-24T20:25:21.328524+08:00",
+    "2026-11-24T21:55:21.328524+08:00"
+  ],
+  "maximum_runtime_deadline": "2026-11-24T23:55:21.328524+08:00",
+  "session": "robotwin_seed43_scale",
+  "run": "/home/ubuntu/robotwin_evaluations/spatial_seed43_scale_v1",
+  "planned_new_episodes": 260,
+  "planned_primary_records": 300,
+  "conditions": [
+    "B43",
+    "C_0_1_43",
+    "C_0_01_43"
+  ]
+}

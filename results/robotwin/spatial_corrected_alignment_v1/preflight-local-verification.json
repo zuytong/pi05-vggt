@@ -1,0 +1,1703 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-25T17:32:23.892652+08:00",
+  "archive_sha256": "d94dd87a6fe709b22b43e1c9f9fd0d4967b756c836a7446f43e1512f676824ba",
+  "archive_files_verified": 282,
+  "corrected_targets_hash_verified": 240,
+  "small_evidence_files_extracted": 42,
+  "large_cache_targets_kept_only_in_backup_archive": true,
+  "files": [
+    {
+      "file": "tools/train_robotwin.py",
+      "bytes": 7742,
+      "sha256": "abf54b8105954dd1b95f4850cd40d32f06ca32c1b27e96dfc66bba920a67d7d3",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/train_corrected_alignment.py",
+      "bytes": 7730,
+      "sha256": "27583a261c607c39423a496a52127bfc6284d95753fd6dba6f15ff14ecbe0709",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/run_corrected_cpu_audit.sh",
+      "bytes": 724,
+      "sha256": "ee25be644a5e519d11c1666426b112d9ccaf10f329752f6448562a885bb81100",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/validate_corrected_alignment.py",
+      "bytes": 2746,
+      "sha256": "41eba4a38153bc5fbd85c734e200762f0105a2d7daae4b1e24d6c43b259ef079",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/runtime_env.sh",
+      "bytes": 507,
+      "sha256": "f79a0011aba1483d68562471a16dc8676330b4e6cfe4d790bd5eb81644d9509f",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/analyze_all_results.py",
+      "bytes": 20637,
+      "sha256": "9d1d49f8608671246ee80ba3c73de36c7b74dc61185ebf3fcd63219d2b07c82b",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/verify_corrected_alignment.py",
+      "bytes": 6843,
+      "sha256": "c2b0c40a5375e6b89025ce6d8e938066afcd53e4dd005220af7db935d94050be",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/verify_seed43_scale.py",
+      "bytes": 10959,
+      "sha256": "c9667e29e3fadc8e5933dab342cbb1b097cc18cfe61d44439b971bf6da7c672f",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/run_corrected_gpu_audit.sh",
+      "bytes": 1501,
+      "sha256": "335d6dfd3faa997c706349d3fa3f41b6850c7da810a3f00f6c1b2e8eaea11886",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/audit_runtime_controls.py",
+      "bytes": 13703,
+      "sha256": "861dee65ef0655f690b643f3804e550764b3358b30112efd71b02c8e1e9172b0",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/task_runtime.py",
+      "bytes": 2959,
+      "sha256": "a735c98c117a52af4c7fc1b1e619a3711f48ec0d8b6ba641cceed87d14856f38",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/run_corrected_alignment.py",
+      "bytes": 5998,
+      "sha256": "6668dbd6844a0a27e5af45891873c1d0bdf7d4a8be81c4b6a62022808437dd27",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/verify_cache_guards.py",
+      "bytes": 1493,
+      "sha256": "586f24346a01c2816443b3b120ae01d4111ba877a901dc5a784107eb9de1b96a",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/build_corrected_teacher.py",
+      "bytes": 6287,
+      "sha256": "8791d16b80469b080bd647c866ef633a0a2433c7474c6b475fcadc89e78406f2",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/evaluate_robotwin.py",
+      "bytes": 10684,
+      "sha256": "fd998291d3d239be9dcf7b95e1c213c41abf69b8a541ea891f6f1992bcd84274",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/source-sha256.json",
+      "bytes": 2032,
+      "sha256": "89cac0adeb769a2cbfda82654189d87712c6704eeca46ddd080d205e6480f222",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/serve_robotwin.py",
+      "bytes": 3569,
+      "sha256": "a17e714681a5c85311c58910132f325b6a068d1b02d7d6f41d41b9d38772cd73",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/run_corrected_alignment.sh",
+      "bytes": 596,
+      "sha256": "543f8523a4930dbc767728627926a8b912a95e594b347f5f2ba354c1ebfb932a",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/probe_teacher.py",
+      "bytes": 5826,
+      "sha256": "dce45200ee71058c023883a15efd5742ea6fa84f63824f66b0a4806b3ef2ed2a",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/diagnose_spatial_alignment.py",
+      "bytes": 12554,
+      "sha256": "8c0fa2ec4a472d7263b8689e4a30f0719f8077d281aa0937774f228a8270feea",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/model_runtime.py",
+      "bytes": 6413,
+      "sha256": "0426d9ef4ae438218c382599345ef13fd6cf258d57e6327d2e1585ab98810f1c",
+      "extracted_to_project": true
+    },
+    {
+      "file": "tools/verify_seed42_scale.py",
+      "bytes": 7923,
+      "sha256": "1006c277efccb45274dc2b541a8a412ed442603e1dfacf234ae4eaedd9a67594",
+      "extracted_to_project": true
+    },
+    {
+      "file": "inputs/cases.json",
+      "bytes": 119939,
+      "sha256": "393939e7ef61c0e5670925767492bcc2222c969099a6640a3df3c602eec6c4d5",
+      "extracted_to_project": true
+    },
+    {
+      "file": "inputs/input-lock.json",
+      "bytes": 64233,
+      "sha256": "dc02899bd977d3a0cdd2d2a3a30e952250d6c7eb7fcd7565d3564413ad02b73c",
+      "extracted_to_project": true
+    },
+    {
+      "file": "inputs/model-spec.json",
+      "bytes": 383,
+      "sha256": "1376e9162965e8dcae0ef36fedb9c7517c0c85120c2f8d219260b714f12e0225",
+      "extracted_to_project": true
+    },
+    {
+      "file": "audit/gpu-controls-seed43.json",
+      "bytes": 3143,
+      "sha256": "cd7b52af9ce800eb4559f3634ae3b435902230177bcd394990369aff1e27c9b9",
+      "extracted_to_project": true
+    },
+    {
+      "file": "audit/raw-controls.json",
+      "bytes": 335,
+      "sha256": "25c5a861ce736723846204a21f4cd1e879a3c3b0ca1a1c06d4787d6bd77bd651",
+      "extracted_to_project": true
+    },
+    {
+      "file": "audit/gpu-controls-seed42.json",
+      "bytes": 3143,
+      "sha256": "1ef8e36581e9f30fadeba61f75cf3011d4c25e94dea1a69970d0170bd307c011",
+      "extracted_to_project": true
+    },
+    {
+      "file": "audit/preprocessing-controls.json",
+      "bytes": 366,
+      "sha256": "b6b67f46ec4906841890eb299bb97e8ba6968ea29ef478b90a91ed6f4050afe1",
+      "extracted_to_project": true
+    },
+    {
+      "file": "audit/rgb-guard-controls.json",
+      "bytes": 206,
+      "sha256": "302d69c8f5d727c01499fe6bddf94c7135ebdc7e8f0c7413768039183712d74b",
+      "extracted_to_project": true
+    },
+    {
+      "file": "audit/cache-guard-controls.json",
+      "bytes": 296,
+      "sha256": "88eeb3728295dcd05aa33da22cd8d5a08b1b4e0e190bf2dcddf24707a115cbcc",
+      "extracted_to_project": true
+    },
+    {
+      "file": "logs/gpu-audit-42.log",
+      "bytes": 4735,
+      "sha256": "52601679b138d1e94f66f8a63ba1ffbd19b8651c8db67ee494ddfec11244f644",
+      "extracted_to_project": true
+    },
+    {
+      "file": "logs/gpu-audit-43.log",
+      "bytes": 4735,
+      "sha256": "9fcf909c94983f481dab079f66d888d5efa9f2c885448a65111028e0576d4713",
+      "extracted_to_project": true
+    },
+    {
+      "file": "logs/corrected-teacher.log",
+      "bytes": 983,
+      "sha256": "a0ecef29bfa56a31f7974595f3ca900b73c7d22453dee22128faf620c44801cd",
+      "extracted_to_project": true
+    },
+    {
+      "file": "logs/raw-audit.log",
+      "bytes": 365,
+      "sha256": "5be7ca518eab535bce360874a62617cfb0ed74957d3a3d9a389469c8bfbac2f1",
+      "extracted_to_project": true
+    },
+    {
+      "file": "logs/preprocessing-audit.log",
+      "bytes": 405,
+      "sha256": "572a90f2af8c6c98449b296df7cab73a8ca2a036724844f9134fd4b3f2aa34a8",
+      "extracted_to_project": true
+    },
+    {
+      "file": "protocol.json",
+      "bytes": 2145,
+      "sha256": "f48e591d5938848a60bd3a77c0b66a2ab62f654283431aedf3622eb346ee4506",
+      "extracted_to_project": true
+    },
+    {
+      "file": "initial-source-sha256.json",
+      "bytes": 982,
+      "sha256": "30a18142245ebf192c3494d99bd5b3303e3c377329b9aeef2c2a0fc1ad756e95",
+      "extracted_to_project": true
+    },
+    {
+      "file": "evaluation-source-delta.json",
+      "bytes": 349,
+      "sha256": "77523d571687c8f965f164e2ff18e9b1988834a332bdf3a95d3561f3b0b4d0bb",
+      "extracted_to_project": true
+    },
+    {
+      "file": "launch-verification.json",
+      "bytes": 339,
+      "sha256": "2f1185ceb868b8800f10f5036771cccf8ef100f27d4db8791bba5921de04851d",
+      "extracted_to_project": true
+    },
+    {
+      "file": "data/teacher-verification.json",
+      "bytes": 77467,
+      "sha256": "8c84499cad327d706dd25aaee1b31105edff2b3552ea3d942a1050d57f0ee4e5",
+      "extracted_to_project": true
+    },
+    {
+      "file": "data/teacher/specification.json",
+      "bytes": 350,
+      "sha256": "000cd11e6740f7e5611e64543ac7c1fd9e2ff67637491c861ae28d2e7519e1be",
+      "extracted_to_project": true
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000044_0219.npy",
+      "bytes": 3145856,
+      "sha256": "2ae7cb70a5992f3ba02fba11580b98df08aa74181c199ad631166b84df0e5443",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000024_0432.npy",
+      "bytes": 3145856,
+      "sha256": "405905018ea4327aae4de7eb0077ba7ffa727b81bce2b8b6bcaa6134d6693310",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000042_0244.npy",
+      "bytes": 3145856,
+      "sha256": "3e6367cecbae99f0876867c10b8f7e4af70393e8b0ae9cb4558bced4f491c54c",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000010_0113.npy",
+      "bytes": 3145856,
+      "sha256": "b65a256d84758ce0fb6d82461f61235f563996f71df300e0ca51e448d3dfb433",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000048_0244.npy",
+      "bytes": 3145856,
+      "sha256": "ac0709f6f8ab83ae3b498de22a3c6a8b8c6b288427698c0aeba62d7261a08c4b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000005_0116.npy",
+      "bytes": 3145856,
+      "sha256": "09d9ddcfe9900d05b23a0db7aad707db2e6c7dd54848a0109d647d67423daf88",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000026_0133.npy",
+      "bytes": 3145856,
+      "sha256": "c6c6c6482cf797ee1271aef637928d0acd70e304bfebb2420170f98d064556a3",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000038_0044.npy",
+      "bytes": 3145856,
+      "sha256": "f47025ff6c7ad3d2eaf2235684d85bfdb5bc67a701459ffe84f08cb6170d5970",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000012_0047.npy",
+      "bytes": 3145856,
+      "sha256": "565a84ed7ddf6f5c7bbea48cd6afb7aa569e5f358ec2990c69143fdc4ef12737",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000048_0342.npy",
+      "bytes": 3145856,
+      "sha256": "3222640ba339429bc5570c97f51f7ce5e6181a3d017e9750609487e6afe2b9c6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000027_0407.npy",
+      "bytes": 3145856,
+      "sha256": "997e7b80c09bbcd3eb1a5edae1b163a164f689116ba44b2d85ed60d7eb743d12",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000016_0232.npy",
+      "bytes": 3145856,
+      "sha256": "3b28c5183cb8ea5d3690aba3d78828df2c9a96120c18fcef650955c4c876ed87",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000030_0314.npy",
+      "bytes": 3145856,
+      "sha256": "c9f3d658a6e4da9f2440e3d25b0444b864418578eba6f2ea4963a55ae5ae7ed1",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000014_0117.npy",
+      "bytes": 3145856,
+      "sha256": "614be66a9ffc3a3c5afc032f5647d64b14543f9a1366842b6051742746ab28ae",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000038_0308.npy",
+      "bytes": 3145856,
+      "sha256": "41aa9a34509775363775532edfacf9d5e01084f0c88d76e248462d4a8eff9d76",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000030_0337.npy",
+      "bytes": 3145856,
+      "sha256": "75a72b50dc3e0057d874110d9f8d1f9a05f60f411da286890e6c2582278c4b10",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000011_0336.npy",
+      "bytes": 3145856,
+      "sha256": "6701d10f5be6da16780a75f702615ba0d8c2256579bb8fc1b72030b7f7b5cd9c",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000011_0046.npy",
+      "bytes": 3145856,
+      "sha256": "332565fae244783e2560c5066a898a44bd42bea047dc2e5714175e0781d59aac",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000027_0360.npy",
+      "bytes": 3145856,
+      "sha256": "8fba0e11cf2994818073d7a7150104306fdea20108198114c847552461293a5f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000042_0136.npy",
+      "bytes": 3145856,
+      "sha256": "60d85e6556b19722fae17b2ae90f9c0050cddafcad57af34ecaf6901353b02e6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000024_0048.npy",
+      "bytes": 3145856,
+      "sha256": "b2aa6c46d5ab5608492934b73ce62e680b929b4fb9b195c558589ea100a5d20a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000024_0240.npy",
+      "bytes": 3145856,
+      "sha256": "3b26af712b80238fbbf2f2f43b149058ff9895e1ed3228851a714ceef4c3f2d7",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000040_0435.npy",
+      "bytes": 3145856,
+      "sha256": "b9b2436f3a2e0e4d9f5b4d93c1d4482bdf7e6d2b798413a13854f15d5d317e11",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000033_0240.npy",
+      "bytes": 3145856,
+      "sha256": "f8f957a2b1ac743d2dfee3f8be80e79d8e7a387250e01e142903736fd98af5b8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000044_0331.npy",
+      "bytes": 3145856,
+      "sha256": "bd446d8e1ef30bd76598e56a82a480513571a803d1f09ba06f02f7fbceb4b980",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000009_0142.npy",
+      "bytes": 3145856,
+      "sha256": "143820522017ca537d46091081601e09592a24df3fe5422efbd527b5de611d68",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000030_0224.npy",
+      "bytes": 3145856,
+      "sha256": "0c5a80bc1914a7213f6a4e566c1fc659c40a5cce6c2712f764bc6e99b61869cf",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000037_0237.npy",
+      "bytes": 3145856,
+      "sha256": "60639b2ecb2579196b4138c3ca8b4f5063c06548e78a50c98ecd9f7ab36b81b0",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000031_0112.npy",
+      "bytes": 3145856,
+      "sha256": "7d8b86877e2f9dd2322cecbae475f34e8eed34e943fd4d968506d2cb7b68d2f1",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000044_0425.npy",
+      "bytes": 3145856,
+      "sha256": "d3b008b2ab69dceea43e22e7c9b6eddacc2baa37a422caf2e927e38463e12287",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000009_0428.npy",
+      "bytes": 3145856,
+      "sha256": "09286c305e708280071ec8df6a39ebb091625f7f1095dffc54fbeed224116045",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000041_0115.npy",
+      "bytes": 3145856,
+      "sha256": "a59c5ad86299fbbd711c66945e8df5552fcfe83032ac5fb0738c16d0f69102a8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000038_0396.npy",
+      "bytes": 3145856,
+      "sha256": "132d5683d217fce1aeaab52d140c1670c816dc9708891c11cd6d3e1b35a7b0b4",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000033_0220.npy",
+      "bytes": 3145856,
+      "sha256": "106bd956db028f8a86647ff505b74d6a0a214554d9c4fb6d20517c65dd7a47a5",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000047_0138.npy",
+      "bytes": 3145856,
+      "sha256": "908ffbd41d713623c350c1a810f62fc020fb1413b4c6e2c416e10d7f37f81ecd",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000009_0047.npy",
+      "bytes": 3145856,
+      "sha256": "10a1cbd6c750cf86b61731d7474b35096159396a926be663fea8f24abd3abde3",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000027_0226.npy",
+      "bytes": 3145856,
+      "sha256": "e9b41d930d163f9b1d05a1b32fc6ea7591b5e8b522c307bfb23a046ade0b64bb",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000032_0115.npy",
+      "bytes": 3145856,
+      "sha256": "06e80e27016c768f0b5fdf4f71dbfb99404d064db50313a01a47cb10918e4b6e",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000038_0140.npy",
+      "bytes": 3145856,
+      "sha256": "8a3a94ee7aa30004deb7af71e63bd474910bed763e81ebfc12c19d99e9e97122",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000023_0116.npy",
+      "bytes": 3145856,
+      "sha256": "80b1312c189b4465fd9831d6ab13320dff2a98f78d7362b1cc2b04400fb7e093",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000014_0046.npy",
+      "bytes": 3145856,
+      "sha256": "d099afd19fc7ded752c7591b20ada8e6090032c09c6d1885b9cc043177259ac9",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000038_0132.npy",
+      "bytes": 3145856,
+      "sha256": "3db022de943fad8ad8c9728dc7ef6e81b74d0ecd5d6c19000ac732acbbd71e5e",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000043_0369.npy",
+      "bytes": 3145856,
+      "sha256": "46ee421df019a1c658f12e1c52e492e776bd3ec354bb5c8c4a542f02656aaf9e",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000012_0045.npy",
+      "bytes": 3145856,
+      "sha256": "9b8c22b48dc88868c86d22e2d7268caee04b70a8bdc65164e50f6c8da9b0d54f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000029_0419.npy",
+      "bytes": 3145856,
+      "sha256": "f9a7f358e2d463497434fbe0389c1a39ef15f1b2052c913c1ea8e80cf155998e",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000042_0227.npy",
+      "bytes": 3145856,
+      "sha256": "f77b8374cd02b83adb1d275157b722e3b0a339a01eff62c2a60a6a70509b314a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000002_0238.npy",
+      "bytes": 3145856,
+      "sha256": "978435be2dcf9dc47e482a25e99c04f50975fd80a78f29fecfc687be01f506c1",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000000_0426.npy",
+      "bytes": 3145856,
+      "sha256": "485b4ef3fd5d1d9fde7d078278f08e9a3607821e8d568af27f19c8afb4623f20",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000047_0323.npy",
+      "bytes": 3145856,
+      "sha256": "6f46cff4da18a0b192bd0f1549e1b0916bb76045754a7d09b1b770fff89873e3",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000018_0428.npy",
+      "bytes": 3145856,
+      "sha256": "8b281bf7f086c20c01f26e6012bc30558f22a1526fbfdd13b4d0716cbf5a8ce8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000011_0232.npy",
+      "bytes": 3145856,
+      "sha256": "274c18c526ea20325df50614070dcab3ad9f64ac4726cf58323a0c44f1b08286",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000021_0242.npy",
+      "bytes": 3145856,
+      "sha256": "abadd9b59e991c183a89fe5c547832deedf948c4725bce1d59cec464fcd7472e",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000018_0333.npy",
+      "bytes": 3145856,
+      "sha256": "94ea94b4659caf5430ee0257efb70b08ab4a30c8e18af04ff5d6c772636924c4",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000003_0045.npy",
+      "bytes": 3145856,
+      "sha256": "2cf4d8debb79ccdeb97fa3c41933589be34d68f063e0b183059b9f9b379c86d6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000040_0140.npy",
+      "bytes": 3145856,
+      "sha256": "b9062cd7b5131f4cf0326d2b21861dd958b933c5b3f12547f5c22774571a8117",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000044_0141.npy",
+      "bytes": 3145856,
+      "sha256": "5d94c95b3a67f5a5acd9794e3813933533b7549608c55b7dd99733de8083ee77",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000042_0048.npy",
+      "bytes": 3145856,
+      "sha256": "3fc67c9d12c6c456d034befdee6c831e07f626e70f2d0b1f852eeb0495014271",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000042_0146.npy",
+      "bytes": 3145856,
+      "sha256": "338f2445b22c47d60e5a65867984bb5842f75b8595dd3cced87a383f5a6dbadb",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000001_0369.npy",
+      "bytes": 3145856,
+      "sha256": "b2d0f20157b0ffe020cf358ba1957534af23325bde513f0dde38cb14a55b17ef",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000042_0409.npy",
+      "bytes": 3145856,
+      "sha256": "f6b704b602f4e2c84daa92fe44bde63513be7b5df0c0e594f85ef1643fee3ead",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000044_0043.npy",
+      "bytes": 3145856,
+      "sha256": "0c8e4fa62d8ede30d428b21baa649304bb1d83a61356d39f22f1320489bb0e50",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000042_0318.npy",
+      "bytes": 3145856,
+      "sha256": "60f29ddf4ac33cd4e2c34c0f397f117484870c263152827de0ee4336d842748f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000027_0135.npy",
+      "bytes": 3145856,
+      "sha256": "eb8c390951bc67b1c72ce7bbc30a687b00423cea62c2127a09396999d3042f70",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000012_0142.npy",
+      "bytes": 3145856,
+      "sha256": "9de3467d72f0667239caf38d6d333ff233f9345b28f6b433d3eab874dd0862a6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000008_0141.npy",
+      "bytes": 3145856,
+      "sha256": "34a8e91e99edce63ed2dd93aceaec0f7bf191399a49aad8a6eff6320b524b8bf",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000005_0348.npy",
+      "bytes": 3145856,
+      "sha256": "5776d7ae09e7d9f46d0a6a652bea6d0acd0755cfcb344e9f9c7a0ec13a3832ed",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000037_0142.npy",
+      "bytes": 3145856,
+      "sha256": "d56f0ceb22da27148bc4a14b3607de101cca6d8cd890cb6b51cc65ac3dff7ea8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000043_0123.npy",
+      "bytes": 3145856,
+      "sha256": "8195e9cac75b55bc2509cc237a88cea716c62d2f5b4dd88f75aed568f23f98c7",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000048_0321.npy",
+      "bytes": 3145856,
+      "sha256": "c6d43459dd933925349b00f7eb7b9b528b6bedba8c16ff83492bb7f8bde29fde",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000029_0139.npy",
+      "bytes": 3145856,
+      "sha256": "e1a206bcc0a9fe88f9c704ef1c2b75ec6262e804888f979be09f6f772d40bfd5",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000014_0231.npy",
+      "bytes": 3145856,
+      "sha256": "3aba7ddddd1e89c5680f3da2f2c0c349ff3906668446f3d68a86ad674b841842",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000033_0048.npy",
+      "bytes": 3145856,
+      "sha256": "e4618265cbecb418b73a2c6985fdd908dd4ee751042d88ed559497a9a4333fbe",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000002_0333.npy",
+      "bytes": 3145856,
+      "sha256": "7404df4093bb86b401b754f8054a0d85281773c0330031d5b38814a94e9d40d4",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000025_0045.npy",
+      "bytes": 3145856,
+      "sha256": "a2fc1ec6ff321f852fc261e19ba05d99356a0b898c02afb467d82d94f3f7f2a0",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000020_0047.npy",
+      "bytes": 3145856,
+      "sha256": "5225824ec8942e1348321e1f9b26e467c680b5b4ddec383180001fa12fedf4ca",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000020_0332.npy",
+      "bytes": 3145856,
+      "sha256": "9a43662c5f6e21bbf60c15fd7794f5ed92d316e05b8003f3258dbf2407e7d28f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000015_0047.npy",
+      "bytes": 3145856,
+      "sha256": "fa6e6e4cbeff948383d89299b4c035b8348f7a2674daefa3a06a4450087613d5",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000044_0047.npy",
+      "bytes": 3145856,
+      "sha256": "5ce4577353bc64bda1a75cc302ec2cc78021e870e0e0dfebcecfd5b23019447f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000047_0329.npy",
+      "bytes": 3145856,
+      "sha256": "4b2e085def440e2b327691625ca6309d7823868fa34cb1ca9cdd0fa5d7296e71",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000017_0118.npy",
+      "bytes": 3145856,
+      "sha256": "61fc66c5362afc8e625f81c7c8c59fc543acf2c46ffc8c405fcede7ff131d0a0",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000038_0422.npy",
+      "bytes": 3145856,
+      "sha256": "6f036e88d8a478580c25d97133957d469d7d44f396a92fa5e57153e9d642eeab",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000000_0331.npy",
+      "bytes": 3145856,
+      "sha256": "4876fdea4f285505f00f4ca5b2826630743c81ae215ceeee69c20fc82a822300",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000049_0238.npy",
+      "bytes": 3145856,
+      "sha256": "0228d54fd7aa5af9b483465893f25a9ad6867aa71fb8cfc0b7f343e6959dfba1",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000047_0423.npy",
+      "bytes": 3145856,
+      "sha256": "33e68f2b0678f7e45238cace1f0d28d6ce813462f80fdb6da92adff594e43288",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000012_0137.npy",
+      "bytes": 3145856,
+      "sha256": "461bad70ee2f43115107b8f65d0e01dddad9af972384946801cc6756d0300579",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000012_0237.npy",
+      "bytes": 3145856,
+      "sha256": "0ea7ebe4e8443ff35b12cee69b1f3280ae4c5f029643cda1751ab639724d30b6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000011_0418.npy",
+      "bytes": 3145856,
+      "sha256": "e0d294b0cee9bd4b7230dbd27b765ff1d82b465254e3e9569682b1eca24b4116",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000008_0423.npy",
+      "bytes": 3145856,
+      "sha256": "1ded03bb1325ad74ed8d33b99404027818bb74e1afb2db0cc376de416c8a40a8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000030_0134.npy",
+      "bytes": 3145856,
+      "sha256": "318f4dcf763321a4c33ee6beffb68288b7c5b8671463e86d639eaf6387497856",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000001_0342.npy",
+      "bytes": 3145856,
+      "sha256": "4c6a4aa52ef23b5a965774d5d5c71ec69a4101e80e67266ab917afae57b98a69",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000009_0333.npy",
+      "bytes": 3145856,
+      "sha256": "b9f7fdca1a245b541d88451e7e482d5198e73c163c96c9e6063acb7fde933a44",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000021_0048.npy",
+      "bytes": 3145856,
+      "sha256": "0960ad6f9a1ec8f9954f120665e14f4d9a4d8755c5d950e649375a06fab63c9a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000049_0047.npy",
+      "bytes": 3145856,
+      "sha256": "8790a0f167af316de63f43a3e92bb966cd2c51b0838f8e2057683831fadd01e2",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000041_0345.npy",
+      "bytes": 3145856,
+      "sha256": "d053be9dd1039059e029c843dc848cd2f7e573697e1241124b2ebb7ba07aff44",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000046_0336.npy",
+      "bytes": 3145856,
+      "sha256": "752f3986a939e3c0c1464f54c46d2ae27128f74af3e784beef4337d0df66302b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000019_0138.npy",
+      "bytes": 3145856,
+      "sha256": "d19a2ba163564640847321a770eafa59d733b73f0953ea89f855d39d1ecc5efc",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000002_0120.npy",
+      "bytes": 3145856,
+      "sha256": "6a012df7fb51a87975c48d0f7c867169adbaf65871dc28f5c74ce8079c2a8a01",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000023_0348.npy",
+      "bytes": 3145856,
+      "sha256": "4be71f9c989bfe38333915e650ed92eec2d952ddcd6f4b4fd3a05d4a387c40d5",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000026_0310.npy",
+      "bytes": 3145856,
+      "sha256": "cf3970656a9187db7013b4082689d393b5389ad114715bcd7475e54694ce3354",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000042_0342.npy",
+      "bytes": 3145856,
+      "sha256": "caea78b7069719399918a20837534e796317e757da36c58104f211518a1ad547",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000008_0047.npy",
+      "bytes": 3145856,
+      "sha256": "481ce29581228b1ecb0ad1f55372dab3e67c17b444caac791ed208cc9688f396",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000000_0047.npy",
+      "bytes": 3145856,
+      "sha256": "eb5e5b749d37c8c19fc40dcef5526e69654ece02ba59068ba2a5ecccec6f6e0d",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000014_0323.npy",
+      "bytes": 3145856,
+      "sha256": "f1c19056dd01b4cfc36a6992c2e2c411404644589e420cf4542ecca8061f63ef",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000005_0116.npy",
+      "bytes": 3145856,
+      "sha256": "aa0be3866777a0a1ada6bed88273487174f55bc0439da43f045ea9000b0cf58c",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000033_0308.npy",
+      "bytes": 3145856,
+      "sha256": "5d705f726900c50eb8ab6ea73b05e36513087b797ab4d90f700866fe8535b15d",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000013_0114.npy",
+      "bytes": 3145856,
+      "sha256": "61462650976bf2b424bb52fa5eede0f5e651b4273abf8dce73c0dcd22369c2d8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000048_0137.npy",
+      "bytes": 3145856,
+      "sha256": "0ac150214e67b0da8e72fb8b309f26abec4c4a55702d4cc638ebb9a79469364d",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000001_0114.npy",
+      "bytes": 3145856,
+      "sha256": "b20d6f719b2e3abbb7d719a2760b666fcd0788f3c8837687e1f2bd47d223e682",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000021_0435.npy",
+      "bytes": 3145856,
+      "sha256": "bd79374510fc448b95af949d4f043de55d5de5179cc33737d4f66ae82102216e",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000020_0347.npy",
+      "bytes": 3145856,
+      "sha256": "35344c1f7cb08b20e18670c7984a1f5977ea0738983a2cce92fae854955f763a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000035_0117.npy",
+      "bytes": 3145856,
+      "sha256": "6938690970228282f117a1e293f80014beb5f7879c17b712d4693565bd078a7d",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000040_0234.npy",
+      "bytes": 3145856,
+      "sha256": "487b2751e45758a09b9c1efec19fc5ead44ebc79edfdb966b053c5e4ce2e70e9",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000040_0338.npy",
+      "bytes": 3145856,
+      "sha256": "2c344cdb370a5fb04d827e69372a9603aa80b1017c0fb1ed735e2104563d2bd3",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000035_0352.npy",
+      "bytes": 3145856,
+      "sha256": "d718dfa5f78f96d3ed7d48944fad13e5940101b83b03eccc501de06513763de9",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000030_0241.npy",
+      "bytes": 3145856,
+      "sha256": "d814db47f139246050bf7c6e1a41484b368000214973b839edfc2466e85593b8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000000_0237.npy",
+      "bytes": 3145856,
+      "sha256": "ef9620900be64f0a422d73af065a90046b3838982055416ccc029a703c3454f1",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000047_0046.npy",
+      "bytes": 3145856,
+      "sha256": "0d688b17a49faba50e837efd0762ed283444b1e9336c2d08da102a843af54611",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000011_0325.npy",
+      "bytes": 3145856,
+      "sha256": "fbdabeb91820f8d97a4c95806e944b51521cb3af498822005ce749eee89aaa8b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000007_0122.npy",
+      "bytes": 3145856,
+      "sha256": "d44164dd9b2912ecb9041309eb3a74d5a0fd8bcfce1e4beb2080c5d3b2dfa061",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000002_0429.npy",
+      "bytes": 3145856,
+      "sha256": "11ce03581d5fedfc0308e71c83592cdcb4f89a097686aaab4e00bfe8aeaf612b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000024_0336.npy",
+      "bytes": 3145856,
+      "sha256": "de337fe58e03a9a4424e1da9d793d908ce7ea4e20a133db04f20ed5b4910a88f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000012_0321.npy",
+      "bytes": 3145856,
+      "sha256": "e2cfb0c98922d47c28376502412d6845d09f48bef10369b301d5795d98395ddb",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000005_0350.npy",
+      "bytes": 3145856,
+      "sha256": "df9ff14ae19e52088394616d001bcd5789a5f18d12992ddd249df536b93dda5b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000025_0412.npy",
+      "bytes": 3145856,
+      "sha256": "a977fde1fa48ca5071101e7d7b0ef24337676170e541629856701a74c1cf8e76",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000027_0120.npy",
+      "bytes": 3145856,
+      "sha256": "a7902b8af78a72403346a7b383413ee3fe4d82b8de5d3fd758f3c97c7e8d8163",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000029_0326.npy",
+      "bytes": 3145856,
+      "sha256": "bbbceb4b5e34227dc47f072999c89bca3dbafbfda64860f50a58e6c657dc3ab0",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000012_0229.npy",
+      "bytes": 3145856,
+      "sha256": "3be282bc416830071975605bbbd1a7dc8b9286fca05f23dd5d01091749bf29e9",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000040_0145.npy",
+      "bytes": 3145856,
+      "sha256": "e8f4b886108bc59021f56356e1e6b738e79ee7a6babcd6a2eb91890e6bbd7952",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000026_0222.npy",
+      "bytes": 3145856,
+      "sha256": "89f5b1e917634a840d7920e264c47d1f164607731ff466b417fc9efb4f35e2e9",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000026_0399.npy",
+      "bytes": 3145856,
+      "sha256": "88b85dbe8f8544f6a70e5c59b3a83a5989aec33d3da938427a60122467e29ceb",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000014_0138.npy",
+      "bytes": 3145856,
+      "sha256": "0ac63e79f0a6fa2be8774c853189d83fcf03bfd4cdda7519454b35c79f44cf78",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000033_0132.npy",
+      "bytes": 3145856,
+      "sha256": "4ab17c0e99752ede2c148f7d2c816682af9695c55939eb5484fd575e70b82c91",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000016_0324.npy",
+      "bytes": 3145856,
+      "sha256": "21cb8e653d82ed6394994d06863f5a65767de7040ee0165d21a2ebb3150dae22",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000011_0048.npy",
+      "bytes": 3145856,
+      "sha256": "7b90760a065576174e3e2f69b6a6a739d8830ed4ab0bd54cdfc39177a29cf28d",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000040_0327.npy",
+      "bytes": 3145856,
+      "sha256": "93df7416c4ce011ebd78374143eaf283adc081d11bdec7c9d831a07a900844b7",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000024_0144.npy",
+      "bytes": 3145856,
+      "sha256": "fac19bbe65ecc5eb379011e78cd7d90a669f72bcd651669df258cab1e7172b2f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000015_0138.npy",
+      "bytes": 3145856,
+      "sha256": "7c1d2661c124d85076e958e8ad9e9deb8db2b9e8b83635a630bcb0e5582c09cf",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000003_0228.npy",
+      "bytes": 3145856,
+      "sha256": "6140164ccef7b899689f2752e298a8e38c469ce118bd078da9f08ad49335763f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000038_0046.npy",
+      "bytes": 3145856,
+      "sha256": "360dc04c363c9d125e7362a463b34d1b5f29b4654a81eb7d34408d8216665741",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000011_0139.npy",
+      "bytes": 3145856,
+      "sha256": "fe7ee24195ca65766c22c4f919dfc28eb5111bd27ad279b0acff8963110ec37f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000018_0047.npy",
+      "bytes": 3145856,
+      "sha256": "b8a635ca161265033426107ae37418b1e15f2c639c7884b6eb12ffc71dd8afdc",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000048_0048.npy",
+      "bytes": 3145856,
+      "sha256": "7829146f6e20e78462e00203d016566adda8733a89f79e2d4b74d44302d04678",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000016_0046.npy",
+      "bytes": 3145856,
+      "sha256": "c661e7c3cb70115a110d6c23c6b433dc0e71a9038dbbcf8f58568742224b081c",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000015_0414.npy",
+      "bytes": 3145856,
+      "sha256": "4a6bfc6a6d6a033a2949996e8768fc690c14e3d209c1287da16046fd6e96c04c",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000047_0047.npy",
+      "bytes": 3145856,
+      "sha256": "6a4b2d36c433ac5b6c9bffc2065a497bef794d5472bbcb79a9a25b90a23b097c",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000010_0339.npy",
+      "bytes": 3145856,
+      "sha256": "a7b5cfbc397a4bd007549e4fbb7f6bc9ca9b3316c35bd70253a7738fe6b0fa29",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000040_0242.npy",
+      "bytes": 3145856,
+      "sha256": "c35a4a51035c145da002a6e0bf9de11cd156110b8a4ef41e28d9ff1c34a760c6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000003_0136.npy",
+      "bytes": 3145856,
+      "sha256": "cb94e079d03b702a8afe1e026cffd1d3cb7ff5de9e0ca8034f04ab11ea986e98",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000002_0360.npy",
+      "bytes": 3145856,
+      "sha256": "072cd725cd939f672749d71edaba89c9055788a4d76d8fab78a6554216696308",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000048_0440.npy",
+      "bytes": 3145856,
+      "sha256": "d1704c88b307fba922299a58fadf9ccc9ad8b1973862175d9d0869c503951988",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000033_0432.npy",
+      "bytes": 3145856,
+      "sha256": "2b4289f7ceff8cd55b25ba7e7cfa8ff865184da69a18c43ff42e5c9cdcfa8e9f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000030_0048.npy",
+      "bytes": 3145856,
+      "sha256": "1036729a3b978a7e4ffff235bb147e3ddd904f04e7e49cfa93a554f4f1a8ec3a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000011_0144.npy",
+      "bytes": 3145856,
+      "sha256": "e16a94ba5afd29928cf0eeed2f22cf02c4592c2d71a7d255a3b5d289f74d245a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000001_0123.npy",
+      "bytes": 3145856,
+      "sha256": "3e7571e3436f42f7dd387ee74bd4d66e9f2601039a19b40abd7e032cbd8c696b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000003_0410.npy",
+      "bytes": 3145856,
+      "sha256": "81874401c52f0253cbbad458d624bf1c4dfa1dc0f0b933feb9b696e21e7e6174",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000047_0141.npy",
+      "bytes": 3145856,
+      "sha256": "ada22ef8e52ff7abe946dd4091a416b096b61adfd21c6d45d93f9fdd9aa2570a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000015_0322.npy",
+      "bytes": 3145856,
+      "sha256": "5e3eee07124b0ab70d779a0266170409dbe6e287e3cfc5c2de0cb561678aeffd",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000037_0331.npy",
+      "bytes": 3145856,
+      "sha256": "076309cba145f060597ce556aa9b09be82a93f958ce00912d6ebecff4f34663e",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000037_0047.npy",
+      "bytes": 3145856,
+      "sha256": "df5bfaa709ebca85b9ac2facfc050e4d6428b7774958f929bb9b751489783813",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000042_0440.npy",
+      "bytes": 3145856,
+      "sha256": "cf44029817a8f553b53aa40a113417bb6983d79d513e116023525c8d0c73a917",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000042_0045.npy",
+      "bytes": 3145856,
+      "sha256": "ca1af7af229ece20bdecda30313df378e8bde6f1e58aefe26dbc185f14fa1ad1",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000008_0235.npy",
+      "bytes": 3145856,
+      "sha256": "e14792b6cc954abc32d8cc82c7f12964f797fe696b1ee5b8281f0b6226ede713",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000025_0229.npy",
+      "bytes": 3145856,
+      "sha256": "f12614f0550dbcc046a35cead702348775483148dd9875ed1fa6653c0c7466b0",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000015_0331.npy",
+      "bytes": 3145856,
+      "sha256": "4fcc66bea0a8d703521a70193cc849694cf751575a3c5ed41b04733c08ac6d8c",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000012_0427.npy",
+      "bytes": 3145856,
+      "sha256": "0432dcf6b8333693b830254180a8c0d5ecea9cd3db076fb80d15c90f31e41aff",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000033_0336.npy",
+      "bytes": 3145856,
+      "sha256": "bec0adff25b955f7d556154793b5fe956e8219c2fbc2a07387833eed7eb56b17",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000015_0237.npy",
+      "bytes": 3145856,
+      "sha256": "47332014ec03bef7a8da6c27177b3b51569c29bb65a8c3f96aecad6768105932",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000002_0143.npy",
+      "bytes": 3145856,
+      "sha256": "8f2bbf45f731f5ca20c1f05a599ea914e760205ae905d975ffd50156491c01fc",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000044_0236.npy",
+      "bytes": 3145856,
+      "sha256": "7d36f986abbb7fea460e98bca978675eb67ee05824355282e34f773784a168e4",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000040_0046.npy",
+      "bytes": 3145856,
+      "sha256": "72523454d75adda05f05c04c8ba0600d51bb2ac86d42fd483d5b00763f3c9f0b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000034_0118.npy",
+      "bytes": 3145856,
+      "sha256": "bf51e1dc3c769d2749d613da705d0c64f296a090519f820f2db1f79cc9032719",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000018_0238.npy",
+      "bytes": 3145856,
+      "sha256": "2b5d6309d6c02776ee24180722599b0aa1421d77bcb6ba4c56cd1bf8829cfdb0",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000027_0317.npy",
+      "bytes": 3145856,
+      "sha256": "5a8b940cc55050f0e605be0e39f610bf84d011610826a6b720a4d87a286f0425",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000037_0426.npy",
+      "bytes": 3145856,
+      "sha256": "4eb079d1f315c8c5d55d48aced5e27de5417daa75a6808e71b49fba202aea8b3",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000047_0415.npy",
+      "bytes": 3145856,
+      "sha256": "4c3915ff25258711544221c65bedd2716ec413e57702a165a1c67e97ce9019cb",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000003_0319.npy",
+      "bytes": 3145856,
+      "sha256": "efd59178e8c6bc876bf2c4ff6ff4048ffdc5062b22264cb50e4fe0bec6b665c4",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000015_0230.npy",
+      "bytes": 3145856,
+      "sha256": "de45d75836989b83d7359bb27a27e0c66071228702908e4c709187546c09cbf5",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000033_0044.npy",
+      "bytes": 3145856,
+      "sha256": "95ae00485248893b29d3c558fe64d53f215e3226bd8abec4846111674ff79d89",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000047_0235.npy",
+      "bytes": 3145856,
+      "sha256": "fdfa3dd2486b8c8ede7a3af71cc4b6ab96407c5580d7860bf3d7b037dfd76594",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000020_0142.npy",
+      "bytes": 3145856,
+      "sha256": "ea14a8fb7ca84344b81c570b4513f76c4c28c1c627d594f57700ae7817b22f2d",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000044_0131.npy",
+      "bytes": 3145856,
+      "sha256": "ad4f1cde2ba8fb50c4d13bf8d8465559aa9f54cffd617eaa557a93d0403e7c9c",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000015_0046.npy",
+      "bytes": 3145856,
+      "sha256": "d66ce237c8c692bf13a2b5b153c4cd25c8a74d72504a5d3bc142dadfcd55347e",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000016_0417.npy",
+      "bytes": 3145856,
+      "sha256": "99eaf6731bf6264e337e05fe1000a322ea24e15d426fb240d38ec99fed9349de",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000000_0142.npy",
+      "bytes": 3145856,
+      "sha256": "2eac974687ca8dccc54536c65646732cfdf848dd8727ccea0edda3ccee3b3fd2",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000029_0233.npy",
+      "bytes": 3145856,
+      "sha256": "dfb79db6f56abaf35dcb57cda6b107a6a0d53c02b6b0ed4d053737425a1757f6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000030_0433.npy",
+      "bytes": 3145856,
+      "sha256": "225bc8af3898802aca0977ca1b01fe1a0f443b141d0b71add0b4cee0b4c8f698",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000048_0413.npy",
+      "bytes": 3145856,
+      "sha256": "2de82c2d4e814566ffbf5ea98da7b5a0346e07fa3092c5fd7d44d5bee4a1b2cd",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000044_0307.npy",
+      "bytes": 3145856,
+      "sha256": "5a5cbce7b2b8f61a499a53a685d6024008d75e0cda2561e95da6de330eac01aa",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000019_0230.npy",
+      "bytes": 3145856,
+      "sha256": "afdb0dd38dc907da6d8edbf451ad8c5477cbe5b1e02394939dd38f6e69b4e535",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000019_0414.npy",
+      "bytes": 3145856,
+      "sha256": "0cf5d2d8c6d4667c34756075a41593a3707509b8cde7407bab6a494a3e569627",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000021_0338.npy",
+      "bytes": 3145856,
+      "sha256": "9171bd32ac5d3949fda958b62ab968918b22b8ed413e774e05c968dcfb6a1e47",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000002_0047.npy",
+      "bytes": 3145856,
+      "sha256": "ec930edde0464d0d0bd5040aedb117aaf43d6ef91934407722894f3231123cbc",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000032_0346.npy",
+      "bytes": 3145856,
+      "sha256": "34ea4cababb2145dd02567de164a9285dc03f8dadba2e1b2e0bffd010d8aca78",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000012_0332.npy",
+      "bytes": 3145856,
+      "sha256": "7b6beec8ebb7ed042b7781fcef0e56d26dfecccd0e6c227be00110b81ed529d1",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000020_0237.npy",
+      "bytes": 3145856,
+      "sha256": "9da522b7ad50567c3176677b340914016085a2cce0315ef49201187f9c520972",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000025_0320.npy",
+      "bytes": 3145856,
+      "sha256": "484fb30ba836c4566a3df6478da841a3eaac75b36041dd0f6ee825c6f004b7f8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000038_0220.npy",
+      "bytes": 3145856,
+      "sha256": "70b1b254e5058fa417005be5ef503460e39a25e3f1b1716ef89fdd9ba2c9051b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000014_0415.npy",
+      "bytes": 3145856,
+      "sha256": "fa872240b872d8bc99fc8866861ebbffa19a57ce20ff360193533c7e7f4b71a4",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000011_0432.npy",
+      "bytes": 3145856,
+      "sha256": "a570222300888a7780282d453b2cc6913c1e824bb341db255f16f3ab1e03539d",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000007_0368.npy",
+      "bytes": 3145856,
+      "sha256": "03a576174e112f835e574ec018291f966959d6319c9c0febf6fa075e2b534286",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000012_0413.npy",
+      "bytes": 3145856,
+      "sha256": "adea42cd0a07e54fae2abb8977a7127b3bf28f6c8dbb29a89ac62ab569ff01d0",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000011_0240.npy",
+      "bytes": 3145856,
+      "sha256": "ad639ce13473c5483c20b30ce3fc4ad4ebcfdac0fb319527a60d11a304a224c0",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000020_0115.npy",
+      "bytes": 3145856,
+      "sha256": "0f036d18703bc25d4596f2c13fe2d2e51aa49d75d6cad2d1bcc851b1b4d3606b",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000040_0421.npy",
+      "bytes": 3145856,
+      "sha256": "34e07625c55fe73f0b99a5dcf4b9e0a8e6fa65a987eef66e856225478d47db39",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000038_0234.npy",
+      "bytes": 3145856,
+      "sha256": "ac68fe59b1b96b87da530dfc1d80660f10c710b2fbe4d7b8ff8ffebff6cf5f08",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000048_0045.npy",
+      "bytes": 3145856,
+      "sha256": "880e78f1ed7deb3604bd93bb6d6dbe343c1543dbf21926dadda8a866148b1667",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000021_0145.npy",
+      "bytes": 3145856,
+      "sha256": "7031dffec51cdd70ecbe0500fb88da69e4603795b8b726d2879510d7d28d66e4",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000015_0142.npy",
+      "bytes": 3145856,
+      "sha256": "7d0c05fd481b02683b633edb9fd92ae15e0d25d9a9b92537857be2c8f657c9ea",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000049_0143.npy",
+      "bytes": 3145856,
+      "sha256": "23035937a999230d5bac054c24812de7b57c7d60d5500cf073415cbdcbd6dae6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000034_0354.npy",
+      "bytes": 3145856,
+      "sha256": "27c2cb06f9146098b941146d305bf7fc4cf12bf28714fb265576face26dae9e1",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000026_0044.npy",
+      "bytes": 3145856,
+      "sha256": "90de26539dbecab95b75b6e96faaf873ce15a6096e98489222b6f47e202b4cf5",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000027_0045.npy",
+      "bytes": 3145856,
+      "sha256": "5cf70bbbafc12c862843a134c12e417dbca8f2ed88e0209a5294c7e1987c89c2",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000025_0137.npy",
+      "bytes": 3145856,
+      "sha256": "be9a864176ab60fd3d4cc8a1161bc56d7d5229246e54e1c072c39efa3e5bf125",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000030_0404.npy",
+      "bytes": 3145856,
+      "sha256": "d1a2aaacaeac20b88f9adc8fed09e5d91aa34c5bacc68f5a9a6fa9a23f1303c8",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000019_0322.npy",
+      "bytes": 3145856,
+      "sha256": "008c1b079a2276a1276b3baf0ac9161186f2e05c488dde5a5684851ed5ad3b8a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000033_0396.npy",
+      "bytes": 3145856,
+      "sha256": "c7a50c89682cad30eeb3838c2295613be1e04564ecc800654973c5a5b2ba1e01",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000046_0112.npy",
+      "bytes": 3145856,
+      "sha256": "cd10945b90761bcdc48fa90ed3126a78e20abdd734ee43e9de49294cb4b318a7",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000019_0046.npy",
+      "bytes": 3145856,
+      "sha256": "01961887202e98f1058ef1a10d62f8ea69855256f19a5dd3d3eb7fc0de913ff6",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000017_0354.npy",
+      "bytes": 3145856,
+      "sha256": "8b3704ea4422ae4ed304caaaa1fd42a86029d51ffcb8e82b29bf989bc32da7e5",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000033_0144.npy",
+      "bytes": 3145856,
+      "sha256": "924329fe5a90452fc7b9da5d5a603f152352016fbe00fdbca576efcd018e7f3a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000030_0044.npy",
+      "bytes": 3145856,
+      "sha256": "4b5d5eb070dbf8bb91a80921e0e0bb662fb5a57b36dc261000655084cb3a2ca2",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000048_0146.npy",
+      "bytes": 3145856,
+      "sha256": "2996af5ff85664bfdd288b3c14d996eec5bc6bf86c43ccdc0320c94e4d42aad9",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000018_0142.npy",
+      "bytes": 3145856,
+      "sha256": "e3889591fd1e95113a26945b473e109d951b43e68ec82173db821efc062133bf",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000030_0144.npy",
+      "bytes": 3145856,
+      "sha256": "e28fb823d5c25905d8834885f6bf056ff4925a54c2c38df0639450e7d5ee3946",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000029_0046.npy",
+      "bytes": 3145856,
+      "sha256": "3406a0eb185605bf7bd11c9c8a78ff6f63c5d43e9924e4f893b50f2884d04fef",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000014_0351.npy",
+      "bytes": 3145856,
+      "sha256": "357d61724d67eb4a230cb59c9b62e2c24280196b7faebd53f66ba5f426ec1f44",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000013_0343.npy",
+      "bytes": 3145856,
+      "sha256": "20f915e38b84cb1cefcc5bcb59ae3c26d8c78c18e4bc414a1a0d8a057544a477",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000038_0328.npy",
+      "bytes": 3145856,
+      "sha256": "c2ab3302aa14d92d2d14283a784afc8516e7baaac94c860c37d436a3830b4e0f",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000020_0427.npy",
+      "bytes": 3145856,
+      "sha256": "502a248887265466f77687970eb7ae20be4634644d00a67d80e4d973089ca1be",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000008_0329.npy",
+      "bytes": 3145856,
+      "sha256": "f3625ffd324833cf361cfd89b2c0a791f044483e9b3076df2898ad0dc68844ef",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000048_0229.npy",
+      "bytes": 3145856,
+      "sha256": "2e6fcba2d25bbad393fc668219baec26217ad68d53435e93054f09a407c948ef",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000049_0333.npy",
+      "bytes": 3145856,
+      "sha256": "d97256cdf38c1abc3317588b00b1047e8d0a5d4e6435b787669a884d2d9131a9",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000044_0395.npy",
+      "bytes": 3145856,
+      "sha256": "d227c5fa683bf51db52ed9f665859f491d489922f6f4f3d9e018d649ec4bcca9",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000040_0048.npy",
+      "bytes": 3145856,
+      "sha256": "caec3c1e217ab868bf0e43c9e2ff9e79d3e0e1f5e033b61ed818606645655d07",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000015_0426.npy",
+      "bytes": 3145856,
+      "sha256": "4b7d310d6c6f5f35fb60977c596bd0e321418b074753f9da2fc4439b63e3311a",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000031_0336.npy",
+      "bytes": 3145856,
+      "sha256": "15eb6a2e73af9cb680b0d30a37cf65c7bfa3ec374e72e066ccad5cb98e34ec54",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000016_0139.npy",
+      "bytes": 3145856,
+      "sha256": "002ba29aa05a3c0c1de5fca159af33bd4d93e62b0d3245ba9604afe30b0a0677",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000009_0238.npy",
+      "bytes": 3145856,
+      "sha256": "cea63c038d60d624ad023bbf9a986139d21e4f33ce023e2eb9516cd690e90573",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/stack_blocks_three_episode_0000049_0429.npy",
+      "bytes": 3145856,
+      "sha256": "dbe5844affced17908fca62782e7a80661df0251cc20a430c5295943c8a9372d",
+      "extracted_to_project": false
+    },
+    {
+      "file": "data/teacher/blocks_ranking_size_episode_0000047_0231.npy",
+      "bytes": 3145856,
+      "sha256": "a07cb811d56d586ada4b036836f16b80aa50466ce70f0176a682438dafcdb305",
+      "extracted_to_project": false
+    }
+  ]
+}

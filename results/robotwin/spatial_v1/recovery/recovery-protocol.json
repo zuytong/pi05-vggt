@@ -1,0 +1,11 @@
+{
+  "original_started_at": "2026-11-21T22:47:01+08:00",
+  "original_execution_limit_seconds": 14400,
+  "reason": "IncompleteRead while retrieving a ZIP member; 21 completed HDF5 files preserved",
+  "data_attempts": 3,
+  "seconds_per_attempt": 1200,
+  "rerun_diagnostic": false,
+  "rerun_baseline": false,
+  "change_model_or_data_split": false,
+  "continuation_gate": "Original baseline passed, original process exited at the failed data dependency, and the same dataset download completed"
+}

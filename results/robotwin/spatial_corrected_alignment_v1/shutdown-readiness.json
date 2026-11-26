@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-26T00:25:11.060280+08:00",
+  "run_exit": 0,
+  "final_status": "2026-11-26T00:01:59.780308+08:00 complete",
+  "GPU_compute_processes": "",
+  "tmux_sessions": "",
+  "safe_for_normal_shutdown_after_local_backup_verification": true,
+  "keep_system_and_data_volumes": true,
+  "no_shutdown_command_executed": true
+}

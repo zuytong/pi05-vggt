@@ -1,0 +1,2539 @@
+{
+  "sources": {
+    "repo_id": "TianxingChen/RoboTwin2.0",
+    "repo_type": "dataset",
+    "revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "files": [
+      {
+        "path": "dataset/stack_blocks_three/demo_clean.zip",
+        "size_bytes": 937479510,
+        "sha256": "39b52a471bbaca4f8ab19ecb6550e27976829db98d85a7404b4dc36c8d06da85"
+      },
+      {
+        "path": "dataset/blocks_ranking_size/demo_clean.zip",
+        "size_bytes": 872909162,
+        "sha256": "53877a55e1f42b3a9ce625995417291bce12789726ddc9d4cc1ab4a708cf411e"
+      }
+    ]
+  },
+  "split_seed": 20261121,
+  "camera_order": [
+    "cam_head",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "episodes": [
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000014.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000014.hdf5",
+      "frames": 462,
+      "sha256": "8939f1f6899c144839658487e7cacf7ada9b5272c76128d348eb64f667eba83f",
+      "crc32": 2722457970
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000027.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000027.hdf5",
+      "frames": 453,
+      "sha256": "7816a9de84dcb59d3f07829044a062727919b9a4ab53f30ccf19a229aa315541",
+      "crc32": 2915355693
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000011.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000011.hdf5",
+      "frames": 480,
+      "sha256": "caac4cf3586e8bafde6a19f2c7c989867efdc9a4ba9e2b3deeed22c0c7b182f0",
+      "crc32": 2268599106
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000033.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000033.hdf5",
+      "frames": 481,
+      "sha256": "745b287f916dc4d51cb68df0db225f3fc63d32199a3ed551621d412aa8e34f5a",
+      "crc32": 2903280181
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000015.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000015.hdf5",
+      "frames": 460,
+      "sha256": "e62f63af15fb5e7e860f73d0ee4335ce92685499c355b49da2c6fc40c5ffaee2",
+      "crc32": 1428919824
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000012.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000012.hdf5",
+      "frames": 459,
+      "sha256": "a04e4d58bdc4da788c8f830c8f18333309b64f9074579028925ad833a2afe8c0",
+      "crc32": 1966401707
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000047.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000047.hdf5",
+      "frames": 471,
+      "sha256": "ae24d759cadb39a707f8eabbe6385ee6ccbfdbdf38a4b14f661325d271dd01fb",
+      "crc32": 56296733
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000049.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000049.hdf5",
+      "frames": 477,
+      "sha256": "ee8944ea0ae23e46ae67595bf00f420a0a7068364dd3542b646486534b13246d",
+      "crc32": 1375458891
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000038.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000038.hdf5",
+      "frames": 469,
+      "sha256": "1e21d9424f80bfe4c2b775893d7ee99d33713be1898fba903bfa7125f360d84d",
+      "crc32": 3129238888
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000024.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000024.hdf5",
+      "frames": 480,
+      "sha256": "238a2b07a694f881fc2663270dff84e4b87a4021b9ea466a9c38150db0ca6fc9",
+      "crc32": 3083423176
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000040.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000040.hdf5",
+      "frames": 484,
+      "sha256": "6e1ff8cdccbae03356cb5d60c7e5289e369b46e36e6cae5cd2e7290aefd5757d",
+      "crc32": 4020759869
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000008.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000008.hdf5",
+      "frames": 471,
+      "sha256": "c5da36ed8668c82dea1ebc16fd06bb8bd76212a05229d7eb2bd719f1c42698ea",
+      "crc32": 2797611303
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000021.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000021.hdf5",
+      "frames": 484,
+      "sha256": "4c981a1eabb00c6a8e9457d10932a48bd24ff134573558d6e41d4aaeee64616f",
+      "crc32": 1006041696
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000044.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000044.hdf5",
+      "frames": 473,
+      "sha256": "11ebf2525d121de0a86f6b1bd7b398f907a0ea24098bfaa84b20854c7e5e0e4d",
+      "crc32": 3399335121
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000029.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000029.hdf5",
+      "frames": 466,
+      "sha256": "c117646e9eb0a3cad06035255d8fa98d496a748df586dfd9fd59914597706f32",
+      "crc32": 695094448
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000020.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000020.hdf5",
+      "frames": 475,
+      "sha256": "a4af22fdc37e102f87abf752ca527531e35c621d054d58e42151164af9a4b2be",
+      "crc32": 756506649
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000030.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000030.hdf5",
+      "frames": 482,
+      "sha256": "e6fae4377811585c1c44aa87f73ded943334b47e5ac8869936afc1cf92c7a2d5",
+      "crc32": 4262384610
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000019.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000019.hdf5",
+      "frames": 460,
+      "sha256": "77cf2e04f7704320bd02cdd6126a00c716960edb51eed6ee81f6fc7502ff4869",
+      "crc32": 266558535
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000048.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000048.hdf5",
+      "frames": 489,
+      "sha256": "b36abadce27ca66a42aedec09d345d6b3224087766c1e2b4007ec40f6497650e",
+      "crc32": 3794239755
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "train",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000042.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000042.hdf5",
+      "frames": 489,
+      "sha256": "23e106184a98387fb247725142f89f2d5d9b4054960733d69046a5f571a7a00b",
+      "crc32": 2491366529
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000001.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000001.hdf5",
+      "frames": 493,
+      "sha256": "e62a6d63efceb1392f2321aad8ef9ffaaacb1ff452059887cc42b543f0b67272",
+      "crc32": 1550599662
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000032.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000032.hdf5",
+      "frames": 462,
+      "sha256": "3f3ce8ea8435912cf307ebc9c7fe8d03aa1b2fa167c97fa73cac5de981003f83",
+      "crc32": 292087390
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000007.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000007.hdf5",
+      "frames": 491,
+      "sha256": "eab1ab5e9906cb2de84531efd5f71836c083bb761f119f129c589ad446fab131",
+      "crc32": 1384524589
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000013.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000013.hdf5",
+      "frames": 458,
+      "sha256": "cacd7320679636eecdb2ee03803bddab4ab9a67431be80ae25c4451e2cf95241",
+      "crc32": 1016170991
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000002.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000002.hdf5",
+      "frames": 481,
+      "sha256": "a738993b4ecfd01602ca3a0b55803f83531b6b284188b74bf3a9ad04dd9336d8",
+      "crc32": 3055361508
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000017.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000017.hdf5",
+      "frames": 472,
+      "sha256": "598b4a150e3d46256492ee2a44fb7181629fe3fcb1a9676f5b63bf78e8dea8c7",
+      "crc32": 3798095570
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000041.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000041.hdf5",
+      "frames": 461,
+      "sha256": "0df849c034ef881eb703a35117a76d4375a2f4b3a5ddd624084ca2282b3d189f",
+      "crc32": 4291889137
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000005.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000005.hdf5",
+      "frames": 465,
+      "sha256": "a2723159b5b54b99ac523ac246a9d357de8a89308a9c72df8a99d0bce73645bf",
+      "crc32": 1729599420
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000043.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000043.hdf5",
+      "frames": 492,
+      "sha256": "e6c5041be25e8d0b7b6ff2bb98b3f06d13651973ead764f5968e96e5a158961f",
+      "crc32": 754800812
+    },
+    {
+      "task": "stack_blocks_three",
+      "partition": "validation",
+      "member": "stack_blocks_three/aloha_agilex/data/episode_0000035.hdf5",
+      "path": "raw/stack_blocks_three/episode_0000035.hdf5",
+      "frames": 470,
+      "sha256": "64379fbbf4fc5c4536d038c67a1247b39e48a7464413210f8eb5d3f9005f2eae",
+      "crc32": 3520780392
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000044.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000044.hdf5",
+      "frames": 439,
+      "sha256": "7c5c0e471461684b06b1f6f266793bc0f664f2bc2725d8ddd95c0928e8441065",
+      "crc32": 3315799097
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000030.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000030.hdf5",
+      "frames": 449,
+      "sha256": "8be0ebc05d1df4a5e42f149fdb61e87fd670fa79159bcad1eea9cf2b0993395f",
+      "crc32": 3013274126
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000033.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000033.hdf5",
+      "frames": 441,
+      "sha256": "74395ea97091a84db08992f247f948f8559b4f2cbbc77917e9864c98daf064a7",
+      "crc32": 3858349288
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000002.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000002.hdf5",
+      "frames": 477,
+      "sha256": "7a17d0892ccef78280a3c9b42c418d65a8cbb84161ecc56b2e742319900c823a",
+      "crc32": 870575601
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000003.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000003.hdf5",
+      "frames": 456,
+      "sha256": "8778ffcdf63e4ff0ef0bdaa01fcfe42938d36e969d7390388dcbf952c7d20aef",
+      "crc32": 2331366840
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000018.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000018.hdf5",
+      "frames": 476,
+      "sha256": "33f380018e3bc09a5a815fd616a207d22252a179d33d59228a1763bc6ff8aa44",
+      "crc32": 1824001496
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000011.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000011.hdf5",
+      "frames": 465,
+      "sha256": "604ae974de0e18cc1737eba38d63fe3149ffeda093e5bb78b29e8b70aa595917",
+      "crc32": 2472961936
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000015.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000015.hdf5",
+      "frames": 474,
+      "sha256": "8351a1db9867d14919d9e80f6fac853f2fe7a9b5d9f1a2aca5b6c12b1bb501f5",
+      "crc32": 1576701137
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000037.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000037.hdf5",
+      "frames": 474,
+      "sha256": "cce433bb33714185f302c792b6db35ab1d19a0b2dcac3aeed7e8b634c9c7d80a",
+      "crc32": 2722712249
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000042.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000042.hdf5",
+      "frames": 455,
+      "sha256": "15e047ed6f0d7dcae71567f20bc1e75554cfa5a36a60aab2a98f3c583d367734",
+      "crc32": 55252467
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000009.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000009.hdf5",
+      "frames": 476,
+      "sha256": "a6fb7b8fe1dd85d0facc8201354465d41fff74bb7f59b01a601616b223aa1bd0",
+      "crc32": 4122137187
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000016.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000016.hdf5",
+      "frames": 464,
+      "sha256": "2c9454167548c88977b3160fff714b819b86d073ed79b2efd45354bd5d76af0b",
+      "crc32": 4284738156
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000026.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000026.hdf5",
+      "frames": 444,
+      "sha256": "b1c9b6545d24de5e8474593c9d5afd188024ef268e0423db00c3452e28481442",
+      "crc32": 3029722959
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000048.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000048.hdf5",
+      "frames": 459,
+      "sha256": "dd6b35bb27454da60fa88fa533aed2b0521fcb9667c3ce3368374f369631251a",
+      "crc32": 4073631526
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000040.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000040.hdf5",
+      "frames": 468,
+      "sha256": "7aef4cbee80d689940e14a4836f3e9df3289d9cbab5658dea98f652b3d4dbdd0",
+      "crc32": 1869943459
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000025.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000025.hdf5",
+      "frames": 458,
+      "sha256": "7d818965106adc0d2ad984fbb0204a0b59f2c79e5fbc4c0452b251e9f44c2711",
+      "crc32": 1559734215
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000038.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000038.hdf5",
+      "frames": 440,
+      "sha256": "c5cb8bd6116ae541b2e4d4a1f08f8a6977e05a81d0e828b92ee7443e3bbe7701",
+      "crc32": 167917757
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000012.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000012.hdf5",
+      "frames": 475,
+      "sha256": "42e45f22a112c9c7bf6c04a5821dc6ffdba699286d3e1d871ea654b4cd031463",
+      "crc32": 2446984687
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000047.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000047.hdf5",
+      "frames": 462,
+      "sha256": "95b71964a7ee79e636060fe75d1d73450cf4519cd536c92ad07057978fd5d5f2",
+      "crc32": 1317387528
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "train",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000000.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000000.hdf5",
+      "frames": 474,
+      "sha256": "97028212078ad25bb8481aeb1e899ff371773787fb23218e468f93f68e8a05fe",
+      "crc32": 27914780
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000031.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000031.hdf5",
+      "frames": 449,
+      "sha256": "02bf9cbb35c6f490ee038b046f24ccc5a7c54ae68f1fafdfaf131258459cf778",
+      "crc32": 3962047635
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000001.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000001.hdf5",
+      "frames": 457,
+      "sha256": "8cdb3cf3422f308a41242158359495e6165170ad83f021d754a9b27f64a05412",
+      "crc32": 1864173899
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000046.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000046.hdf5",
+      "frames": 449,
+      "sha256": "5dc37267102448cb5fa52df1aaea14eefbd26fc2d272b8562ec4c8ad782a7ae0",
+      "crc32": 3381458935
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000020.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000020.hdf5",
+      "frames": 463,
+      "sha256": "4bd85843458d923b8016ebb996f20ec12fcd678bed34f12659d08375f5d4c654",
+      "crc32": 2279112747
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000034.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000034.hdf5",
+      "frames": 473,
+      "sha256": "67014b249d55bb68bc8cacba79dcce771812e7e52103c11d0b76e6a8b0269f73",
+      "crc32": 87668713
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000005.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000005.hdf5",
+      "frames": 467,
+      "sha256": "3b697b6ee6eb57f700ac01e70d62774b4ce887d516f8358f6ec1337a1251401e",
+      "crc32": 264055125
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000014.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000014.hdf5",
+      "frames": 468,
+      "sha256": "57446234a136df4ad99639eed6877771848bcceb58cf35db588649538cd66247",
+      "crc32": 4211037593
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000010.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000010.hdf5",
+      "frames": 453,
+      "sha256": "7929e1958555bb5b8df89fe1e95cf4b7642a28e09d2f32453f7998ac68202a92",
+      "crc32": 209885877
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000023.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000023.hdf5",
+      "frames": 464,
+      "sha256": "a2deefbabd08e2e1d16f15a0b12177ce67b42792977ea50b81f049f67bccc6dc",
+      "crc32": 254728236
+    },
+    {
+      "task": "blocks_ranking_size",
+      "partition": "validation",
+      "member": "blocks_ranking_size/aloha_agilex/data/episode_0000027.hdf5",
+      "path": "raw/blocks_ranking_size/episode_0000027.hdf5",
+      "frames": 481,
+      "sha256": "0c05b6a12b290dee8651c33cb468d7028d5fbd9b1a58f3c438cd0b2440cd8b94",
+      "crc32": 1056226347
+    }
+  ],
+  "samples": {
+    "train": [
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000014",
+        "frame": 46,
+        "path": "raw/stack_blocks_three/episode_0000014.hdf5",
+        "prompt": "Place red block, green block, and blue block at the table's center; stack blue block over green block, then green block over red block.",
+        "teacher": "stack_blocks_three_episode_0000014_0046.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000014",
+        "frame": 138,
+        "path": "raw/stack_blocks_three/episode_0000014.hdf5",
+        "prompt": "Place red block, green block, and blue block at the table's center; stack blue block over green block, then green block over red block.",
+        "teacher": "stack_blocks_three_episode_0000014_0138.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000014",
+        "frame": 231,
+        "path": "raw/stack_blocks_three/episode_0000014.hdf5",
+        "prompt": "Place red block, green block, and blue block at the table's center; stack blue block over green block, then green block over red block.",
+        "teacher": "stack_blocks_three_episode_0000014_0231.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000014",
+        "frame": 323,
+        "path": "raw/stack_blocks_three/episode_0000014.hdf5",
+        "prompt": "Place red block, green block, and blue block at the table's center; stack blue block over green block, then green block over red block.",
+        "teacher": "stack_blocks_three_episode_0000014_0323.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000014",
+        "frame": 415,
+        "path": "raw/stack_blocks_three/episode_0000014.hdf5",
+        "prompt": "Place red block, green block, and blue block at the table's center; stack blue block over green block, then green block over red block.",
+        "teacher": "stack_blocks_three_episode_0000014_0415.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000027",
+        "frame": 45,
+        "path": "raw/stack_blocks_three/episode_0000027.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000027_0045.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000027",
+        "frame": 135,
+        "path": "raw/stack_blocks_three/episode_0000027.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000027_0135.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000027",
+        "frame": 226,
+        "path": "raw/stack_blocks_three/episode_0000027.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000027_0226.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000027",
+        "frame": 317,
+        "path": "raw/stack_blocks_three/episode_0000027.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000027_0317.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000027",
+        "frame": 407,
+        "path": "raw/stack_blocks_three/episode_0000027.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000027_0407.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000011",
+        "frame": 48,
+        "path": "raw/stack_blocks_three/episode_0000011.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the center and stack green block over red block, blue block over green block.",
+        "teacher": "stack_blocks_three_episode_0000011_0048.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000011",
+        "frame": 144,
+        "path": "raw/stack_blocks_three/episode_0000011.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the center and stack green block over red block, blue block over green block.",
+        "teacher": "stack_blocks_three_episode_0000011_0144.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000011",
+        "frame": 240,
+        "path": "raw/stack_blocks_three/episode_0000011.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the center and stack green block over red block, blue block over green block.",
+        "teacher": "stack_blocks_three_episode_0000011_0240.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000011",
+        "frame": 336,
+        "path": "raw/stack_blocks_three/episode_0000011.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the center and stack green block over red block, blue block over green block.",
+        "teacher": "stack_blocks_three_episode_0000011_0336.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000011",
+        "frame": 432,
+        "path": "raw/stack_blocks_three/episode_0000011.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the center and stack green block over red block, blue block over green block.",
+        "teacher": "stack_blocks_three_episode_0000011_0432.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000033",
+        "frame": 48,
+        "path": "raw/stack_blocks_three/episode_0000033.hdf5",
+        "prompt": "Place red block, green block, and blue block at the center, then stack blue block onto green block and green block onto red block.",
+        "teacher": "stack_blocks_three_episode_0000033_0048.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000033",
+        "frame": 144,
+        "path": "raw/stack_blocks_three/episode_0000033.hdf5",
+        "prompt": "Place red block, green block, and blue block at the center, then stack blue block onto green block and green block onto red block.",
+        "teacher": "stack_blocks_three_episode_0000033_0144.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000033",
+        "frame": 240,
+        "path": "raw/stack_blocks_three/episode_0000033.hdf5",
+        "prompt": "Place red block, green block, and blue block at the center, then stack blue block onto green block and green block onto red block.",
+        "teacher": "stack_blocks_three_episode_0000033_0240.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000033",
+        "frame": 336,
+        "path": "raw/stack_blocks_three/episode_0000033.hdf5",
+        "prompt": "Place red block, green block, and blue block at the center, then stack blue block onto green block and green block onto red block.",
+        "teacher": "stack_blocks_three_episode_0000033_0336.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000033",
+        "frame": 432,
+        "path": "raw/stack_blocks_three/episode_0000033.hdf5",
+        "prompt": "Place red block, green block, and blue block at the center, then stack blue block onto green block and green block onto red block.",
+        "teacher": "stack_blocks_three_episode_0000033_0432.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000015",
+        "frame": 46,
+        "path": "raw/stack_blocks_three/episode_0000015.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000015_0046.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000015",
+        "frame": 138,
+        "path": "raw/stack_blocks_three/episode_0000015.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000015_0138.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000015",
+        "frame": 230,
+        "path": "raw/stack_blocks_three/episode_0000015.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000015_0230.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000015",
+        "frame": 322,
+        "path": "raw/stack_blocks_three/episode_0000015.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000015_0322.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000015",
+        "frame": 414,
+        "path": "raw/stack_blocks_three/episode_0000015.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000015_0414.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000012",
+        "frame": 45,
+        "path": "raw/stack_blocks_three/episode_0000012.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the left arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000012_0045.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000012",
+        "frame": 137,
+        "path": "raw/stack_blocks_three/episode_0000012.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the left arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000012_0137.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000012",
+        "frame": 229,
+        "path": "raw/stack_blocks_three/episode_0000012.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the left arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000012_0229.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000012",
+        "frame": 321,
+        "path": "raw/stack_blocks_three/episode_0000012.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the left arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000012_0321.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000012",
+        "frame": 413,
+        "path": "raw/stack_blocks_three/episode_0000012.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the left arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000012_0413.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000047",
+        "frame": 47,
+        "path": "raw/stack_blocks_three/episode_0000047.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the middle. Stack green block onto red block and blue block onto green block.",
+        "teacher": "stack_blocks_three_episode_0000047_0047.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000047",
+        "frame": 141,
+        "path": "raw/stack_blocks_three/episode_0000047.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the middle. Stack green block onto red block and blue block onto green block.",
+        "teacher": "stack_blocks_three_episode_0000047_0141.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000047",
+        "frame": 235,
+        "path": "raw/stack_blocks_three/episode_0000047.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the middle. Stack green block onto red block and blue block onto green block.",
+        "teacher": "stack_blocks_three_episode_0000047_0235.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000047",
+        "frame": 329,
+        "path": "raw/stack_blocks_three/episode_0000047.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the middle. Stack green block onto red block and blue block onto green block.",
+        "teacher": "stack_blocks_three_episode_0000047_0329.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000047",
+        "frame": 423,
+        "path": "raw/stack_blocks_three/episode_0000047.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the middle. Stack green block onto red block and blue block onto green block.",
+        "teacher": "stack_blocks_three_episode_0000047_0423.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000049",
+        "frame": 47,
+        "path": "raw/stack_blocks_three/episode_0000049.hdf5",
+        "prompt": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000049_0047.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000049",
+        "frame": 143,
+        "path": "raw/stack_blocks_three/episode_0000049.hdf5",
+        "prompt": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000049_0143.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000049",
+        "frame": 238,
+        "path": "raw/stack_blocks_three/episode_0000049.hdf5",
+        "prompt": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000049_0238.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000049",
+        "frame": 333,
+        "path": "raw/stack_blocks_three/episode_0000049.hdf5",
+        "prompt": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000049_0333.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000049",
+        "frame": 429,
+        "path": "raw/stack_blocks_three/episode_0000049.hdf5",
+        "prompt": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000049_0429.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000038",
+        "frame": 46,
+        "path": "raw/stack_blocks_three/episode_0000038.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the right arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000038_0046.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000038",
+        "frame": 140,
+        "path": "raw/stack_blocks_three/episode_0000038.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the right arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000038_0140.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000038",
+        "frame": 234,
+        "path": "raw/stack_blocks_three/episode_0000038.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the right arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000038_0234.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000038",
+        "frame": 328,
+        "path": "raw/stack_blocks_three/episode_0000038.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the right arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000038_0328.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000038",
+        "frame": 422,
+        "path": "raw/stack_blocks_three/episode_0000038.hdf5",
+        "prompt": "Grab red block, green block, and blue block using the right arm, the left arm, the right arm, move them to the center, then stack them.",
+        "teacher": "stack_blocks_three_episode_0000038_0422.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000024",
+        "frame": 48,
+        "path": "raw/stack_blocks_three/episode_0000024.hdf5",
+        "prompt": "Use the right arm, the left arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000024_0048.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000024",
+        "frame": 144,
+        "path": "raw/stack_blocks_three/episode_0000024.hdf5",
+        "prompt": "Use the right arm, the left arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000024_0144.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000024",
+        "frame": 240,
+        "path": "raw/stack_blocks_three/episode_0000024.hdf5",
+        "prompt": "Use the right arm, the left arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000024_0240.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000024",
+        "frame": 336,
+        "path": "raw/stack_blocks_three/episode_0000024.hdf5",
+        "prompt": "Use the right arm, the left arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000024_0336.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000024",
+        "frame": 432,
+        "path": "raw/stack_blocks_three/episode_0000024.hdf5",
+        "prompt": "Use the right arm, the left arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000024_0432.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000040",
+        "frame": 48,
+        "path": "raw/stack_blocks_three/episode_0000040.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to place red block, green block, and blue block in the center. Stack blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000040_0048.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000040",
+        "frame": 145,
+        "path": "raw/stack_blocks_three/episode_0000040.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to place red block, green block, and blue block in the center. Stack blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000040_0145.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000040",
+        "frame": 242,
+        "path": "raw/stack_blocks_three/episode_0000040.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to place red block, green block, and blue block in the center. Stack blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000040_0242.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000040",
+        "frame": 338,
+        "path": "raw/stack_blocks_three/episode_0000040.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to place red block, green block, and blue block in the center. Stack blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000040_0338.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000040",
+        "frame": 435,
+        "path": "raw/stack_blocks_three/episode_0000040.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to place red block, green block, and blue block in the center. Stack blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000040_0435.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000008",
+        "frame": 47,
+        "path": "raw/stack_blocks_three/episode_0000008.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000008_0047.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000008",
+        "frame": 141,
+        "path": "raw/stack_blocks_three/episode_0000008.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000008_0141.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000008",
+        "frame": 235,
+        "path": "raw/stack_blocks_three/episode_0000008.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000008_0235.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000008",
+        "frame": 329,
+        "path": "raw/stack_blocks_three/episode_0000008.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000008_0329.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000008",
+        "frame": 423,
+        "path": "raw/stack_blocks_three/episode_0000008.hdf5",
+        "prompt": "Place red block, green block, and blue block in the center, then arrange green block on red block and blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000008_0423.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000021",
+        "frame": 48,
+        "path": "raw/stack_blocks_three/episode_0000021.hdf5",
+        "prompt": "Arrange red block, green block, and blue block in the table's center and stack blue block atop green block, then green block atop red block.",
+        "teacher": "stack_blocks_three_episode_0000021_0048.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000021",
+        "frame": 145,
+        "path": "raw/stack_blocks_three/episode_0000021.hdf5",
+        "prompt": "Arrange red block, green block, and blue block in the table's center and stack blue block atop green block, then green block atop red block.",
+        "teacher": "stack_blocks_three_episode_0000021_0145.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000021",
+        "frame": 242,
+        "path": "raw/stack_blocks_three/episode_0000021.hdf5",
+        "prompt": "Arrange red block, green block, and blue block in the table's center and stack blue block atop green block, then green block atop red block.",
+        "teacher": "stack_blocks_three_episode_0000021_0242.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000021",
+        "frame": 338,
+        "path": "raw/stack_blocks_three/episode_0000021.hdf5",
+        "prompt": "Arrange red block, green block, and blue block in the table's center and stack blue block atop green block, then green block atop red block.",
+        "teacher": "stack_blocks_three_episode_0000021_0338.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000021",
+        "frame": 435,
+        "path": "raw/stack_blocks_three/episode_0000021.hdf5",
+        "prompt": "Arrange red block, green block, and blue block in the table's center and stack blue block atop green block, then green block atop red block.",
+        "teacher": "stack_blocks_three_episode_0000021_0435.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000044",
+        "frame": 47,
+        "path": "raw/stack_blocks_three/episode_0000044.hdf5",
+        "prompt": "Center red block, green block, and blue block, then stack them with blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000044_0047.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000044",
+        "frame": 141,
+        "path": "raw/stack_blocks_three/episode_0000044.hdf5",
+        "prompt": "Center red block, green block, and blue block, then stack them with blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000044_0141.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000044",
+        "frame": 236,
+        "path": "raw/stack_blocks_three/episode_0000044.hdf5",
+        "prompt": "Center red block, green block, and blue block, then stack them with blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000044_0236.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000044",
+        "frame": 331,
+        "path": "raw/stack_blocks_three/episode_0000044.hdf5",
+        "prompt": "Center red block, green block, and blue block, then stack them with blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000044_0331.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000044",
+        "frame": 425,
+        "path": "raw/stack_blocks_three/episode_0000044.hdf5",
+        "prompt": "Center red block, green block, and blue block, then stack them with blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000044_0425.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000029",
+        "frame": 46,
+        "path": "raw/stack_blocks_three/episode_0000029.hdf5",
+        "prompt": "Relocate red block, green block, and blue block to the center with the right arm, the left arm, the left arm, and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000029_0046.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000029",
+        "frame": 139,
+        "path": "raw/stack_blocks_three/episode_0000029.hdf5",
+        "prompt": "Relocate red block, green block, and blue block to the center with the right arm, the left arm, the left arm, and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000029_0139.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000029",
+        "frame": 233,
+        "path": "raw/stack_blocks_three/episode_0000029.hdf5",
+        "prompt": "Relocate red block, green block, and blue block to the center with the right arm, the left arm, the left arm, and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000029_0233.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000029",
+        "frame": 326,
+        "path": "raw/stack_blocks_three/episode_0000029.hdf5",
+        "prompt": "Relocate red block, green block, and blue block to the center with the right arm, the left arm, the left arm, and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000029_0326.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000029",
+        "frame": 419,
+        "path": "raw/stack_blocks_three/episode_0000029.hdf5",
+        "prompt": "Relocate red block, green block, and blue block to the center with the right arm, the left arm, the left arm, and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000029_0419.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000020",
+        "frame": 47,
+        "path": "raw/stack_blocks_three/episode_0000020.hdf5",
+        "prompt": "With the right arm, the right arm, the left arm, move red block, green block, blue block to the center and stack green block on red block, blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000020_0047.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000020",
+        "frame": 142,
+        "path": "raw/stack_blocks_three/episode_0000020.hdf5",
+        "prompt": "With the right arm, the right arm, the left arm, move red block, green block, blue block to the center and stack green block on red block, blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000020_0142.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000020",
+        "frame": 237,
+        "path": "raw/stack_blocks_three/episode_0000020.hdf5",
+        "prompt": "With the right arm, the right arm, the left arm, move red block, green block, blue block to the center and stack green block on red block, blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000020_0237.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000020",
+        "frame": 332,
+        "path": "raw/stack_blocks_three/episode_0000020.hdf5",
+        "prompt": "With the right arm, the right arm, the left arm, move red block, green block, blue block to the center and stack green block on red block, blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000020_0332.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000020",
+        "frame": 427,
+        "path": "raw/stack_blocks_three/episode_0000020.hdf5",
+        "prompt": "With the right arm, the right arm, the left arm, move red block, green block, blue block to the center and stack green block on red block, blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000020_0427.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000030",
+        "frame": 48,
+        "path": "raw/stack_blocks_three/episode_0000030.hdf5",
+        "prompt": "With the right arm, the left arm, and the right arm, move red block, green block, and blue block centrally and stack green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000030_0048.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000030",
+        "frame": 144,
+        "path": "raw/stack_blocks_three/episode_0000030.hdf5",
+        "prompt": "With the right arm, the left arm, and the right arm, move red block, green block, and blue block centrally and stack green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000030_0144.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000030",
+        "frame": 241,
+        "path": "raw/stack_blocks_three/episode_0000030.hdf5",
+        "prompt": "With the right arm, the left arm, and the right arm, move red block, green block, and blue block centrally and stack green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000030_0241.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000030",
+        "frame": 337,
+        "path": "raw/stack_blocks_three/episode_0000030.hdf5",
+        "prompt": "With the right arm, the left arm, and the right arm, move red block, green block, and blue block centrally and stack green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000030_0337.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000030",
+        "frame": 433,
+        "path": "raw/stack_blocks_three/episode_0000030.hdf5",
+        "prompt": "With the right arm, the left arm, and the right arm, move red block, green block, and blue block centrally and stack green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000030_0433.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000019",
+        "frame": 46,
+        "path": "raw/stack_blocks_three/episode_0000019.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center using the right arm, the left arm, the left arm, and stack them with blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000019_0046.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000019",
+        "frame": 138,
+        "path": "raw/stack_blocks_three/episode_0000019.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center using the right arm, the left arm, the left arm, and stack them with blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000019_0138.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000019",
+        "frame": 230,
+        "path": "raw/stack_blocks_three/episode_0000019.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center using the right arm, the left arm, the left arm, and stack them with blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000019_0230.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000019",
+        "frame": 322,
+        "path": "raw/stack_blocks_three/episode_0000019.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center using the right arm, the left arm, the left arm, and stack them with blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000019_0322.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000019",
+        "frame": 414,
+        "path": "raw/stack_blocks_three/episode_0000019.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center using the right arm, the left arm, the left arm, and stack them with blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000019_0414.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000048",
+        "frame": 48,
+        "path": "raw/stack_blocks_three/episode_0000048.hdf5",
+        "prompt": "Adjust red block, green block, blue block to the center and use the right arm, the left arm, the left arm to stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000048_0048.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000048",
+        "frame": 146,
+        "path": "raw/stack_blocks_three/episode_0000048.hdf5",
+        "prompt": "Adjust red block, green block, blue block to the center and use the right arm, the left arm, the left arm to stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000048_0146.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000048",
+        "frame": 244,
+        "path": "raw/stack_blocks_three/episode_0000048.hdf5",
+        "prompt": "Adjust red block, green block, blue block to the center and use the right arm, the left arm, the left arm to stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000048_0244.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000048",
+        "frame": 342,
+        "path": "raw/stack_blocks_three/episode_0000048.hdf5",
+        "prompt": "Adjust red block, green block, blue block to the center and use the right arm, the left arm, the left arm to stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000048_0342.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000048",
+        "frame": 440,
+        "path": "raw/stack_blocks_three/episode_0000048.hdf5",
+        "prompt": "Adjust red block, green block, blue block to the center and use the right arm, the left arm, the left arm to stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000048_0440.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000042",
+        "frame": 48,
+        "path": "raw/stack_blocks_three/episode_0000042.hdf5",
+        "prompt": "Use arms the left arm, the right arm, and the left arm to centralize red block, green block, blue block and stack blue block above green block, then green block above red block.",
+        "teacher": "stack_blocks_three_episode_0000042_0048.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000042",
+        "frame": 146,
+        "path": "raw/stack_blocks_three/episode_0000042.hdf5",
+        "prompt": "Use arms the left arm, the right arm, and the left arm to centralize red block, green block, blue block and stack blue block above green block, then green block above red block.",
+        "teacher": "stack_blocks_three_episode_0000042_0146.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000042",
+        "frame": 244,
+        "path": "raw/stack_blocks_three/episode_0000042.hdf5",
+        "prompt": "Use arms the left arm, the right arm, and the left arm to centralize red block, green block, blue block and stack blue block above green block, then green block above red block.",
+        "teacher": "stack_blocks_three_episode_0000042_0244.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000042",
+        "frame": 342,
+        "path": "raw/stack_blocks_three/episode_0000042.hdf5",
+        "prompt": "Use arms the left arm, the right arm, and the left arm to centralize red block, green block, blue block and stack blue block above green block, then green block above red block.",
+        "teacher": "stack_blocks_three_episode_0000042_0342.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000042",
+        "frame": 440,
+        "path": "raw/stack_blocks_three/episode_0000042.hdf5",
+        "prompt": "Use arms the left arm, the right arm, and the left arm to centralize red block, green block, blue block and stack blue block above green block, then green block above red block.",
+        "teacher": "stack_blocks_three_episode_0000042_0440.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000044",
+        "frame": 43,
+        "path": "raw/blocks_ranking_size/episode_0000044.hdf5",
+        "prompt": "Align large block, medium block, and small block in the center by size, using the left arm, the right arm, and the right arm.",
+        "teacher": "blocks_ranking_size_episode_0000044_0043.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000044",
+        "frame": 131,
+        "path": "raw/blocks_ranking_size/episode_0000044.hdf5",
+        "prompt": "Align large block, medium block, and small block in the center by size, using the left arm, the right arm, and the right arm.",
+        "teacher": "blocks_ranking_size_episode_0000044_0131.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000044",
+        "frame": 219,
+        "path": "raw/blocks_ranking_size/episode_0000044.hdf5",
+        "prompt": "Align large block, medium block, and small block in the center by size, using the left arm, the right arm, and the right arm.",
+        "teacher": "blocks_ranking_size_episode_0000044_0219.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000044",
+        "frame": 307,
+        "path": "raw/blocks_ranking_size/episode_0000044.hdf5",
+        "prompt": "Align large block, medium block, and small block in the center by size, using the left arm, the right arm, and the right arm.",
+        "teacher": "blocks_ranking_size_episode_0000044_0307.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000044",
+        "frame": 395,
+        "path": "raw/blocks_ranking_size/episode_0000044.hdf5",
+        "prompt": "Align large block, medium block, and small block in the center by size, using the left arm, the right arm, and the right arm.",
+        "teacher": "blocks_ranking_size_episode_0000044_0395.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000030",
+        "frame": 44,
+        "path": "raw/blocks_ranking_size/episode_0000030.hdf5",
+        "prompt": "Move large block, medium block, and small block to the table center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000030_0044.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000030",
+        "frame": 134,
+        "path": "raw/blocks_ranking_size/episode_0000030.hdf5",
+        "prompt": "Move large block, medium block, and small block to the table center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000030_0134.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000030",
+        "frame": 224,
+        "path": "raw/blocks_ranking_size/episode_0000030.hdf5",
+        "prompt": "Move large block, medium block, and small block to the table center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000030_0224.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000030",
+        "frame": 314,
+        "path": "raw/blocks_ranking_size/episode_0000030.hdf5",
+        "prompt": "Move large block, medium block, and small block to the table center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000030_0314.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000030",
+        "frame": 404,
+        "path": "raw/blocks_ranking_size/episode_0000030.hdf5",
+        "prompt": "Move large block, medium block, and small block to the table center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000030_0404.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000033",
+        "frame": 44,
+        "path": "raw/blocks_ranking_size/episode_0000033.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to arrange large block, medium block, small block in order here.",
+        "teacher": "blocks_ranking_size_episode_0000033_0044.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000033",
+        "frame": 132,
+        "path": "raw/blocks_ranking_size/episode_0000033.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to arrange large block, medium block, small block in order here.",
+        "teacher": "blocks_ranking_size_episode_0000033_0132.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000033",
+        "frame": 220,
+        "path": "raw/blocks_ranking_size/episode_0000033.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to arrange large block, medium block, small block in order here.",
+        "teacher": "blocks_ranking_size_episode_0000033_0220.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000033",
+        "frame": 308,
+        "path": "raw/blocks_ranking_size/episode_0000033.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to arrange large block, medium block, small block in order here.",
+        "teacher": "blocks_ranking_size_episode_0000033_0308.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000033",
+        "frame": 396,
+        "path": "raw/blocks_ranking_size/episode_0000033.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to arrange large block, medium block, small block in order here.",
+        "teacher": "blocks_ranking_size_episode_0000033_0396.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000002",
+        "frame": 47,
+        "path": "raw/blocks_ranking_size/episode_0000002.hdf5",
+        "prompt": "Shift large block, medium block, and small block to the table's center and sort by size.",
+        "teacher": "blocks_ranking_size_episode_0000002_0047.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000002",
+        "frame": 143,
+        "path": "raw/blocks_ranking_size/episode_0000002.hdf5",
+        "prompt": "Shift large block, medium block, and small block to the table's center and sort by size.",
+        "teacher": "blocks_ranking_size_episode_0000002_0143.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000002",
+        "frame": 238,
+        "path": "raw/blocks_ranking_size/episode_0000002.hdf5",
+        "prompt": "Shift large block, medium block, and small block to the table's center and sort by size.",
+        "teacher": "blocks_ranking_size_episode_0000002_0238.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000002",
+        "frame": 333,
+        "path": "raw/blocks_ranking_size/episode_0000002.hdf5",
+        "prompt": "Shift large block, medium block, and small block to the table's center and sort by size.",
+        "teacher": "blocks_ranking_size_episode_0000002_0333.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000002",
+        "frame": 429,
+        "path": "raw/blocks_ranking_size/episode_0000002.hdf5",
+        "prompt": "Shift large block, medium block, and small block to the table's center and sort by size.",
+        "teacher": "blocks_ranking_size_episode_0000002_0429.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000003",
+        "frame": 45,
+        "path": "raw/blocks_ranking_size/episode_0000003.hdf5",
+        "prompt": "Relocate large block, medium block, and small block to the center and arrange them by size.",
+        "teacher": "blocks_ranking_size_episode_0000003_0045.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000003",
+        "frame": 136,
+        "path": "raw/blocks_ranking_size/episode_0000003.hdf5",
+        "prompt": "Relocate large block, medium block, and small block to the center and arrange them by size.",
+        "teacher": "blocks_ranking_size_episode_0000003_0136.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000003",
+        "frame": 228,
+        "path": "raw/blocks_ranking_size/episode_0000003.hdf5",
+        "prompt": "Relocate large block, medium block, and small block to the center and arrange them by size.",
+        "teacher": "blocks_ranking_size_episode_0000003_0228.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000003",
+        "frame": 319,
+        "path": "raw/blocks_ranking_size/episode_0000003.hdf5",
+        "prompt": "Relocate large block, medium block, and small block to the center and arrange them by size.",
+        "teacher": "blocks_ranking_size_episode_0000003_0319.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000003",
+        "frame": 410,
+        "path": "raw/blocks_ranking_size/episode_0000003.hdf5",
+        "prompt": "Relocate large block, medium block, and small block to the center and arrange them by size.",
+        "teacher": "blocks_ranking_size_episode_0000003_0410.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000018",
+        "frame": 47,
+        "path": "raw/blocks_ranking_size/episode_0000018.hdf5",
+        "prompt": "Grab large block, medium block, small block with the right arm, the right arm, the left arm and organize them by descending size.",
+        "teacher": "blocks_ranking_size_episode_0000018_0047.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000018",
+        "frame": 142,
+        "path": "raw/blocks_ranking_size/episode_0000018.hdf5",
+        "prompt": "Grab large block, medium block, small block with the right arm, the right arm, the left arm and organize them by descending size.",
+        "teacher": "blocks_ranking_size_episode_0000018_0142.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000018",
+        "frame": 238,
+        "path": "raw/blocks_ranking_size/episode_0000018.hdf5",
+        "prompt": "Grab large block, medium block, small block with the right arm, the right arm, the left arm and organize them by descending size.",
+        "teacher": "blocks_ranking_size_episode_0000018_0238.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000018",
+        "frame": 333,
+        "path": "raw/blocks_ranking_size/episode_0000018.hdf5",
+        "prompt": "Grab large block, medium block, small block with the right arm, the right arm, the left arm and organize them by descending size.",
+        "teacher": "blocks_ranking_size_episode_0000018_0333.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000018",
+        "frame": 428,
+        "path": "raw/blocks_ranking_size/episode_0000018.hdf5",
+        "prompt": "Grab large block, medium block, small block with the right arm, the right arm, the left arm and organize them by descending size.",
+        "teacher": "blocks_ranking_size_episode_0000018_0428.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000011",
+        "frame": 46,
+        "path": "raw/blocks_ranking_size/episode_0000011.hdf5",
+        "prompt": "Use the right arm, the left arm, and the right arm to arrange large block, medium block, and small block centrally by size.",
+        "teacher": "blocks_ranking_size_episode_0000011_0046.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000011",
+        "frame": 139,
+        "path": "raw/blocks_ranking_size/episode_0000011.hdf5",
+        "prompt": "Use the right arm, the left arm, and the right arm to arrange large block, medium block, and small block centrally by size.",
+        "teacher": "blocks_ranking_size_episode_0000011_0139.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000011",
+        "frame": 232,
+        "path": "raw/blocks_ranking_size/episode_0000011.hdf5",
+        "prompt": "Use the right arm, the left arm, and the right arm to arrange large block, medium block, and small block centrally by size.",
+        "teacher": "blocks_ranking_size_episode_0000011_0232.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000011",
+        "frame": 325,
+        "path": "raw/blocks_ranking_size/episode_0000011.hdf5",
+        "prompt": "Use the right arm, the left arm, and the right arm to arrange large block, medium block, and small block centrally by size.",
+        "teacher": "blocks_ranking_size_episode_0000011_0325.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000011",
+        "frame": 418,
+        "path": "raw/blocks_ranking_size/episode_0000011.hdf5",
+        "prompt": "Use the right arm, the left arm, and the right arm to arrange large block, medium block, and small block centrally by size.",
+        "teacher": "blocks_ranking_size_episode_0000011_0418.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000015",
+        "frame": 47,
+        "path": "raw/blocks_ranking_size/episode_0000015.hdf5",
+        "prompt": "Shift large block, medium block, small block to the center; align by size left to right.",
+        "teacher": "blocks_ranking_size_episode_0000015_0047.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000015",
+        "frame": 142,
+        "path": "raw/blocks_ranking_size/episode_0000015.hdf5",
+        "prompt": "Shift large block, medium block, small block to the center; align by size left to right.",
+        "teacher": "blocks_ranking_size_episode_0000015_0142.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000015",
+        "frame": 237,
+        "path": "raw/blocks_ranking_size/episode_0000015.hdf5",
+        "prompt": "Shift large block, medium block, small block to the center; align by size left to right.",
+        "teacher": "blocks_ranking_size_episode_0000015_0237.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000015",
+        "frame": 331,
+        "path": "raw/blocks_ranking_size/episode_0000015.hdf5",
+        "prompt": "Shift large block, medium block, small block to the center; align by size left to right.",
+        "teacher": "blocks_ranking_size_episode_0000015_0331.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000015",
+        "frame": 426,
+        "path": "raw/blocks_ranking_size/episode_0000015.hdf5",
+        "prompt": "Shift large block, medium block, small block to the center; align by size left to right.",
+        "teacher": "blocks_ranking_size_episode_0000015_0426.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000037",
+        "frame": 47,
+        "path": "raw/blocks_ranking_size/episode_0000037.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000037_0047.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000037",
+        "frame": 142,
+        "path": "raw/blocks_ranking_size/episode_0000037.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000037_0142.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000037",
+        "frame": 237,
+        "path": "raw/blocks_ranking_size/episode_0000037.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000037_0237.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000037",
+        "frame": 331,
+        "path": "raw/blocks_ranking_size/episode_0000037.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000037_0331.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000037",
+        "frame": 426,
+        "path": "raw/blocks_ranking_size/episode_0000037.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000037_0426.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000042",
+        "frame": 45,
+        "path": "raw/blocks_ranking_size/episode_0000042.hdf5",
+        "prompt": "Grab large block, medium block, and small block, set them centrally, ordered by size.",
+        "teacher": "blocks_ranking_size_episode_0000042_0045.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000042",
+        "frame": 136,
+        "path": "raw/blocks_ranking_size/episode_0000042.hdf5",
+        "prompt": "Grab large block, medium block, and small block, set them centrally, ordered by size.",
+        "teacher": "blocks_ranking_size_episode_0000042_0136.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000042",
+        "frame": 227,
+        "path": "raw/blocks_ranking_size/episode_0000042.hdf5",
+        "prompt": "Grab large block, medium block, and small block, set them centrally, ordered by size.",
+        "teacher": "blocks_ranking_size_episode_0000042_0227.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000042",
+        "frame": 318,
+        "path": "raw/blocks_ranking_size/episode_0000042.hdf5",
+        "prompt": "Grab large block, medium block, and small block, set them centrally, ordered by size.",
+        "teacher": "blocks_ranking_size_episode_0000042_0318.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000042",
+        "frame": 409,
+        "path": "raw/blocks_ranking_size/episode_0000042.hdf5",
+        "prompt": "Grab large block, medium block, and small block, set them centrally, ordered by size.",
+        "teacher": "blocks_ranking_size_episode_0000042_0409.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000009",
+        "frame": 47,
+        "path": "raw/blocks_ranking_size/episode_0000009.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000009_0047.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000009",
+        "frame": 142,
+        "path": "raw/blocks_ranking_size/episode_0000009.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000009_0142.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000009",
+        "frame": 238,
+        "path": "raw/blocks_ranking_size/episode_0000009.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000009_0238.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000009",
+        "frame": 333,
+        "path": "raw/blocks_ranking_size/episode_0000009.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000009_0333.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000009",
+        "frame": 428,
+        "path": "raw/blocks_ranking_size/episode_0000009.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000009_0428.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000016",
+        "frame": 46,
+        "path": "raw/blocks_ranking_size/episode_0000016.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000016_0046.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000016",
+        "frame": 139,
+        "path": "raw/blocks_ranking_size/episode_0000016.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000016_0139.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000016",
+        "frame": 232,
+        "path": "raw/blocks_ranking_size/episode_0000016.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000016_0232.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000016",
+        "frame": 324,
+        "path": "raw/blocks_ranking_size/episode_0000016.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000016_0324.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000016",
+        "frame": 417,
+        "path": "raw/blocks_ranking_size/episode_0000016.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000016_0417.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000026",
+        "frame": 44,
+        "path": "raw/blocks_ranking_size/episode_0000026.hdf5",
+        "prompt": "Organize large block, medium block, and small block in the center of the table by size, largest first.",
+        "teacher": "blocks_ranking_size_episode_0000026_0044.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000026",
+        "frame": 133,
+        "path": "raw/blocks_ranking_size/episode_0000026.hdf5",
+        "prompt": "Organize large block, medium block, and small block in the center of the table by size, largest first.",
+        "teacher": "blocks_ranking_size_episode_0000026_0133.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000026",
+        "frame": 222,
+        "path": "raw/blocks_ranking_size/episode_0000026.hdf5",
+        "prompt": "Organize large block, medium block, and small block in the center of the table by size, largest first.",
+        "teacher": "blocks_ranking_size_episode_0000026_0222.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000026",
+        "frame": 310,
+        "path": "raw/blocks_ranking_size/episode_0000026.hdf5",
+        "prompt": "Organize large block, medium block, and small block in the center of the table by size, largest first.",
+        "teacher": "blocks_ranking_size_episode_0000026_0310.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000026",
+        "frame": 399,
+        "path": "raw/blocks_ranking_size/episode_0000026.hdf5",
+        "prompt": "Organize large block, medium block, and small block in the center of the table by size, largest first.",
+        "teacher": "blocks_ranking_size_episode_0000026_0399.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000048",
+        "frame": 45,
+        "path": "raw/blocks_ranking_size/episode_0000048.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000048_0045.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000048",
+        "frame": 137,
+        "path": "raw/blocks_ranking_size/episode_0000048.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000048_0137.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000048",
+        "frame": 229,
+        "path": "raw/blocks_ranking_size/episode_0000048.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000048_0229.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000048",
+        "frame": 321,
+        "path": "raw/blocks_ranking_size/episode_0000048.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000048_0321.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000048",
+        "frame": 413,
+        "path": "raw/blocks_ranking_size/episode_0000048.hdf5",
+        "prompt": "Arrange large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000048_0413.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000040",
+        "frame": 46,
+        "path": "raw/blocks_ranking_size/episode_0000040.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000040_0046.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000040",
+        "frame": 140,
+        "path": "raw/blocks_ranking_size/episode_0000040.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000040_0140.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000040",
+        "frame": 234,
+        "path": "raw/blocks_ranking_size/episode_0000040.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000040_0234.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000040",
+        "frame": 327,
+        "path": "raw/blocks_ranking_size/episode_0000040.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000040_0327.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000040",
+        "frame": 421,
+        "path": "raw/blocks_ranking_size/episode_0000040.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000040_0421.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000025",
+        "frame": 45,
+        "path": "raw/blocks_ranking_size/episode_0000025.hdf5",
+        "prompt": "Grab large block, medium block, and small block and align them by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000025_0045.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000025",
+        "frame": 137,
+        "path": "raw/blocks_ranking_size/episode_0000025.hdf5",
+        "prompt": "Grab large block, medium block, and small block and align them by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000025_0137.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000025",
+        "frame": 229,
+        "path": "raw/blocks_ranking_size/episode_0000025.hdf5",
+        "prompt": "Grab large block, medium block, and small block and align them by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000025_0229.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000025",
+        "frame": 320,
+        "path": "raw/blocks_ranking_size/episode_0000025.hdf5",
+        "prompt": "Grab large block, medium block, and small block and align them by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000025_0320.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000025",
+        "frame": 412,
+        "path": "raw/blocks_ranking_size/episode_0000025.hdf5",
+        "prompt": "Grab large block, medium block, and small block and align them by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000025_0412.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000038",
+        "frame": 44,
+        "path": "raw/blocks_ranking_size/episode_0000038.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center, arranging them by size.",
+        "teacher": "blocks_ranking_size_episode_0000038_0044.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000038",
+        "frame": 132,
+        "path": "raw/blocks_ranking_size/episode_0000038.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center, arranging them by size.",
+        "teacher": "blocks_ranking_size_episode_0000038_0132.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000038",
+        "frame": 220,
+        "path": "raw/blocks_ranking_size/episode_0000038.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center, arranging them by size.",
+        "teacher": "blocks_ranking_size_episode_0000038_0220.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000038",
+        "frame": 308,
+        "path": "raw/blocks_ranking_size/episode_0000038.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center, arranging them by size.",
+        "teacher": "blocks_ranking_size_episode_0000038_0308.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000038",
+        "frame": 396,
+        "path": "raw/blocks_ranking_size/episode_0000038.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center, arranging them by size.",
+        "teacher": "blocks_ranking_size_episode_0000038_0396.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000012",
+        "frame": 47,
+        "path": "raw/blocks_ranking_size/episode_0000012.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center and align.",
+        "teacher": "blocks_ranking_size_episode_0000012_0047.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000012",
+        "frame": 142,
+        "path": "raw/blocks_ranking_size/episode_0000012.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center and align.",
+        "teacher": "blocks_ranking_size_episode_0000012_0142.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000012",
+        "frame": 237,
+        "path": "raw/blocks_ranking_size/episode_0000012.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center and align.",
+        "teacher": "blocks_ranking_size_episode_0000012_0237.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000012",
+        "frame": 332,
+        "path": "raw/blocks_ranking_size/episode_0000012.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center and align.",
+        "teacher": "blocks_ranking_size_episode_0000012_0332.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000012",
+        "frame": 427,
+        "path": "raw/blocks_ranking_size/episode_0000012.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center and align.",
+        "teacher": "blocks_ranking_size_episode_0000012_0427.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000047",
+        "frame": 46,
+        "path": "raw/blocks_ranking_size/episode_0000047.hdf5",
+        "prompt": "Bring large block, medium block, small block to the table's center and position them left to right.",
+        "teacher": "blocks_ranking_size_episode_0000047_0046.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000047",
+        "frame": 138,
+        "path": "raw/blocks_ranking_size/episode_0000047.hdf5",
+        "prompt": "Bring large block, medium block, small block to the table's center and position them left to right.",
+        "teacher": "blocks_ranking_size_episode_0000047_0138.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000047",
+        "frame": 231,
+        "path": "raw/blocks_ranking_size/episode_0000047.hdf5",
+        "prompt": "Bring large block, medium block, small block to the table's center and position them left to right.",
+        "teacher": "blocks_ranking_size_episode_0000047_0231.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000047",
+        "frame": 323,
+        "path": "raw/blocks_ranking_size/episode_0000047.hdf5",
+        "prompt": "Bring large block, medium block, small block to the table's center and position them left to right.",
+        "teacher": "blocks_ranking_size_episode_0000047_0323.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000047",
+        "frame": 415,
+        "path": "raw/blocks_ranking_size/episode_0000047.hdf5",
+        "prompt": "Bring large block, medium block, small block to the table's center and position them left to right.",
+        "teacher": "blocks_ranking_size_episode_0000047_0415.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000000",
+        "frame": 47,
+        "path": "raw/blocks_ranking_size/episode_0000000.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000000_0047.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000000",
+        "frame": 142,
+        "path": "raw/blocks_ranking_size/episode_0000000.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000000_0142.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000000",
+        "frame": 237,
+        "path": "raw/blocks_ranking_size/episode_0000000.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000000_0237.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000000",
+        "frame": 331,
+        "path": "raw/blocks_ranking_size/episode_0000000.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000000_0331.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000000",
+        "frame": 426,
+        "path": "raw/blocks_ranking_size/episode_0000000.hdf5",
+        "prompt": "Bring large block, medium block, and small block to the center, sorting largest to smallest.",
+        "teacher": "blocks_ranking_size_episode_0000000_0426.npy"
+      }
+    ],
+    "validation": [
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000001",
+        "frame": 123,
+        "path": "raw/stack_blocks_three/episode_0000001.hdf5",
+        "prompt": "Relocate red block, green block, and blue block to the table's center, stacking blue block over green block and green block over red block.",
+        "teacher": "stack_blocks_three_episode_0000001_0123.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000001",
+        "frame": 369,
+        "path": "raw/stack_blocks_three/episode_0000001.hdf5",
+        "prompt": "Relocate red block, green block, and blue block to the table's center, stacking blue block over green block and green block over red block.",
+        "teacher": "stack_blocks_three_episode_0000001_0369.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000032",
+        "frame": 115,
+        "path": "raw/stack_blocks_three/episode_0000032.hdf5",
+        "prompt": "Place red block, green block, and blue block at the center, then stack blue block onto green block and green block onto red block.",
+        "teacher": "stack_blocks_three_episode_0000032_0115.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000032",
+        "frame": 346,
+        "path": "raw/stack_blocks_three/episode_0000032.hdf5",
+        "prompt": "Place red block, green block, and blue block at the center, then stack blue block onto green block and green block onto red block.",
+        "teacher": "stack_blocks_three_episode_0000032_0346.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000007",
+        "frame": 122,
+        "path": "raw/stack_blocks_three/episode_0000007.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the center using the right arm, the left arm, and the right arm. Stack green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000007_0122.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000007",
+        "frame": 368,
+        "path": "raw/stack_blocks_three/episode_0000007.hdf5",
+        "prompt": "Bring red block, green block, and blue block to the center using the right arm, the left arm, and the right arm. Stack green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000007_0368.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000013",
+        "frame": 114,
+        "path": "raw/stack_blocks_three/episode_0000013.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center. Stack blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000013_0114.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000013",
+        "frame": 343,
+        "path": "raw/stack_blocks_three/episode_0000013.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center. Stack blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000013_0343.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000002",
+        "frame": 120,
+        "path": "raw/stack_blocks_three/episode_0000002.hdf5",
+        "prompt": "Use the right arm, the left arm, and the left arm to center red block, green block, and blue block, then stack blue block above green block and green block above red block.",
+        "teacher": "stack_blocks_three_episode_0000002_0120.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000002",
+        "frame": 360,
+        "path": "raw/stack_blocks_three/episode_0000002.hdf5",
+        "prompt": "Use the right arm, the left arm, and the left arm to center red block, green block, and blue block, then stack blue block above green block and green block above red block.",
+        "teacher": "stack_blocks_three_episode_0000002_0360.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000017",
+        "frame": 118,
+        "path": "raw/stack_blocks_three/episode_0000017.hdf5",
+        "prompt": "Position red block, green block, and blue block centrally. Place green block on red block, then set blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000017_0118.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000017",
+        "frame": 354,
+        "path": "raw/stack_blocks_three/episode_0000017.hdf5",
+        "prompt": "Position red block, green block, and blue block centrally. Place green block on red block, then set blue block on green block.",
+        "teacher": "stack_blocks_three_episode_0000017_0354.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000041",
+        "frame": 115,
+        "path": "raw/stack_blocks_three/episode_0000041.hdf5",
+        "prompt": "Move red block, green block, and blue block to the middle first, then stack blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000041_0115.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000041",
+        "frame": 345,
+        "path": "raw/stack_blocks_three/episode_0000041.hdf5",
+        "prompt": "Move red block, green block, and blue block to the middle first, then stack blue block on green block and green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000041_0345.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000005",
+        "frame": 116,
+        "path": "raw/stack_blocks_three/episode_0000005.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000005_0116.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000005",
+        "frame": 348,
+        "path": "raw/stack_blocks_three/episode_0000005.hdf5",
+        "prompt": "Use the left arm, the right arm, and the right arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000005_0348.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000043",
+        "frame": 123,
+        "path": "raw/stack_blocks_three/episode_0000043.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center using the right arm, the left arm, the left arm, and stack them with blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000043_0123.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000043",
+        "frame": 369,
+        "path": "raw/stack_blocks_three/episode_0000043.hdf5",
+        "prompt": "Move red block, green block, and blue block to the center using the right arm, the left arm, the left arm, and stack them with blue block on top.",
+        "teacher": "stack_blocks_three_episode_0000043_0369.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000035",
+        "frame": 117,
+        "path": "raw/stack_blocks_three/episode_0000035.hdf5",
+        "prompt": "Use the left arm, the left arm, and the right arm to centralize red block, green block, and blue block and build a stack with them.",
+        "teacher": "stack_blocks_three_episode_0000035_0117.npy"
+      },
+      {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000035",
+        "frame": 352,
+        "path": "raw/stack_blocks_three/episode_0000035.hdf5",
+        "prompt": "Use the left arm, the left arm, and the right arm to centralize red block, green block, and blue block and build a stack with them.",
+        "teacher": "stack_blocks_three_episode_0000035_0352.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000031",
+        "frame": 112,
+        "path": "raw/blocks_ranking_size/episode_0000031.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to bring large block, medium block, small block to the center.",
+        "teacher": "blocks_ranking_size_episode_0000031_0112.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000031",
+        "frame": 336,
+        "path": "raw/blocks_ranking_size/episode_0000031.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to bring large block, medium block, small block to the center.",
+        "teacher": "blocks_ranking_size_episode_0000031_0336.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000001",
+        "frame": 114,
+        "path": "raw/blocks_ranking_size/episode_0000001.hdf5",
+        "prompt": "Use the left arm, the right arm, the right arm to place large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000001_0114.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000001",
+        "frame": 342,
+        "path": "raw/blocks_ranking_size/episode_0000001.hdf5",
+        "prompt": "Use the left arm, the right arm, the right arm to place large block, medium block, and small block by size at the center.",
+        "teacher": "blocks_ranking_size_episode_0000001_0342.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000046",
+        "frame": 112,
+        "path": "raw/blocks_ranking_size/episode_0000046.hdf5",
+        "prompt": "Move large block with the left arm, medium block with the left arm, and small block with the right arm to sort them.",
+        "teacher": "blocks_ranking_size_episode_0000046_0112.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000046",
+        "frame": 336,
+        "path": "raw/blocks_ranking_size/episode_0000046.hdf5",
+        "prompt": "Move large block with the left arm, medium block with the left arm, and small block with the right arm to sort them.",
+        "teacher": "blocks_ranking_size_episode_0000046_0336.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000020",
+        "frame": 115,
+        "path": "raw/blocks_ranking_size/episode_0000020.hdf5",
+        "prompt": "Bring large block, medium block, small block to the table's center and position them left to right.",
+        "teacher": "blocks_ranking_size_episode_0000020_0115.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000020",
+        "frame": 347,
+        "path": "raw/blocks_ranking_size/episode_0000020.hdf5",
+        "prompt": "Bring large block, medium block, small block to the table's center and position them left to right.",
+        "teacher": "blocks_ranking_size_episode_0000020_0347.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000034",
+        "frame": 118,
+        "path": "raw/blocks_ranking_size/episode_0000034.hdf5",
+        "prompt": "Grab large block, medium block, and small block, set them centrally, ordered by size.",
+        "teacher": "blocks_ranking_size_episode_0000034_0118.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000034",
+        "frame": 354,
+        "path": "raw/blocks_ranking_size/episode_0000034.hdf5",
+        "prompt": "Grab large block, medium block, and small block, set them centrally, ordered by size.",
+        "teacher": "blocks_ranking_size_episode_0000034_0354.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000005",
+        "frame": 116,
+        "path": "raw/blocks_ranking_size/episode_0000005.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center, arranging them by size.",
+        "teacher": "blocks_ranking_size_episode_0000005_0116.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000005",
+        "frame": 350,
+        "path": "raw/blocks_ranking_size/episode_0000005.hdf5",
+        "prompt": "Move large block, medium block, and small block to the center, arranging them by size.",
+        "teacher": "blocks_ranking_size_episode_0000005_0350.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000014",
+        "frame": 117,
+        "path": "raw/blocks_ranking_size/episode_0000014.hdf5",
+        "prompt": "Align large block, medium block, and small block in the center by size, using the right arm, the left arm, and the right arm.",
+        "teacher": "blocks_ranking_size_episode_0000014_0117.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000014",
+        "frame": 351,
+        "path": "raw/blocks_ranking_size/episode_0000014.hdf5",
+        "prompt": "Align large block, medium block, and small block in the center by size, using the right arm, the left arm, and the right arm.",
+        "teacher": "blocks_ranking_size_episode_0000014_0351.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000010",
+        "frame": 113,
+        "path": "raw/blocks_ranking_size/episode_0000010.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to bring large block, medium block, small block to the center.",
+        "teacher": "blocks_ranking_size_episode_0000010_0113.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000010",
+        "frame": 339,
+        "path": "raw/blocks_ranking_size/episode_0000010.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to bring large block, medium block, small block to the center.",
+        "teacher": "blocks_ranking_size_episode_0000010_0339.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000023",
+        "frame": 116,
+        "path": "raw/blocks_ranking_size/episode_0000023.hdf5",
+        "prompt": "Take large block with the right arm, medium block with the right arm, and small block with the left arm to the middle.",
+        "teacher": "blocks_ranking_size_episode_0000023_0116.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000023",
+        "frame": 348,
+        "path": "raw/blocks_ranking_size/episode_0000023.hdf5",
+        "prompt": "Take large block with the right arm, medium block with the right arm, and small block with the left arm to the middle.",
+        "teacher": "blocks_ranking_size_episode_0000023_0348.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000027",
+        "frame": 120,
+        "path": "raw/blocks_ranking_size/episode_0000027.hdf5",
+        "prompt": "Relocate large block, medium block, and small block to the center and arrange them by size.",
+        "teacher": "blocks_ranking_size_episode_0000027_0120.npy"
+      },
+      {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000027",
+        "frame": 360,
+        "path": "raw/blocks_ranking_size/episode_0000027.hdf5",
+        "prompt": "Relocate large block, medium block, and small block to the center and arrange them by size.",
+        "teacher": "blocks_ranking_size_episode_0000027_0360.npy"
+      }
+    ]
+  },
+  "reserved": {
+    "stack_blocks_three": [
+      "stack_blocks_three/aloha_agilex/data/episode_0000034.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000025.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000039.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000028.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000026.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000046.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000000.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000031.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000009.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000023.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000006.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000022.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000004.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000010.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000036.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000003.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000045.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000018.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000016.hdf5",
+      "stack_blocks_three/aloha_agilex/data/episode_0000037.hdf5"
+    ],
+    "blocks_ranking_size": [
+      "blocks_ranking_size/aloha_agilex/data/episode_0000045.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000035.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000028.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000008.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000024.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000039.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000017.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000036.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000021.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000041.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000043.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000013.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000049.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000029.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000006.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000032.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000019.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000007.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000022.hdf5",
+      "blocks_ranking_size/aloha_agilex/data/episode_0000004.hdf5"
+    ]
+  }
+}

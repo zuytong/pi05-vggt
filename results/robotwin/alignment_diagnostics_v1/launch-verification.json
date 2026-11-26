@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "started_at": "2026-11-23T21:30:14.470683+08:00",
+  "maximum_finish_at": "2026-11-23T22:30:59.470683+08:00",
+  "reference_source_files_verified": 17,
+  "reference_locked_inputs_verified": 60,
+  "final_checkpoints_verified": 4,
+  "reference_data_manifest_sha256": "d8f941e5134a9cdcf086a9f7e66fc9fcf711a9817570470cfbf076d2d12fe81f",
+  "source_archive_sha256": "6e3d4b3d132010f3ecbc999ae7da9bf09a6f5b9495f373845711d586e00a03b1",
+  "new_rollouts": 0,
+  "automatic_training": false,
+  "session": "robotwin_alignment_diagnostics"
+}

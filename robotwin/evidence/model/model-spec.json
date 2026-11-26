@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/data/pi_robotwin_vggt/checkpoints/29999",
+  "step": 29999,
+  "asset_id": "RoboTwin_lerobot_v30",
+  "adapt_to_pi": false,
+  "use_delta_joint_actions": true,
+  "action_horizon": 50,
+  "normalization_sha256": "473106fbe03310541a089a43495ecf29810a4d5e3111894d4b1c504f7639d3ac",
+  "archive_sha256": "957b07d4319746c70ed5173c2b0ae11b96872410d139931de603d9b4c974ee1c"
+}

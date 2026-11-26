@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-11-24T02:01:03+0800",
+  "experiment_exit": 0,
+  "comparison_passed": true,
+  "episodes": 100,
+  "active_experiment_processes": [],
+  "gpu": "0 %, 2 MiB",
+  "gpu_compute_processes": "",
+  "tmux_sessions": "",
+  "data_free_bytes": 2438893568,
+  "data_disk_must_be_retained": true,
+  "ready_to_power_off": true
+}

@@ -1,0 +1,8 @@
+{
+  "imports_passed": true,
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "torch_location": "/data/pi_vggt_sf/.venv-vggt/lib/python3.10/site-packages/torch/__init__.py",
+  "curobo_revision": "d64c4b005459db10c5dd867d8b30a87d5bda9bdb",
+  "scope": "runtime imports only; task setup and expert planning still require verification"
+}

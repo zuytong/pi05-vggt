@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "archive_sha256": "c14d367082bfaae0cd2902a3208cbe593155998ace88d4b5fd64f9d436cf94ba",
+  "files_verified": 90,
+  "episodes": 20,
+  "videos": 20,
+  "state_traces": 20,
+  "technical_errors": 0,
+  "successes": 15,
+  "by_task": {
+    "stack_blocks_three": {
+      "episodes": 10,
+      "successes": 8,
+      "failed_seeds": [
+        200001,
+        200006
+      ]
+    },
+    "blocks_ranking_size": {
+      "episodes": 10,
+      "successes": 7,
+      "failed_seeds": [
+        200007,
+        200008,
+        200011
+      ]
+    }
+  },
+  "scope": "A results and execution controls; full model weights and raw demonstrations remain on the server"
+}

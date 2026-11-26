@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/robotwin_evaluations/alignment_coordinate_audit_v1/tools/audit_visual_coordinates.py", line 315, in <module>
+    main()
+  File "/home/ubuntu/robotwin_evaluations/alignment_coordinate_audit_v1/tools/audit_visual_coordinates.py", line 311, in main
+    {"inputs":inputs,"student":student,"teacher":teacher}[args.mode](args.output)
+  File "/home/ubuntu/robotwin_evaluations/alignment_coordinate_audit_v1/tools/audit_visual_coordinates.py", line 138, in student
+    raise ValueError("The actual student resize or black padding differs")
+ValueError: The actual student resize or black padding differs

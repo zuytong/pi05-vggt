@@ -1,0 +1,207 @@
+{
+  "passed": true,
+  "files": [
+    "blocks_ranking_size-300042-train42.png",
+    "blocks_ranking_size-300042-train43.png",
+    "stack_blocks_three-300003-train42.png",
+    "stack_blocks_three-300001-train43.png"
+  ],
+  "selected_case_conditions": 4,
+  "videos": 12,
+  "frames": 48,
+  "selection": "Shared size-ranking recovery at state 300042 and one stack regression per seed; illustrative, not a random sample",
+  "evidence": [
+    {
+      "training_seed": 42,
+      "task": "blocks_ranking_size",
+      "environment_seed": 300042,
+      "method": "B",
+      "success": false,
+      "steps": 1200,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_seed42_scale_v1/eval-B42/blocks_ranking_size-300042.mp4",
+      "frames": [
+        0,
+        299,
+        599,
+        1199
+      ],
+      "video_sha256": "d72a30f153605bf2ab1ce77e9610f166ba6f213050be603760b5df048d488716"
+    },
+    {
+      "training_seed": 42,
+      "task": "blocks_ranking_size",
+      "environment_seed": 300042,
+      "method": "Old C",
+      "success": false,
+      "steps": 1200,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_seed42_scale_v1/eval-C-0-01-42/blocks_ranking_size-300042.mp4",
+      "frames": [
+        0,
+        299,
+        599,
+        1199
+      ],
+      "video_sha256": "2928693ae5bc9f8e3559c1c18f1d07af3db5e1c1f893a7ff43e169cf47fdbb6b"
+    },
+    {
+      "training_seed": 42,
+      "task": "blocks_ranking_size",
+      "environment_seed": 300042,
+      "method": "New C",
+      "success": true,
+      "steps": 601,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_corrected_alignment_v1/seed42/eval-C/blocks_ranking_size-300042.mp4",
+      "frames": [
+        0,
+        299,
+        599,
+        600
+      ],
+      "video_sha256": "cf153a7585fa73d9e40065d79ee8a0f609f481c356f7d3454f0d2c6688546f65"
+    },
+    {
+      "training_seed": 43,
+      "task": "blocks_ranking_size",
+      "environment_seed": 300042,
+      "method": "B",
+      "success": false,
+      "steps": 1200,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_seed43_scale_v1/eval-B43/blocks_ranking_size-300042.mp4",
+      "frames": [
+        0,
+        299,
+        599,
+        1199
+      ],
+      "video_sha256": "46ed982639133aee23eb38d0e3fb7fb46afc71abbf5f5ac40e9dd8c813bcb4dc"
+    },
+    {
+      "training_seed": 43,
+      "task": "blocks_ranking_size",
+      "environment_seed": 300042,
+      "method": "Old C",
+      "success": false,
+      "steps": 1200,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_seed43_scale_v1/eval-C-0-01-43/blocks_ranking_size-300042.mp4",
+      "frames": [
+        0,
+        299,
+        599,
+        1199
+      ],
+      "video_sha256": "a6c786c11cc82b93d82b9e6bc138b2798a52f503799fec00d1d626529d3f9127"
+    },
+    {
+      "training_seed": 43,
+      "task": "blocks_ranking_size",
+      "environment_seed": 300042,
+      "method": "New C",
+      "success": true,
+      "steps": 451,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_corrected_alignment_v1/seed43/eval-C/blocks_ranking_size-300042.mp4",
+      "frames": [
+        0,
+        299,
+        450,
+        450
+      ],
+      "video_sha256": "72d5f9a275155bc64a48823c6e48fc74e4ffb833687695259345287800243ef3"
+    },
+    {
+      "training_seed": 42,
+      "task": "stack_blocks_three",
+      "environment_seed": 300003,
+      "method": "B",
+      "success": true,
+      "steps": 459,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_seed42_scale_v1/eval-B42/stack_blocks_three-300003.mp4",
+      "frames": [
+        0,
+        299,
+        458,
+        458
+      ],
+      "video_sha256": "de85fa18fcd59e635ba823b4da0b68862043b058193adeb169030a8c38e27876"
+    },
+    {
+      "training_seed": 42,
+      "task": "stack_blocks_three",
+      "environment_seed": 300003,
+      "method": "Old C",
+      "success": true,
+      "steps": 460,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_seed42_scale_v1/eval-C-0-01-42/stack_blocks_three-300003.mp4",
+      "frames": [
+        0,
+        299,
+        459,
+        459
+      ],
+      "video_sha256": "f8bbc3ae308bea85ff0d1495c86783bf31ef235c2888285bdd094079deebb565"
+    },
+    {
+      "training_seed": 42,
+      "task": "stack_blocks_three",
+      "environment_seed": 300003,
+      "method": "New C",
+      "success": false,
+      "steps": 1200,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_corrected_alignment_v1/seed42/eval-C/stack_blocks_three-300003.mp4",
+      "frames": [
+        0,
+        299,
+        599,
+        1199
+      ],
+      "video_sha256": "66eff8e24f0228d3780ed549301467d7655def2ff7f4bd3d67171f6388462663"
+    },
+    {
+      "training_seed": 43,
+      "task": "stack_blocks_three",
+      "environment_seed": 300001,
+      "method": "B",
+      "success": true,
+      "steps": 460,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_seed43_scale_v1/eval-B43/stack_blocks_three-300001.mp4",
+      "frames": [
+        0,
+        299,
+        459,
+        459
+      ],
+      "video_sha256": "c26f28e145d87ff5a1b28b57f1601909dd270621a68a2e34a360a912ed549eff"
+    },
+    {
+      "training_seed": 43,
+      "task": "stack_blocks_three",
+      "environment_seed": 300001,
+      "method": "Old C",
+      "success": true,
+      "steps": 466,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_seed43_scale_v1/eval-C-0-01-43/stack_blocks_three-300001.mp4",
+      "frames": [
+        0,
+        299,
+        465,
+        465
+      ],
+      "video_sha256": "ceb3607d7479441cb189b7be6b03ef8c20b9996f3018ba450da716cbf3b386d8"
+    },
+    {
+      "training_seed": 43,
+      "task": "stack_blocks_three",
+      "environment_seed": 300001,
+      "method": "New C",
+      "success": false,
+      "steps": 1200,
+      "video": "/home/ubuntu/robotwin_evaluations/spatial_corrected_alignment_v1/seed43/eval-C/stack_blocks_three-300001.mp4",
+      "frames": [
+        0,
+        299,
+        599,
+        1199
+      ],
+      "video_sha256": "6597a7cfc0b007d2c858e31973b86cb9bbcb4953e756d75b510e9b4363a17c8b"
+    }
+  ]
+}

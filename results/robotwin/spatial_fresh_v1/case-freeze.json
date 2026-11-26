@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "frozen_at": "2026-11-23T22:22:52.848355+08:00",
+  "case_catalog_sha256": "84befc5234d542a9f0c0a3ab96e8f163a400fa683f8bf687567093f0b178de4b",
+  "case_file_sha256": "b73d3ee0ed69b2763e3567ffa7cd629babb4e1350512d34eb2643fc57cd7ec92",
+  "episodes_per_condition": 20,
+  "conditions": [
+    "A",
+    "B42",
+    "C01_42",
+    "B43",
+    "C01_43"
+  ],
+  "expert_trials": 20,
+  "no_model_outcomes_consulted": true,
+  "overlap_with_previous_initial_states": 0
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-25T10:33:22+0800",
+  "background_session_running": true,
+  "status": "2026-11-25T10:29:00.335686+08:00 expanding_B42_to_fifty_cases_per_task",
+  "reused_B42_records": 20,
+  "B42_new_completed": 1,
+  "technical_errors": 0,
+  "first_new_case": {
+    "task": "stack_blocks_three",
+    "environment_seed": 300010,
+    "continuous_post_action_states_observed": 441
+  },
+  "frozen_evaluator_checks_before_action_execution": [
+    "initial_rgb_matches_case",
+    "initial_geometry_within_1e_4",
+    "finite_50_by_14_action_chunks"
+  ],
+  "scope": "Startup verification only; this is not a final experiment result"
+}

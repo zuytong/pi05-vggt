@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/data/pi_robotwin_vggt/experiments/spatial_v1/tools/cache_teacher.py", line 10, in <module>
+    import h5py
+ModuleNotFoundError: No module named 'h5py'

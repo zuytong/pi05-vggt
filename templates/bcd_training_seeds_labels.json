@@ -1,0 +1,6 @@
+{
+  "per_seed_headers": ["训练seed", "策略seed", "B", "C", "D", "C−B", "D−C", "D−B"],
+  "pooled_headers": ["训练seed", "B", "C", "D", "C−B", "D−C", "D−B"],
+  "interval_headers": ["训练seed", "比较", "差值/百分点", "95%初态区间/百分点", "失败→成功", "成功→失败"],
+  "task_headers": ["任务", "B42", "C42", "D42", "B43", "C43", "D43", "D42−C42", "D43−C43"]
+}

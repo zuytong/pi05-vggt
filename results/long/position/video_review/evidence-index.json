@@ -1,0 +1,322 @@
+[
+  {
+    "policy_seed": 1,
+    "task_id": 9,
+    "initial_state": 19,
+    "group": "C",
+    "success": false,
+    "steps": 520,
+    "archive_member": "experiments/long_v1/eval-seed1-C/task09_init19_failure.mp4",
+    "sha256": "902d4c2f0d21c354aec12c48414617f0e385732e823608250057a1c0483abe41",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed1_task09_init19_C.mp4",
+    "sheet": "frames/seed1_task09_init19.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 9,
+    "initial_state": 19,
+    "group": "D",
+    "success": true,
+    "steps": 321,
+    "archive_member": "eval-position-seed1-D/task09_init19_success.mp4",
+    "sha256": "8e5305c704f296f1883f3dcdd90dd0fdde57e5d3b51fd3006495b7d0041ccc55",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      320,
+      320,
+      320
+    ],
+    "video": "videos/seed1_task09_init19_D.mp4",
+    "sheet": "frames/seed1_task09_init19.jpg"
+  },
+  {
+    "policy_seed": 0,
+    "task_id": 9,
+    "initial_state": 44,
+    "group": "C",
+    "success": true,
+    "steps": 261,
+    "archive_member": "experiments/long_v1/eval-formal-C/task09_init44_success.mp4",
+    "sha256": "925c3d64d0f3aa15d8e9ac307b273672c06739f1fb86a9a358ae370a3560bed9",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      260,
+      260,
+      260
+    ],
+    "video": "videos/seed0_task09_init44_C.mp4",
+    "sheet": "frames/seed0_task09_init44.jpg"
+  },
+  {
+    "policy_seed": 0,
+    "task_id": 9,
+    "initial_state": 44,
+    "group": "D",
+    "success": false,
+    "steps": 520,
+    "archive_member": "eval-position-seed0-D/task09_init44_failure.mp4",
+    "sha256": "0d7a358426c3252f9febcf12f9cd8ff0efbb5ba74be55758462b59393348a5c2",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed0_task09_init44_D.mp4",
+    "sheet": "frames/seed0_task09_init44.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 9,
+    "initial_state": 44,
+    "group": "C",
+    "success": false,
+    "steps": 520,
+    "archive_member": "experiments/long_v1/eval-seed1-C/task09_init44_failure.mp4",
+    "sha256": "2a97d92b7a66288a5c52ad722c2f1b27a197f19860d10fecd855a14acaa1d720",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed1_task09_init44_C.mp4",
+    "sheet": "frames/seed1_task09_init44.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 9,
+    "initial_state": 44,
+    "group": "D",
+    "success": true,
+    "steps": 260,
+    "archive_member": "eval-position-seed1-D/task09_init44_success.mp4",
+    "sha256": "8b0f1a44eef1cc0f57877c4f8b83658f0261a882e9b2c61b6eec2715a3052e2b",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      259,
+      259,
+      259
+    ],
+    "video": "videos/seed1_task09_init44_D.mp4",
+    "sheet": "frames/seed1_task09_init44.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 9,
+    "initial_state": 48,
+    "group": "C",
+    "success": false,
+    "steps": 520,
+    "archive_member": "experiments/long_v1/eval-seed1-C/task09_init48_failure.mp4",
+    "sha256": "9e4a9298ff1bdc8d42ebb3cb5b3b53afea1df720c7d98405e286419b66b41c60",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed1_task09_init48_C.mp4",
+    "sheet": "frames/seed1_task09_init48.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 9,
+    "initial_state": 48,
+    "group": "D",
+    "success": false,
+    "steps": 520,
+    "archive_member": "eval-position-seed1-D/task09_init48_failure.mp4",
+    "sha256": "823df676e10e7380496115cf99eb29af3dbdafe9ff2b79cf2d4e8944d292be40",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed1_task09_init48_D.mp4",
+    "sheet": "frames/seed1_task09_init48.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 8,
+    "initial_state": 3,
+    "group": "C",
+    "success": false,
+    "steps": 520,
+    "archive_member": "experiments/long_v1/eval-seed1-C/task08_init03_failure.mp4",
+    "sha256": "25ef691502cfc5f14cc3fc0b27c412c2d98ed46636c5c79712a08b44cd9fb9bf",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed1_task08_init03_C.mp4",
+    "sheet": "frames/seed1_task08_init03.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 8,
+    "initial_state": 3,
+    "group": "D",
+    "success": true,
+    "steps": 380,
+    "archive_member": "eval-position-seed1-D/task08_init03_success.mp4",
+    "sha256": "86ebabff768c13c7a452c3130c9d9ad85a82f3f1646a1eefc43ab1ded449ee48",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      379,
+      379
+    ],
+    "video": "videos/seed1_task08_init03_D.mp4",
+    "sheet": "frames/seed1_task08_init03.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 8,
+    "initial_state": 15,
+    "group": "C",
+    "success": true,
+    "steps": 349,
+    "archive_member": "experiments/long_v1/eval-seed1-C/task08_init15_success.mp4",
+    "sha256": "e6923c959381f3eda81a39e4c59cd6291a38fef645ebe84107e12e35aec85356",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      348,
+      348
+    ],
+    "video": "videos/seed1_task08_init15_C.mp4",
+    "sheet": "frames/seed1_task08_init15.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 8,
+    "initial_state": 15,
+    "group": "D",
+    "success": false,
+    "steps": 520,
+    "archive_member": "eval-position-seed1-D/task08_init15_failure.mp4",
+    "sha256": "76a1ef6411017623edb281463b753d8a0c348e31172deffb6557adae0b6df683",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed1_task08_init15_D.mp4",
+    "sheet": "frames/seed1_task08_init15.jpg"
+  },
+  {
+    "policy_seed": 0,
+    "task_id": 8,
+    "initial_state": 23,
+    "group": "C",
+    "success": false,
+    "steps": 520,
+    "archive_member": "experiments/long_v1/eval-formal-C/task08_init23_failure.mp4",
+    "sha256": "7b02c238de0f4e514f5602037110088dde31ef61cc82d6b42082ef6e7a792d54",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed0_task08_init23_C.mp4",
+    "sheet": "frames/seed0_task08_init23.jpg"
+  },
+  {
+    "policy_seed": 0,
+    "task_id": 8,
+    "initial_state": 23,
+    "group": "D",
+    "success": true,
+    "steps": 456,
+    "archive_member": "eval-position-seed0-D/task08_init23_success.mp4",
+    "sha256": "0af5a3e2675680dd938d3b3f0406a73e667537c9ba49fb5af4f5a6c408bcb4fe",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      455
+    ],
+    "video": "videos/seed0_task08_init23_D.mp4",
+    "sheet": "frames/seed0_task08_init23.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 8,
+    "initial_state": 23,
+    "group": "C",
+    "success": false,
+    "steps": 520,
+    "archive_member": "experiments/long_v1/eval-seed1-C/task08_init23_failure.mp4",
+    "sha256": "85f85c7a66264070efb498eac0257b768c2a19ee80c27349e8a50cf292955153",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      519
+    ],
+    "video": "videos/seed1_task08_init23_C.mp4",
+    "sheet": "frames/seed1_task08_init23.jpg"
+  },
+  {
+    "policy_seed": 1,
+    "task_id": 8,
+    "initial_state": 23,
+    "group": "D",
+    "success": true,
+    "steps": 495,
+    "archive_member": "eval-position-seed1-D/task08_init23_success.mp4",
+    "sha256": "86dd3858c5eb7ca4ed5b57eebcb699d81608cd07a4bc737179597fe1cef3c24d",
+    "reviewed_frames": [
+      0,
+      120,
+      240,
+      330,
+      430,
+      494
+    ],
+    "video": "videos/seed1_task08_init23_D.mp4",
+    "sheet": "frames/seed1_task08_init23.jpg"
+  }
+]

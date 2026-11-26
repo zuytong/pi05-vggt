@@ -27,3 +27,6 @@ learning/comparison-summary.json.tmp
 *.npz
 *.npy
 *.safetensors
+*.mp4
+*.mp4.interrupted
+/downloads/

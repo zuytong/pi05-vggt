@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "frozen_at": "2026-11-24T12:04:39.064089+08:00",
+  "case_file_sha256": "393939e7ef61c0e5670925767492bcc2222c969099a6640a3df3c602eec6c4d5",
+  "case_catalog_sha256": "01186efb4a5da932d5f404ad19f42c0a87de45ba9a73ae7d16bdc071b13f8cfa",
+  "unique_initial_states": 100,
+  "retained_prior_states": 20,
+  "new_states_frozen_before_model_evaluation": 80,
+  "new_case_selection_consulted_model_outcomes": false
+}

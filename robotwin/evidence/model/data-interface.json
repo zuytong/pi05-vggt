@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "samples": 120,
+  "three_cameras_exact": true,
+  "joint_delta_roundtrip_max_abs_difference": 2.384185791015625e-07,
+  "grippers_remain_absolute": true,
+  "scope": "raw adapter only; checkpoint normalization is verified separately"
+}

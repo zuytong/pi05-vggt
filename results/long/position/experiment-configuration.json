@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-11-18T13:46:02.137967+08:00",
+  "suite": "libero_10",
+  "control": "C",
+  "treatment": "D",
+  "training_seed": 42,
+  "training_steps": 1000,
+  "policy_seeds": [
+    0,
+    1
+  ],
+  "tasks_per_seed": 10,
+  "initial_states_per_task": 50,
+  "env_seed": 7,
+  "replan_steps": 5,
+  "episode_step_limit": 520,
+  "D_checkpoint_sha256": "f843195734b9ad8d125bb5f66f528bdb19bb3d9a97ef462fb8244f7b107f4552",
+  "C_checkpoint_sha256": "11dfc986260f43dbc069ccfb2bf03d0210f82420103bfe5e2117635fc03522e7",
+  "primary_comparison": "D-C, pooled policy seeds, initial-state-clustered task-stratified bootstrap",
+  "position_only_change": true,
+  "source_sha256": {
+    "train_goal.py": "3315ebc3181142310ace9d883e1e7d97c4279aa2c2af98e66e00a6041cddb76a",
+    "prepare_position.py": "9a1a9dca991396c9810a86ddc1e3a6d7f878471443a2a6103d7a94b25ff724e1",
+    "compare_position.py": "13d3f6d0c9217fc6b9f7036a9c69dd9357363e44c987b10b18505a89c5e6cba5",
+    "run_goal.sh": "900ce4009ea39caa0fe8399011f4b7b129c3d9662bb65551feb2b3faf1cb0d7c"
+  }
+}

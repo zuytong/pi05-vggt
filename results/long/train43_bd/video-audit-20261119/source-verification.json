@@ -1,0 +1,14 @@
+{
+  "evaluate_goal.py": {
+    "matches_experiment_snapshot": true,
+    "sha256": "9aa52c94cc5ac6a497237c6cd8496d1b84b058c4410893389f2275eee2e08576"
+  },
+  "train_goal.py": {
+    "matches_experiment_snapshot": true,
+    "sha256": "ce6ffa6ff83dfed22082bc9cd4ef5acc4c5eff207475273e91d688c4ae154c3e"
+  },
+  "serve_goal.py": {
+    "matches_experiment_snapshot": true,
+    "sha256": "8834c5735a8ac28f77753977eb4a082f1b12e87609e7058d7da4817be2cfa86f"
+  }
+}

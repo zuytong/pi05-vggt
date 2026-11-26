@@ -1,0 +1,62 @@
+[
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/_CHECKPOINT_METADATA",
+    "size": 426,
+    "type": "b'0'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params",
+    "size": 0,
+    "type": "b'5'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/_METADATA",
+    "size": 23491,
+    "type": "b'0'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/_sharding",
+    "size": 18258,
+    "type": "b'0'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/array_metadatas",
+    "size": 0,
+    "type": "b'5'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/array_metadatas/process_0",
+    "size": 9058,
+    "type": "b'0'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/d",
+    "size": 0,
+    "type": "b'5'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/d/dd4bd6fc33af136ac0e8033b02913f4f",
+    "size": 39316,
+    "type": "b'0'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/manifest.ocdbt",
+    "size": 120,
+    "type": "b'0'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/ocdbt.process_0",
+    "size": 0,
+    "type": "b'5'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/ocdbt.process_0/d",
+    "size": 0,
+    "type": "b'5'"
+  },
+  {
+    "name": "RoboTwin-lerobot_v30-aloha_agilex-joint-0/29999/params/ocdbt.process_0/d/0b9aff54ce8f0b079bce8422439bad17",
+    "size": 2207695512,
+    "type": "b'0'"
+  }
+]

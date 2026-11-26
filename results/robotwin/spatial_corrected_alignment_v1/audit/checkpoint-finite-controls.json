@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-25T17:34:01.354702+08:00",
+  "checkpoints": [
+    {
+      "seed": 42,
+      "arrays_checked": 44,
+      "all_arrays_finite": true,
+      "checkpoint_sha256": "4915d7952a3cbbe197bdc7788b4baaeebd864a882a7be72285163742f2a820a0"
+    },
+    {
+      "seed": 43,
+      "arrays_checked": 44,
+      "all_arrays_finite": true,
+      "checkpoint_sha256": "59e57ab2002921d413fbca039c3961515bf8d0ab829edd04e0e23b40df0e283f"
+    }
+  ]
+}

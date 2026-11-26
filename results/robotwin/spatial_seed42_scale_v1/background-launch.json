@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-11-25T10:28:59.303312+08:00",
+  "estimated_finish_window": [
+    "2026-11-25T15:28:59.303312+08:00",
+    "2026-11-25T16:58:59.303312+08:00"
+  ],
+  "maximum_runtime_deadline": "2026-11-25T18:28:59.303312+08:00",
+  "session": "robotwin_seed42_scale",
+  "run": "/home/ubuntu/robotwin_evaluations/spatial_seed42_scale_v1",
+  "planned_new_episodes": 160,
+  "planned_primary_records": 200,
+  "conditions": [
+    "B42",
+    "C_0_01_42"
+  ],
+  "case_catalog_reused_without_rescreening": true
+}

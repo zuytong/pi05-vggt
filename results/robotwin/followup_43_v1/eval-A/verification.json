@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "episodes": 20,
+  "successes": 19,
+  "by_task": {
+    "pick_dual_bottles": {
+      "successes": 9,
+      "episodes": 10
+    },
+    "stack_bowls_two": {
+      "successes": 10,
+      "episodes": 10
+    }
+  },
+  "case_catalog_sha256": "a48ed6a6664e61805c5942ed143556c89d91d9aea68fb5b275b58eca0355109c",
+  "seconds": 971.7315028400008,
+  "resumed": true,
+  "current_invocation_seconds": 746.2707271020045
+}

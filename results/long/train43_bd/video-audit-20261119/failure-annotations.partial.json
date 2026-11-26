@@ -1,0 +1,1729 @@
+[
+  {
+    "case": 0,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      70,
+      200,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "notes": "首个物体上方长时间反复夹取，未形成有效抬升，篮子始终为空；不是单纯运输太慢。"
+  },
+  {
+    "case": 1,
+    "primary": "collision_topple",
+    "stage": "second_grasp",
+    "frames": [
+      130,
+      160,
+      340,
+      500,
+      519
+    ],
+    "confidence": "medium",
+    "secondary": [
+      "grasp_retry"
+    ],
+    "notes": "约130–160帧夹取时碰倒桌面物体；随后搬入一件，第二件仍在桌面附近反复抓取。碰撞后未恢复完整任务，物体精确身份与接触状态不能仅凭画面确认。"
+  },
+  {
+    "case": 2,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      90,
+      300,
+      350,
+      440,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "首件夹取在原位消耗约300步，约350帧才抬起；约440帧放入后又搬第二件，末尾第二件仍在篮口。超时源于前段抓取反复，后段剩余步数不足。"
+  },
+  {
+    "case": 3,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      90,
+      330,
+      430,
+      500,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "同一物体上方反复夹取至约430帧才有效抬升，末尾才送到篮口，另一目标仍未搬动。"
+  },
+  {
+    "case": 4,
+    "primary": "collision_topple",
+    "stage": "first_transport",
+    "frames": [
+      150,
+      180,
+      210,
+      410,
+      490,
+      519
+    ],
+    "confidence": "medium",
+    "secondary": [
+      "grasp_retry",
+      "late_progress"
+    ],
+    "notes": "约150–210帧夹取与搬运使桌面物体发生倾斜、移位；随后在散落物附近反复重抓，直到末尾才再次抬起一件，两个目标未集齐入篮。"
+  },
+  {
+    "case": 5,
+    "primary": "collision_topple",
+    "stage": "second_grasp",
+    "frames": [
+      130,
+      160,
+      350,
+      460,
+      519
+    ],
+    "confidence": "medium",
+    "secondary": [
+      "grasp_retry"
+    ],
+    "notes": "首次夹取时桌面物体成片倾倒，约350帧搬入一件；剩余物体被扰乱后持续重抓，末尾仍未完成第二件。"
+  },
+  {
+    "case": 6,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      300,
+      430,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "首件直到约430帧才抬起，前面大量步数在原位夹取，末尾才到篮口，第二目标未搬运。"
+  },
+  {
+    "case": 7,
+    "primary": "drop_or_topple",
+    "stage": "second_transport",
+    "frames": [
+      160,
+      230,
+      290,
+      450,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "grasp_retry"
+    ],
+    "notes": "第一件入篮后搬第二个罐状物，约240–300帧罐体掉回桌上并横倒；后续持续重抓，未恢复入篮。"
+  },
+  {
+    "case": 8,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      330,
+      390,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "首件抓取反复至约390帧才抬起，约480帧入篮；末尾才开始第二件，步数已耗尽。"
+  },
+  {
+    "case": 9,
+    "primary": "grasp_stall",
+    "stage": "pot_grasp",
+    "frames": [
+      90,
+      180,
+      300,
+      430,
+      519
+    ],
+    "confidence": "high",
+    "notes": "炉面已变红，但夹爪长时间围绕壶盖和把手调整，壶始终未被有效运到炉上；不是忘记开炉。"
+  },
+  {
+    "case": 10,
+    "primary": "grasp_stall",
+    "stage": "pot_grasp",
+    "frames": [
+      90,
+      190,
+      250,
+      370,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "empty_handed_motion"
+    ],
+    "notes": "炉面已开启，但壶未被抓起；机械臂多次空手在炉面和壶之间往返，后段停住，壶仍在原桌面。"
+  },
+  {
+    "case": 11,
+    "primary": "closure_stall",
+    "stage": "drawer_close",
+    "frames": [
+      110,
+      150,
+      200,
+      350,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "碗已搬到抽屉区域并松爪，随后推关动作长期停在抽屉前侧，未触发成功；碗在区域内与门关节的精确判定需状态确认。"
+  },
+  {
+    "case": 12,
+    "primary": "placement_stall",
+    "stage": "bowl_place_release",
+    "frames": [
+      150,
+      250,
+      400,
+      430,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "closure_stall"
+    ],
+    "notes": "碗到达抽屉区域后，夹爪在碗上方停留约150–400帧；约410帧才转向关抽屉，末尾仍未触发成功。不能仅凭图像区分未松爪还是接触阻滞。 碗在区域内与门关节的精确判定需状态确认。"
+  },
+  {
+    "case": 13,
+    "primary": "closure_stall",
+    "stage": "drawer_close",
+    "frames": [
+      150,
+      230,
+      270,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "notes": "碗已搬入抽屉区域，约250帧后持续在前板附近做推关动作，关合动作停滞且未触发成功。 碗在区域内与门关节的精确判定需状态确认。"
+  },
+  {
+    "case": 14,
+    "primary": "closure_stall",
+    "stage": "drawer_close",
+    "frames": [
+      140,
+      240,
+      280,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "placement_pause"
+    ],
+    "notes": "碗被搬至抽屉区域，约250帧松开并转向前板；后续推关动作原地重复，任务仍未成功，没有可见的碗掉落。 碗在区域内与门关节的精确判定需状态确认。"
+  },
+  {
+    "case": 15,
+    "primary": "placement_stall",
+    "stage": "bowl_place_release",
+    "frames": [
+      150,
+      300,
+      340,
+      410,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "closure_stall"
+    ],
+    "notes": "碗到达抽屉后停留至约330帧才转向关合；其后在前板附近反复推关，末尾仍未成功，未见明显掉碗。 碗在区域内与门关节的精确判定需状态确认。"
+  },
+  {
+    "case": 16,
+    "primary": "near_goal_unconfirmed",
+    "stage": "final_placement",
+    "frames": [
+      130,
+      250,
+      270,
+      400,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "两杯均直立移至两盘附近，约270帧后机械臂退开且不再纠正，仍判失败。配对成功视频采用相同的画面左右顺序，不能认定为左右放反；疑似落点/接触区域差异，需状态确认。"
+  },
+  {
+    "case": 17,
+    "primary": "near_goal_unconfirmed",
+    "stage": "final_placement",
+    "frames": [
+      130,
+      260,
+      290,
+      400,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "两杯直立放至盘附近并退开，约290帧后长期无后续纠正；成功配对也采用相同左右顺序。没有明显倾倒，不能仅凭画面确定具体哪只杯未满足区域或接触要求。"
+  },
+  {
+    "case": 18,
+    "primary": "unstable_placement",
+    "stage": "white_cup_place",
+    "frames": [
+      100,
+      150,
+      220,
+      280,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "recovery_attempt"
+    ],
+    "notes": "白杯第一次落下时明显侧倾在盘边，机械臂重抓调整后仍斜靠盘沿；另一杯随后搬入，末尾白杯的稳定落点仍可疑。"
+  },
+  {
+    "case": 19,
+    "primary": "unstable_placement",
+    "stage": "white_cup_place",
+    "frames": [
+      120,
+      140,
+      220,
+      270,
+      519
+    ],
+    "confidence": "high",
+    "notes": "白杯释放后斜靠在盘沿附近并保持倾斜，第二杯放完后机械臂退开，没有再纠正第一杯。不是左右目标顺序明显放反。"
+  },
+  {
+    "case": 20,
+    "primary": "near_goal_unconfirmed",
+    "stage": "final_placement",
+    "frames": [
+      140,
+      270,
+      300,
+      420,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "两杯直立移到各自盘附近，约290帧后退开不再纠正，直到上限仍失败；未见明显倒杯，疑似落点/接触条件未满足，具体杯子需状态判定。"
+  },
+  {
+    "case": 21,
+    "primary": "near_goal_unconfirmed",
+    "stage": "final_placement",
+    "frames": [
+      120,
+      170,
+      290,
+      400,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "白杯落在盘边附近，随后第二杯也放到另一盘附近；约310帧后完全退开，任务未成功。画面提示边缘落点问题，但不能把左右顺序判成放反。"
+  },
+  {
+    "case": 22,
+    "primary": "near_goal_unconfirmed",
+    "stage": "final_placement",
+    "frames": [
+      130,
+      240,
+      290,
+      400,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "两杯均已直立移到盘附近，机械臂约290帧前后退开并保持空闲；仍未触发成功，未见明显掉落。优先怀疑落点/接触区域及完成判定后的纠错不足，不能确认具体物理条件。"
+  },
+  {
+    "case": 23,
+    "primary": "near_goal_unconfirmed",
+    "stage": "final_placement",
+    "frames": [
+      130,
+      240,
+      290,
+      400,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "两杯均已直立移到盘附近，机械臂约290帧前后退开并保持空闲；仍未触发成功，未见明显掉落。优先怀疑落点/接触区域及完成判定后的纠错不足，不能确认具体物理条件。"
+  },
+  {
+    "case": 24,
+    "primary": "near_goal_unconfirmed",
+    "stage": "final_placement",
+    "frames": [
+      130,
+      240,
+      290,
+      400,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "两杯均已直立移到盘附近，机械臂约290帧前后退开并保持空闲；仍未触发成功，未见明显掉落。优先怀疑落点/接触区域及完成判定后的纠错不足，不能确认具体物理条件。"
+  },
+  {
+    "case": 25,
+    "primary": "drop_or_topple",
+    "stage": "book_insert",
+    "frames": [
+      130,
+      280,
+      330,
+      370,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "no_recovery"
+    ],
+    "notes": "书到收纳格口后反复提起、插入，约330–370帧落到收纳盒右侧外；机械臂随后退开，未再拾回。"
+  },
+  {
+    "case": 26,
+    "primary": "placement_stall",
+    "stage": "book_insert",
+    "frames": [
+      150,
+      270,
+      370,
+      500,
+      519
+    ],
+    "confidence": "high",
+    "notes": "书已抓起并送至格口，随后持续沿隔板调整，末尾仍竖持或斜靠在入口附近，未完成有效插入。"
+  },
+  {
+    "case": 27,
+    "primary": "placement_stall",
+    "stage": "book_insert",
+    "frames": [
+      160,
+      250,
+      390,
+      500,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "书到达收纳格口后长期顶住或斜靠隔板，夹爪仍在同一区域调整，未见顺利落入后的退出；精确格内状态被遮挡。"
+  },
+  {
+    "case": 28,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      150,
+      220,
+      310,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "notes": "杯子先落到盘上，之后布丁被运至盘旁，夹爪持续对其翻转、低位调整，末尾仍夹在目标附近而未完成退出。"
+  },
+  {
+    "case": 29,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      140,
+      230,
+      280,
+      400,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "杯子已移至盘上，布丁被带到盘边附近后长期低位调整；夹起、释放和接触状态难从单视角区分，但停滞明显发生在布丁抓放阶段。"
+  },
+  {
+    "case": 30,
+    "primary": "placement_stall",
+    "stage": "cup_place_release",
+    "frames": [
+      150,
+      220,
+      350,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "notes": "杯子已送到盘上方，但夹爪长期停在杯口或杯身附近，直到上限才略调整；布丁完全未开始搬运，未见杯子掉落。"
+  },
+  {
+    "case": 31,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      160,
+      250,
+      290,
+      420,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "杯子先落盘，布丁被带到盘旁目标附近后夹爪长期低位停留，未完成放开退出；是否卡在接触或未松爪需状态验证。"
+  },
+  {
+    "case": 32,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      160,
+      240,
+      290,
+      420,
+      519
+    ],
+    "confidence": "high",
+    "notes": "杯子落盘后，布丁被带到盘旁，夹爪长期在该处低位调整，后半段几乎没有任务进展；未见明显飞出或大幅跌落。"
+  },
+  {
+    "case": 33,
+    "primary": "placement_stall",
+    "stage": "cup_place_release",
+    "frames": [
+      120,
+      350,
+      400,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "unstable_placement",
+      "late_progress"
+    ],
+    "notes": "杯子在盘上方被长时间 停留至约390帧，放开后杯体倾斜；随后才处理布丁，末尾仍在盘旁抓放，前段停滞耗掉大量步数。"
+  },
+  {
+    "case": 34,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      150,
+      260,
+      360,
+      430,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "unstable_placement"
+    ],
+    "notes": "杯子先放到盘附近，布丁到盘旁后夹爪长期低位调整；后期杯体也逐渐倾斜，未恢复稳定的两物体终态。"
+  },
+  {
+    "case": 35,
+    "primary": "collision_topple",
+    "stage": "pudding_place",
+    "frames": [
+      210,
+      290,
+      320,
+      360,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "placement_stall",
+      "no_recovery"
+    ],
+    "notes": "杯子先落盘，摆放布丁时机械臂在杯旁接触，约310–330帧杯子倒到盘外；之后继续处理布丁，没有扶回已倒的杯子。"
+  },
+  {
+    "case": 36,
+    "primary": "placement_outside_target",
+    "stage": "cup_place",
+    "frames": [
+      110,
+      140,
+      220,
+      350,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "placement_stall"
+    ],
+    "notes": "杯子在约110–140帧被放回盘后方的裸桌面，与盘有明显间隔；机械臂仍切换到布丁阶段，后段布丁也低位停滞，首个放置错误未纠正。"
+  },
+  {
+    "case": 37,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      210,
+      300,
+      400,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "notes": "杯子先放到盘附近，布丁运输后在盘边低位停留约200步；夹爪反复微调，未见完成放开退出，后期杯体位置也被扰动。"
+  },
+  {
+    "case": 38,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      160,
+      240,
+      300,
+      430,
+      519
+    ],
+    "confidence": "high",
+    "notes": "杯子先放置，随后布丁到达盘旁后一直被夹爪低位调整到上限；停滞集中在第二件的放置/释放阶段。"
+  },
+  {
+    "case": 39,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      170,
+      260,
+      300,
+      420,
+      519
+    ],
+    "confidence": "high",
+    "notes": "杯子放置后，布丁在盘旁低位抓放一直持续到上限，机械臂未完成退出，没有形成第二子任务的有效结束。"
+  },
+  {
+    "case": 40,
+    "primary": "placement_stall",
+    "stage": "pudding_place_release",
+    "frames": [
+      170,
+      250,
+      310,
+      430,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一件杯子已到盘附近，布丁随后被送到盘旁；后半段夹爪与布丁位置几乎固定，偶有微调但没有完成放开退出。"
+  },
+  {
+    "case": 41,
+    "primary": "placement_stall",
+    "stage": "first_basket_release",
+    "frames": [
+      130,
+      230,
+      350,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一件已移到篮口，但夹爪长时间停在篮内或篮沿，直到上限仍未切换到第二目标；不是第二件搬运途中掉落。"
+  },
+  {
+    "case": 42,
+    "primary": "placement_stall",
+    "stage": "first_basket_release",
+    "frames": [
+      130,
+      300,
+      390,
+      450,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一件在篮口停滞至约400帧才退出，后面才抓取第二件小盒，末尾仍在搬运，前段释放停滞导致步数不足。"
+  },
+  {
+    "case": 43,
+    "primary": "placement_stall",
+    "stage": "first_basket_release",
+    "frames": [
+      140,
+      250,
+      340,
+      440,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "grasp_retry",
+      "late_progress"
+    ],
+    "notes": "第一件在篮口停留约200步，直到约340帧才退出；随后对第二件小盒反复抓取，末尾仍未搬入。"
+  },
+  {
+    "case": 44,
+    "primary": "drop_or_topple",
+    "stage": "first_basket_place",
+    "frames": [
+      100,
+      120,
+      250,
+      350,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "recovery_attempt"
+    ],
+    "notes": "第一件在篮沿附近掉到桌上并横倒；虽然随后将第二件搬入，反复回去重抓第一件仍未成功，最终罐体留在篮外。"
+  },
+  {
+    "case": 45,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      90,
+      300,
+      380,
+      440,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶在原位重抓到约360帧，约430帧才放到炉上；末尾刚处理第二壶，前段重抓消耗了大部分步数。"
+  },
+  {
+    "case": 46,
+    "primary": "grasp_stall",
+    "stage": "second_grasp",
+    "frames": [
+      210,
+      290,
+      400,
+      490,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约210帧到炉上，第二壶在原位反复抓取至约500帧，末尾才开始抬起，未送达炉面。"
+  },
+  {
+    "case": 47,
+    "primary": "grasp_stall",
+    "stage": "second_grasp",
+    "frames": [
+      250,
+      330,
+      400,
+      490,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶已到炉上；约340帧后反复夹第二壶，直到上限仍在原桌面抓取，没有完成第二次运输。"
+  },
+  {
+    "case": 48,
+    "primary": "transport_stall",
+    "stage": "second_transport",
+    "frames": [
+      210,
+      280,
+      320,
+      390,
+      519
+    ],
+    "confidence": "medium",
+    "secondary": [
+      "unstable_grasp"
+    ],
+    "notes": "第一壶已到炉上，第二壶夹起后横转并被带向画面左侧，长期停在离炉面很远的位置；末段被边缘遮挡，不能断言是否已脱手或掉下桌。"
+  },
+  {
+    "case": 49,
+    "primary": "grasp_stall",
+    "stage": "second_grasp",
+    "frames": [
+      310,
+      350,
+      420,
+      500,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶在炉上；第二壶从约340帧起在原位反复夹取，末尾仍未完成运输。"
+  },
+  {
+    "case": 50,
+    "primary": "drop_or_topple",
+    "stage": "first_pot_place",
+    "frames": [
+      200,
+      230,
+      250,
+      440,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "no_recovery",
+      "lost_previous_subgoal"
+    ],
+    "notes": "第一壶到炉面后约230–250帧翻倒到炉右侧桌面；机械臂继续搬第二壶到炉上，却没有恢复第一壶，因此最终只满足部分目标。"
+  },
+  {
+    "case": 51,
+    "primary": "placement_stall",
+    "stage": "second_pot_place",
+    "frames": [
+      220,
+      350,
+      390,
+      470,
+      519
+    ],
+    "confidence": "high",
+    "notes": "两次运输均已进行，第二壶约360帧到炉面后长期保持抓放、挤靠第一壶，直到上限仍在调整；未见明显掉到桌外。"
+  },
+  {
+    "case": 52,
+    "primary": "drop_or_topple",
+    "stage": "second_pot_place",
+    "frames": [
+      390,
+      420,
+      450,
+      490,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "recovery_attempt"
+    ],
+    "notes": "第二壶运到炉面后约440–450帧侧翻，后续夹爪尝试调整但未恢复两壶稳定放置。"
+  },
+  {
+    "case": 53,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      290,
+      340,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶重抓到约330帧才抬起，约400帧放到炉上；末尾才接近第二壶，前段停滞导致步数不足。"
+  },
+  {
+    "case": 54,
+    "primary": "grasp_stall",
+    "stage": "second_grasp",
+    "frames": [
+      220,
+      300,
+      390,
+      490,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶已在炉上，第二壶在原位反复夹取和轻微倾斜，直到末尾才略抬起，未完成第二次运输。"
+  },
+  {
+    "case": 55,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      230,
+      310,
+      450,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶夹取耗时较长，约310帧才结束首次放置；第二壶到约450帧才抬起，末尾仍在炉面上方抓放，剩余步数不足。"
+  },
+  {
+    "case": 56,
+    "primary": "near_goal_unconfirmed",
+    "stage": "second_pot_place",
+    "frames": [
+      390,
+      430,
+      460,
+      490,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "第二壶约420帧到炉面附近，之后夹爪退开，两壶都在炉面边缘附近但仍判失败；未见明确飞落，精确落点和稳定接触需状态确认。"
+  },
+  {
+    "case": 57,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      330,
+      400,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶在原位反复夹取到约330帧，约400帧才完成首次放置；第二壶开始得太晚，末尾仍在原位抓取。"
+  },
+  {
+    "case": 58,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      240,
+      300,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶在原位反复夹取到约240帧，约300帧才完成首次放置；第二壶开始得太晚，末尾仍在原位抓取。"
+  },
+  {
+    "case": 59,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      300,
+      400,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶在原位反复夹取到约300帧，约400帧才完成首次放置；第二壶开始得太晚，末尾仍在原位抓取。"
+  },
+  {
+    "case": 60,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      330,
+      390,
+      450,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶夹取反复到约370帧，约440帧才到炉面；第二壶末尾仍在原位，前段抓取耗掉大量步数。"
+  },
+  {
+    "case": 61,
+    "primary": "grasp_stall",
+    "stage": "both_grasps",
+    "frames": [
+      100,
+      240,
+      310,
+      420,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶抓取较慢，约310帧才完成放置；随后第二壶又长期原位重抓，两次抓取均存在低效率。"
+  },
+  {
+    "case": 62,
+    "primary": "drop_or_topple",
+    "stage": "first_pot_place",
+    "frames": [
+      200,
+      230,
+      270,
+      350,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "lost_previous_subgoal",
+      "no_recovery"
+    ],
+    "notes": "第一壶到炉面后约230–270帧横倒，机械臂仍切换到第二壶；后段第二壶抓取也未完成，没有恢复第一壶的稳定状态。"
+  },
+  {
+    "case": 63,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      300,
+      350,
+      410,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶在原位重抓约300步，约400帧才放到炉上；第二壶开始较晚，末尾仍未离开桌面。"
+  },
+  {
+    "case": 64,
+    "primary": "placement_stall",
+    "stage": "first_pot_place",
+    "frames": [
+      250,
+      310,
+      370,
+      460,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶已运到炉沿附近，但夹爪一直抓放调整到上限，未退出转向第二壶；第二壶完全未搬运，第一壶精确落点待状态确认。"
+  },
+  {
+    "case": 65,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      180,
+      270,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "unstable_grasp"
+    ],
+    "notes": "首壶在夹取中被拖动、轻微倾斜，机械臂持续换抓姿态，但炉面一直空着；两壶均未完成运输。"
+  },
+  {
+    "case": 66,
+    "primary": "grasp_stall",
+    "stage": "second_grasp",
+    "frames": [
+      240,
+      300,
+      430,
+      490,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约240帧放置后，第二壶反复抓取至约490帧才抬起，末尾仍在桌面与炉面之间，未完成放置。"
+  },
+  {
+    "case": 67,
+    "primary": "grasp_stall",
+    "stage": "first_grasp",
+    "frames": [
+      100,
+      300,
+      380,
+      440,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶长时间原位夹取，约430帧才到炉面；第二壶启动太晚，末尾仍在抓取。"
+  },
+  {
+    "case": 68,
+    "primary": "drop_or_topple",
+    "stage": "first_pot_place",
+    "frames": [
+      210,
+      240,
+      270,
+      350,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "lost_previous_subgoal",
+      "no_recovery"
+    ],
+    "notes": "第一壶约240帧在炉上侧翻，夹爪随后转去抓第二壶且未恢复第一壶；第二壶也未在上限前完成运输。"
+  },
+  {
+    "case": 69,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      180,
+      350,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶从约90帧开始反复抓取，直到519帧仍在原处，未进入炉面放置；没有明显倾倒。"
+  },
+  {
+    "case": 70,
+    "primary": "placement_stall",
+    "stage": "second_pot_place",
+    "frames": [
+      250,
+      350,
+      430,
+      490,
+      519
+    ],
+    "confidence": "medium",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约250帧放上炉面；第二壶抓取持续到约430帧，末段将其带到炉子前缘后持续持握/调整，未完成有效放置。未见明确倾倒。"
+  },
+  {
+    "case": 71,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      280,
+      350,
+      440,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶约280帧稳定留在炉上；第二壶抓取阶段反复调整至519帧，未被运往炉面。"
+  },
+  {
+    "case": 72,
+    "primary": "placement_stall",
+    "stage": "second_pot_place",
+    "frames": [
+      220,
+      300,
+      350,
+      450,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "第一壶约220帧放上炉；第二壶约350帧到炉前，但夹爪一直低位持握/调整，末帧未退开，无法确认有效释放和双壶支撑。"
+  },
+  {
+    "case": 73,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      230,
+      300,
+      400,
+      490,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约230帧放上炉；第二壶自300帧持续抓取，约490帧出现歪斜/晚期抬起趋势，直到结束仍未完成运输。"
+  },
+  {
+    "case": 74,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      240,
+      320,
+      460,
+      500,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约240帧放上炉；第二壶抓取到约480帧才明显抬起，519帧尚在炉前放置过程，上游反复抓取消耗了预算。"
+  },
+  {
+    "case": 75,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      270,
+      330,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶约270帧留在炉面；第二壶在桌面上反复夹取，虽有短暂抬动但未形成有效运输，直到519帧仍未摆上炉。"
+  },
+  {
+    "case": 76,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      250,
+      330,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶抓取约到330帧才进入运输，400帧左右放上炉，第二壶剩余约100步仍停在抓取阶段。"
+  },
+  {
+    "case": 77,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      220,
+      350,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶始终未被成功运到炉面，夹爪在其侧面反复微调并在后半段低位停留。"
+  },
+  {
+    "case": 78,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      280,
+      340,
+      470,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶到约300帧才抬起，约400帧完成放置；第二壶约490帧才抬起，截止时仍在运输，前段抓取停滞挤占了后续预算。"
+  },
+  {
+    "case": 79,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      350,
+      440,
+      490,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约440帧才成功抬起，490帧放上炉，第二壶到终止尚未开始有效运输。"
+  },
+  {
+    "case": 80,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      260,
+      320,
+      470,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶到约280帧才抬起、约380帧放稳；第二壶在470帧后才抬起，结束时尚未完成释放，主要预算消耗在抓取。"
+  },
+  {
+    "case": 81,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      240,
+      330,
+      430,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约240帧放好；第二壶抓取持续到约430帧，末段运到炉前仍有持握/倾斜调整，未完成整个任务。"
+  },
+  {
+    "case": 82,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      250,
+      330,
+      410,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶约250帧留在炉上，第二壶一直在桌面反复夹取，终止时未运输。"
+  },
+  {
+    "case": 83,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      250,
+      330,
+      430,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶约250帧放上炉，第二壶在桌面反复抓取至结束，未形成有效运输。"
+  },
+  {
+    "case": 84,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      310,
+      380,
+      470,
+      500,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约310帧放好；第二壶反复抓取到约490帧才抬起，末帧仍在炉前运输/放置，没有时间完成后续。"
+  },
+  {
+    "case": 85,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      300,
+      350,
+      440,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约330帧才抬起、约430帧结束放置，第二壶到截止仍在抓取；没有明显倾倒。"
+  },
+  {
+    "case": 86,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      250,
+      300,
+      390,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶约250帧留在炉面；第二壶在桌面低位反复夹取，后半段没有运输进展。"
+  },
+  {
+    "case": 87,
+    "primary": "drop_or_topple",
+    "stage": "first_pot_release",
+    "frames": [
+      270,
+      300,
+      310,
+      380,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "lost_previous_subgoal",
+      "no_recovery"
+    ],
+    "notes": "第一壶原已到炉上，但约300–310帧释放后向炉后方侧倒，机器人随后转抓第二壶，未恢复第一壶，第二壶抓取也持续停滞。"
+  },
+  {
+    "case": 88,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      230,
+      290,
+      390,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶约230帧放稳后，第二壶一直未被有效抬起，夹爪在桌面抓取位置反复微调直到结束。"
+  },
+  {
+    "case": 89,
+    "primary": "placement_stall",
+    "stage": "first_pot_place",
+    "frames": [
+      260,
+      350,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶抓取较久，到约380帧才到炉面；此后夹爪持续在第一壶侧持握/调整，没有退出转抓第二壶，第二壶仍在原地。"
+  },
+  {
+    "case": 90,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      270,
+      330,
+      450,
+      500,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约270帧放好，第二壶抓取持续到约500帧才抬起，截止时尚未完成运输。"
+  },
+  {
+    "case": 91,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      340,
+      390,
+      500,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶到约390帧才抬起，约500帧释放；第二壶到结束只有短暂接近动作，前段反复抓取耗尽了多数预算。"
+  },
+  {
+    "case": 92,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      240,
+      330,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶到约250帧才抬起、330帧释放；第二壶也反复抓取到约480帧才抬起，最后停在炉前放置途中。"
+  },
+  {
+    "case": 93,
+    "primary": "drop_or_topple",
+    "stage": "first_pot_release",
+    "frames": [
+      300,
+      320,
+      330,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "lost_previous_subgoal",
+      "no_recovery"
+    ],
+    "notes": "第一壶约320–330帧在放置/释放后倒向炉左侧桌面；机械臂仍转去抓第二壶且未恢复第一壶，后者也未抓起。"
+  },
+  {
+    "case": 94,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      240,
+      320,
+      420,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶约240帧放好；第二壶从约320帧一直处于桌面抓取阶段，未进入运输。"
+  },
+  {
+    "case": 95,
+    "primary": "grasp_stall",
+    "stage": "first_pot_grasp",
+    "frames": [
+      90,
+      280,
+      390,
+      450,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "第一壶约280帧才抬起、390帧放好；第二壶约450帧抬起，最后停在炉前持握/摆正阶段，早期抓取消耗明显。"
+  },
+  {
+    "case": 96,
+    "primary": "unstable_placement",
+    "stage": "second_pot_place",
+    "frames": [
+      250,
+      340,
+      370,
+      410,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "lost_previous_subgoal",
+      "no_recovery"
+    ],
+    "notes": "第二壶约350帧运到炉面后逐渐侧倾，约400帧呈横倒姿态停在炉面边缘，邻近先前放好的第一壶，后续未恢复双壶稳定放置。是否发生壶间碰撞及第一壶支撑变化需状态确认。"
+  },
+  {
+    "case": 97,
+    "primary": "grasp_stall",
+    "stage": "second_pot_grasp",
+    "frames": [
+      340,
+      400,
+      460,
+      519
+    ],
+    "confidence": "high",
+    "notes": "第一壶抓取亦偏慢，约340帧放好；第二壶到结束仍在桌面抓取位置，未有效抬起运输。"
+  },
+  {
+    "case": 98,
+    "primary": "closure_stall",
+    "stage": "microwave_close",
+    "frames": [
+      240,
+      320,
+      380,
+      410,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "目标杯约240–320帧进入微波炉口并松手；机械臂随后推门，约410帧后持续停在门前，整体目标未满足。杯是否完全在内部以及门关节的精确状态需日志补证。"
+  },
+  {
+    "case": 99,
+    "primary": "closure_stall",
+    "stage": "microwave_close",
+    "frames": [
+      270,
+      300,
+      350,
+      390,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "杯约270–300帧送到炉内区域；门随后有转动，但约390帧后机械臂与门不再有效推进，直到结束整体目标未达成，未见明确掉杯。"
+  },
+  {
+    "case": 100,
+    "primary": "closure_stall",
+    "stage": "microwave_close",
+    "frames": [
+      270,
+      300,
+      350,
+      440,
+      519
+    ],
+    "confidence": "high",
+    "notes": "杯约270帧释放在炉内区域后，机械臂移到门的上缘附近，之后长时间停留，门在画面中仍明显打开，没有完成关门。"
+  },
+  {
+    "case": 101,
+    "primary": "placement_stall",
+    "stage": "microwave_cup_insert",
+    "frames": [
+      180,
+      270,
+      400,
+      480,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "杯运到炉口后长时间未完成插入/释放，约480帧才松手并转向门，终止时门仍打开；主要耗步发生在放杯阶段。"
+  },
+  {
+    "case": 102,
+    "primary": "unstable_placement",
+    "stage": "microwave_cup_insert",
+    "frames": [
+      170,
+      240,
+      310,
+      330,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "no_recovery"
+    ],
+    "notes": "杯在运输中逐渐横斜，约310–330帧以横倒姿态留在炉口边缘；机器人随后仍尝试关门，没有重新摆正杯子，门亦未完成关闭。"
+  },
+  {
+    "case": 103,
+    "primary": "placement_stall",
+    "stage": "microwave_cup_insert",
+    "frames": [
+      180,
+      280,
+      420,
+      460,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "late_progress"
+    ],
+    "notes": "杯进入炉口区域后约180–450帧持续低位插入/释放调整；约460帧才退出转向门，剩余步数未能完成关门。"
+  },
+  {
+    "case": 104,
+    "primary": "closure_stall",
+    "stage": "microwave_close",
+    "frames": [
+      200,
+      250,
+      270,
+      400,
+      519
+    ],
+    "confidence": "medium",
+    "notes": "约200帧完成送杯并退出，250–270帧门转到接近关闭的位置；随后持续推门/停留直到519帧，目标仍未满足。精确未满足的是杯内部位置还是门阈值，画面无法判定。"
+  },
+  {
+    "case": 105,
+    "primary": "placement_stall",
+    "stage": "microwave_cup_insert",
+    "frames": [
+      180,
+      280,
+      400,
+      519
+    ],
+    "confidence": "high",
+    "notes": "目标杯约180帧运到炉口后始终被低位持握/调整，直到519帧未释放退出，也没有开始关门。"
+  },
+  {
+    "case": 106,
+    "primary": "drop_or_topple",
+    "stage": "microwave_cup_insert",
+    "frames": [
+      300,
+      350,
+      370,
+      390,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "no_recovery"
+    ],
+    "notes": "杯在炉口低位调整后，约370–390帧侧倒并滑落到炉口外侧桌面；机器人仍去推门，没有拾回杯子。"
+  },
+  {
+    "case": 107,
+    "primary": "unstable_placement",
+    "stage": "microwave_cup_insert",
+    "frames": [
+      190,
+      300,
+      410,
+      430,
+      519
+    ],
+    "confidence": "medium",
+    "secondary": [
+      "no_recovery"
+    ],
+    "notes": "杯在炉口低位调整很久，约410–430帧释放后呈歪斜姿态停在入口边缘，机械臂退出后未重新摆正，也没有完成关门；精确接触位置需状态确认。"
+  },
+  {
+    "case": 108,
+    "primary": "closure_stall",
+    "stage": "microwave_close",
+    "frames": [
+      200,
+      240,
+      300,
+      410,
+      519
+    ],
+    "confidence": "high",
+    "notes": "杯约200帧留在炉内区域后，机械臂抬高并持续空手微动，门一直明显打开，未建立有效的关门动作。"
+  },
+  {
+    "case": 109,
+    "primary": "drop_or_topple",
+    "stage": "microwave_cup_transport",
+    "frames": [
+      140,
+      160,
+      170,
+      250,
+      519
+    ],
+    "confidence": "high",
+    "secondary": [
+      "no_recovery"
+    ],
+    "notes": "目标杯约160–170帧在运往炉口之前脱落，横倒在桌面；机械臂随后空手完成类似送杯/接近门的动作，未拾回目标杯。"
+  }
+]

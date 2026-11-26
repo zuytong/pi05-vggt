@@ -1,0 +1,16 @@
+{
+  "group": "D",
+  "steps": 1000,
+  "seed": 43,
+  "batch_size": 1,
+  "initial_adapter_sha256": "9d838fc9dfe7a08d67e2f571cb24a249d2ac497d829fc04e488e995d70e12509",
+  "training_order_sha256": "8294665d405d9cf1562a24a517803c0abdf0edf23e18169c6371d39c1abaee15",
+  "alignment_weight": 0.1,
+  "block": 14,
+  "manifest_sha256": "36c1e3e8392e1420c8dc712027a99625b3e407a61b29b4df93c2b3645dbab8d3",
+  "checkpoint": "/data/pi_libero/models/openpi-assets/checkpoints/pi05_libero",
+  "val_samples": 80,
+  "val_action_loss": 0.004038519320783962,
+  "elapsed_seconds": 288.58709285499936,
+  "teacher_position_sha256": "ea54ff36b86399002740907f148547946ef201f5ca68cc3e20c47b3547ba2173"
+}

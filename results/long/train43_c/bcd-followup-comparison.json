@@ -1,0 +1,1338 @@
+{
+  "status": "passed",
+  "training_seed": 43,
+  "primary_comparison": "D-C",
+  "episodes_per_group": 1000,
+  "unique_initial_states": 500,
+  "successes": {
+    "B": {
+      "0": 473,
+      "1": 474
+    },
+    "C": {
+      "0": 471,
+      "1": 476
+    },
+    "D": {
+      "0": 474,
+      "1": 469
+    }
+  },
+  "task_successes": {
+    "B": {
+      "0": {
+        "0": 47,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 49,
+        "5": 50,
+        "6": 47,
+        "7": 49,
+        "8": 35,
+        "9": 46
+      },
+      "1": {
+        "0": 48,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 48,
+        "5": 49,
+        "6": 46,
+        "7": 49,
+        "8": 36,
+        "9": 48
+      }
+    },
+    "C": {
+      "0": {
+        "0": 49,
+        "1": 49,
+        "2": 50,
+        "3": 48,
+        "4": 48,
+        "5": 49,
+        "6": 45,
+        "7": 48,
+        "8": 39,
+        "9": 46
+      },
+      "1": {
+        "0": 48,
+        "1": 50,
+        "2": 49,
+        "3": 50,
+        "4": 48,
+        "5": 49,
+        "6": 47,
+        "7": 50,
+        "8": 38,
+        "9": 47
+      }
+    },
+    "D": {
+      "0": {
+        "0": 49,
+        "1": 50,
+        "2": 50,
+        "3": 46,
+        "4": 47,
+        "5": 49,
+        "6": 48,
+        "7": 48,
+        "8": 39,
+        "9": 48
+      },
+      "1": {
+        "0": 47,
+        "1": 50,
+        "2": 48,
+        "3": 49,
+        "4": 47,
+        "5": 49,
+        "6": 46,
+        "7": 50,
+        "8": 37,
+        "9": 46
+      }
+    }
+  },
+  "comparisons": {
+    "D-C": {
+      "left": "C",
+      "right": "D",
+      "by_policy_seed": {
+        "0": {
+          "episodes": 500,
+          "C_successes": 471,
+          "D_successes": 474,
+          "improvements": 15,
+          "regressions": 12,
+          "delta_pp": 0.6,
+          "paired_bootstrap_95_pp": [
+            -1.4,
+            2.6
+          ]
+        },
+        "1": {
+          "episodes": 500,
+          "C_successes": 476,
+          "D_successes": 469,
+          "improvements": 8,
+          "regressions": 15,
+          "delta_pp": -1.4,
+          "paired_bootstrap_95_pp": [
+            -3.4,
+            0.4
+          ]
+        }
+      },
+      "pooled": {
+        "delta_pp": -0.4,
+        "initial_state_bootstrap_95_pp": [
+          -1.7,
+          0.9
+        ],
+        "improvements": 23,
+        "regressions": 27
+      },
+      "tasks": [
+        {
+          "task_id": 0,
+          "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 1,
+          "prompt": "put both the cream cheese box and the butter in the basket",
+          "net_success_change": 1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 2,
+          "prompt": "turn on the stove and put the moka pot on it",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 3,
+          "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+          "net_success_change": -3,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [
+            36
+          ],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 4,
+          "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "net_success_change": -2,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 5,
+          "prompt": "pick up the book and place it in the back compartment of the caddy",
+          "net_success_change": 0,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 6,
+          "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+          "net_success_change": 2,
+          "improved_under_both_policy_seeds": [
+            33
+          ],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": [
+            30,
+            36
+          ]
+        },
+        {
+          "task_id": 7,
+          "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+          "net_success_change": 0,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 8,
+          "prompt": "put both moka pots on the stove",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": [
+            7,
+            48
+          ]
+        },
+        {
+          "task_id": 9,
+          "prompt": "put the yellow and white mug in the microwave and close it",
+          "net_success_change": 1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": [
+            11
+          ]
+        }
+      ]
+    },
+    "C-B": {
+      "left": "B",
+      "right": "C",
+      "by_policy_seed": {
+        "0": {
+          "episodes": 500,
+          "B_successes": 473,
+          "C_successes": 471,
+          "improvements": 17,
+          "regressions": 19,
+          "delta_pp": -0.4,
+          "paired_bootstrap_95_pp": [
+            -2.8,
+            2.0
+          ]
+        },
+        "1": {
+          "episodes": 500,
+          "B_successes": 474,
+          "C_successes": 476,
+          "improvements": 16,
+          "regressions": 14,
+          "delta_pp": 0.4,
+          "paired_bootstrap_95_pp": [
+            -1.8,
+            2.6
+          ]
+        }
+      },
+      "pooled": {
+        "delta_pp": 0.0,
+        "initial_state_bootstrap_95_pp": [
+          -1.7,
+          1.7
+        ],
+        "improvements": 33,
+        "regressions": 33
+      },
+      "tasks": [
+        {
+          "task_id": 0,
+          "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+          "net_success_change": 2,
+          "improved_under_both_policy_seeds": [
+            39
+          ],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 1,
+          "prompt": "put both the cream cheese box and the butter in the basket",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 2,
+          "prompt": "turn on the stove and put the moka pot on it",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 3,
+          "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+          "net_success_change": -2,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 4,
+          "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [
+            31
+          ],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 5,
+          "prompt": "pick up the book and place it in the back compartment of the caddy",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 6,
+          "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 7,
+          "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+          "net_success_change": 0,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": [
+            31
+          ]
+        },
+        {
+          "task_id": 8,
+          "prompt": "put both moka pots on the stove",
+          "net_success_change": 6,
+          "improved_under_both_policy_seeds": [
+            8,
+            41
+          ],
+          "regressed_under_both_policy_seeds": [
+            44
+          ],
+          "opposite_directions_across_policy_seeds": [
+            7,
+            12
+          ]
+        },
+        {
+          "task_id": 9,
+          "prompt": "put the yellow and white mug in the microwave and close it",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [
+            30
+          ],
+          "opposite_directions_across_policy_seeds": []
+        }
+      ]
+    },
+    "D-B": {
+      "left": "B",
+      "right": "D",
+      "by_policy_seed": {
+        "0": {
+          "episodes": 500,
+          "B_successes": 473,
+          "D_successes": 474,
+          "improvements": 18,
+          "regressions": 17,
+          "delta_pp": 0.2,
+          "paired_bootstrap_95_pp": [
+            -2.2,
+            2.6
+          ]
+        },
+        "1": {
+          "episodes": 500,
+          "B_successes": 474,
+          "D_successes": 469,
+          "improvements": 15,
+          "regressions": 20,
+          "delta_pp": -1.0,
+          "paired_bootstrap_95_pp": [
+            -3.4,
+            1.2
+          ]
+        }
+      },
+      "pooled": {
+        "delta_pp": -0.4,
+        "initial_state_bootstrap_95_pp": [
+          -2.2,
+          1.4
+        ],
+        "improvements": 33,
+        "regressions": 37
+      },
+      "tasks": [
+        {
+          "task_id": 0,
+          "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+          "net_success_change": 1,
+          "improved_under_both_policy_seeds": [
+            39
+          ],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 1,
+          "prompt": "put both the cream cheese box and the butter in the basket",
+          "net_success_change": 0,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 2,
+          "prompt": "turn on the stove and put the moka pot on it",
+          "net_success_change": -2,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 3,
+          "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+          "net_success_change": -5,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [
+            36
+          ],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 4,
+          "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "net_success_change": -3,
+          "improved_under_both_policy_seeds": [
+            31
+          ],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 5,
+          "prompt": "pick up the book and place it in the back compartment of the caddy",
+          "net_success_change": -1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 6,
+          "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+          "net_success_change": 1,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 7,
+          "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+          "net_success_change": 0,
+          "improved_under_both_policy_seeds": [],
+          "regressed_under_both_policy_seeds": [],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 8,
+          "prompt": "put both moka pots on the stove",
+          "net_success_change": 5,
+          "improved_under_both_policy_seeds": [
+            8
+          ],
+          "regressed_under_both_policy_seeds": [
+            44
+          ],
+          "opposite_directions_across_policy_seeds": []
+        },
+        {
+          "task_id": 9,
+          "prompt": "put the yellow and white mug in the microwave and close it",
+          "net_success_change": 0,
+          "improved_under_both_policy_seeds": [
+            37
+          ],
+          "regressed_under_both_policy_seeds": [
+            30
+          ],
+          "opposite_directions_across_policy_seeds": [
+            11
+          ]
+        }
+      ]
+    }
+  },
+  "flips": {
+    "D-C": [
+      {
+        "policy_seed": 0,
+        "task_id": 1,
+        "initial_state": 22,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 3,
+        "initial_state": 23,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 3,
+        "initial_state": 25,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 3,
+        "initial_state": 36,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 3,
+        "initial_state": 42,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 4,
+        "initial_state": 16,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 4,
+        "initial_state": 26,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 4,
+        "initial_state": 34,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 5,
+        "initial_state": 18,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 5,
+        "initial_state": 35,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 30,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 33,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 36,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 7,
+        "initial_state": 31,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 7,
+        "initial_state": 41,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 7,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 20,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 22,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 25,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 28,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 31,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 35,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 42,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 46,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 48,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 9,
+        "initial_state": 11,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 9,
+        "initial_state": 37,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 0,
+        "initial_state": 40,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 2,
+        "initial_state": 16,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 2,
+        "initial_state": 35,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 2,
+        "initial_state": 48,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 3,
+        "initial_state": 36,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 4,
+        "initial_state": 42,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 4,
+        "initial_state": 44,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 4,
+        "initial_state": 47,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 5,
+        "initial_state": 32,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 5,
+        "initial_state": 48,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 6,
+        "initial_state": 30,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 6,
+        "initial_state": 33,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 6,
+        "initial_state": 36,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 7,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 12,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 19,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 29,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 41,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 45,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 48,
+        "C": false,
+        "D": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 9,
+        "initial_state": 11,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 9,
+        "initial_state": 18,
+        "C": true,
+        "D": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 9,
+        "initial_state": 44,
+        "C": false,
+        "D": true
+      }
+    ],
+    "C-B": [
+      {
+        "policy_seed": 0,
+        "task_id": 0,
+        "initial_state": 18,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 0,
+        "initial_state": 39,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 1,
+        "initial_state": 22,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 3,
+        "initial_state": 25,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 3,
+        "initial_state": 48,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 4,
+        "initial_state": 6,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 4,
+        "initial_state": 31,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 4,
+        "initial_state": 34,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 5,
+        "initial_state": 35,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 10,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 26,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 27,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 33,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 36,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 6,
+        "initial_state": 38,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 7,
+        "initial_state": 31,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 3,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 7,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 8,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 9,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 12,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 16,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 17,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 22,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 25,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 26,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 28,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 35,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 41,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 42,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 44,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 8,
+        "initial_state": 46,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 9,
+        "initial_state": 25,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 9,
+        "initial_state": 27,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 9,
+        "initial_state": 30,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 0,
+        "task_id": 9,
+        "initial_state": 45,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 0,
+        "initial_state": 39,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 0,
+        "initial_state": 49,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 2,
+        "initial_state": 16,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 4,
+        "initial_state": 31,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 4,
+        "initial_state": 45,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 5,
+        "initial_state": 5,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 5,
+        "initial_state": 48,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 6,
+        "initial_state": 3,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 6,
+        "initial_state": 12,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 6,
+        "initial_state": 23,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 6,
+        "initial_state": 30,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 6,
+        "initial_state": 37,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 7,
+        "initial_state": 31,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 7,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 8,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 12,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 14,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 15,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 19,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 21,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 41,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 43,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 44,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 48,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 8,
+        "initial_state": 49,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 9,
+        "initial_state": 23,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 9,
+        "initial_state": 30,
+        "B": true,
+        "C": false
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 9,
+        "initial_state": 34,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 9,
+        "initial_state": 37,
+        "B": false,
+        "C": true
+      },
+      {
+        "policy_seed": 1,
+        "task_id": 9,
+        "initial_state": 44,
+        "B": true,
+        "C": false
+      }
+    ]
+  },
+  "previous_training_seed_42_D_minus_C": {
+    "C_successes": 947,
+    "D_successes": 953,
+    "delta_pp": 0.6,
+    "initial_state_bootstrap_95_pp": [
+      -0.7,
+      1.9
+    ]
+  },
+  "interval_scope": "Fixed checkpoints; initial-state clusters retain both policy seeds; not a confidence interval over training seeds"
+}

@@ -1,0 +1,36 @@
+{
+  "recorded_at": "2026-11-18T17:00:33.160986+08:00",
+  "suite": "libero_10",
+  "groups": [
+    "B",
+    "D"
+  ],
+  "training_seed": 43,
+  "training_steps": 1000,
+  "policy_seeds": [
+    0,
+    1
+  ],
+  "initial_states_per_task": 50,
+  "tasks_per_seed": 10,
+  "total_evaluation_episodes": 2000,
+  "env_seed": 7,
+  "replan_steps": 5,
+  "episode_step_limit": 520,
+  "starting_checkpoint": "/data/pi_libero/models/openpi-assets/checkpoints/pi05_libero",
+  "manifest_sha256": "36c1e3e8392e1420c8dc712027a99625b3e407a61b29b4df93c2b3645dbab8d3",
+  "position_sha256": "ea54ff36b86399002740907f148547946ef201f5ca68cc3e20c47b3547ba2173",
+  "primary_comparison": "D-B within training seed 43, clustered across policy seeds by initial state",
+  "followup_C": "Review the paired interval, both policy seed directions, and agreement with training seed 42 before deciding; never launch automatically",
+  "runtime_limit_hours": 8,
+  "source_sha256": {
+    "train_goal.py": "ce6ffa6ff83dfed22082bc9cd4ef5acc4c5eff207475273e91d688c4ae154c3e",
+    "prepare_data.py": "5148b412c648702aba4db4b7befe9e20deb49bd9ad4e3d3ea21dd385fb170325",
+    "serve_goal.py": "8834c5735a8ac28f77753977eb4a082f1b12e87609e7058d7da4817be2cfa86f",
+    "evaluate_goal.py": "9aa52c94cc5ac6a497237c6cd8496d1b84b058c4410893389f2275eee2e08576",
+    "compare_goal.py": "432dd5b64841138dc2d47eb6958dbb4a6ecbcf2d188e5c876ff7cf9c3122dc4e",
+    "compare_bd_repeat.py": "0c51ea6f6036c4ddfd09914b623945e0d0ea3c99bda7c7475e7914a47363318c",
+    "verify_bd_training.py": "e1a12c998af881dabcece31b5699dfb9cc75006b397884e09c4104b0d1a5132f",
+    "run_long_train43_bd.sh": "8c4a921315af06283db21ac89652f3bdf3df43ece12eb3b78896d875f56c343c"
+  }
+}

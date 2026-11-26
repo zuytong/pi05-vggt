@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "scope": "Frozen inputs and startup proof; the final 100-episode results remain pending",
+  "case_catalog_sha256": "84befc5234d542a9f0c0a3ab96e8f163a400fa683f8bf687567093f0b178de4b",
+  "files_sha256": {
+    "case-freeze.json": "9237a481455b7c77db6d4b0be84bac4ca102b6ba5420557bad30a1416cffcd17",
+    "launch-verification.json": "d83585b354c9da21a64e00e038e9beebfe4c678057ba3001e2a937537b29b783",
+    "protocol.json": "130eea3412f2458fd46c79e66b0e2f02f7f5c96c55db879044d5c7e5b51f312b",
+    "README.md": "5b8111e1af49dc271c143272ece8e316ee96deb9cb9bf520ba2ae1b45b355d2d",
+    "startup-verification.json": "253a70d564de1c079f55fc100340b932c76ec34227e2bea29a901c9593d7778c",
+    "cases\\cases.json": "b73d3ee0ed69b2763e3567ffa7cd629babb4e1350512d34eb2643fc57cd7ec92",
+    "cases\\screening.jsonl": "f7d48981ee2003a90601012557313c04aae8a577eb5f4798b3a5f0837748a5cb",
+    "inputs\\base-checkpoint-inventory.json": "132814a039915fdc41b1e9bf90f6f2190f4cd7c9858542e7197d8537e9ed298d",
+    "inputs\\base-checkpoint-verification.json": "4fa529cc5fd07739834b3e9c9dafe2fc1a24bb801791613140ea3ac2c6548bb2",
+    "inputs\\input-lock.json": "7d39ab0eda5952a9a96d282c2603acd5c2ab166795a8423473c24818893f2acc",
+    "inputs\\model-spec.json": "1376e9162965e8dcae0ef36fedb9c7517c0c85120c2f8d219260b714f12e0225",
+    "inputs\\models.json": "e52c10eb83a6100d3eb3537c0673b79cb1daad8deecca6d6a54c603334f8d665",
+    "tools\\evaluate_robotwin.py": "a1978eaf17e10e77f33581d2190284a1b9ed76ea8551514515b62ac3cc58bf3f",
+    "tools\\fresh-spatial-protocol.json": "130eea3412f2458fd46c79e66b0e2f02f7f5c96c55db879044d5c7e5b51f312b",
+    "tools\\models.json": "e52c10eb83a6100d3eb3537c0673b79cb1daad8deecca6d6a54c603334f8d665",
+    "tools\\model_runtime.py": "0426d9ef4ae438218c382599345ef13fd6cf258d57e6327d2e1585ab98810f1c",
+    "tools\\prepare_cases.py": "69d081c74ea9abbec0e27411c32140be97c4f5512b8a08ea3862ac1c839fbb8c",
+    "tools\\reference-source-verification.json": "f29ff01caaf9d99e32006fef4a7ab0e6b959da9c9b6b5a98a79e3278bb6ce2c3",
+    "tools\\runtime_env.sh": "f79a0011aba1483d68562471a16dc8676330b4e6cfe4d790bd5eb81644d9509f",
+    "tools\\run_fresh_spatial.sh": "d28bd8345844453f2f58ae78542b363d3d35a0bf2c432e28f81a8b9357b007a8",
+    "tools\\serve_robotwin.py": "a17e714681a5c85311c58910132f325b6a068d1b02d7d6f41d41b9d38772cd73",
+    "tools\\source-sha256.json": "1e765543a9116c369ff09c88802d51e52aee74e7d157b687474396ff5d8b2d13",
+    "tools\\task_runtime.py": "a735c98c117a52af4c7fc1b1e619a3711f48ec0d8b6ba641cceed87d14856f38",
+    "tools\\verify_fresh_spatial.py": "7f65fa7c0ed20e707d5701a9a76d34abd2611d757be27d7379e3c983ec6545e2",
+    "tools\\verify_spatial.py": "255b508f2397d3f30afaaca60e51023cb054a7ac098cff9b42decd5dfc9cf76c"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "task": "pick_dual_bottles",
+  "environment_seed": 100000,
+  "expert_requested": true,
+  "expert_success": true,
+  "embodiment": "aloha-agilex",
+  "state_shape": [
+    14
+  ],
+  "camera_shapes": [
+    [
+      240,
+      320,
+      3
+    ],
+    [
+      240,
+      320,
+      3
+    ],
+    [
+      240,
+      320,
+      3
+    ]
+  ],
+  "step_limit": 400,
+  "denoiser": "optix",
+  "seconds": 46.830937853999785
+}

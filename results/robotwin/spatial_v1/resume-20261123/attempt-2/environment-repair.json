@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-23T18:05:36.556609+08:00",
+  "cause": "The frozen teacher environment lacked the HDF5 reader required by the new cache preparation",
+  "added_packages": [
+    "h5py==3.11.0"
+  ],
+  "removed_packages": [],
+  "validation": {
+    "h5py": "3.11.0",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu128",
+    "teacher_import": true,
+    "hdf5_read": true,
+    "cuda": true
+  },
+  "first_attempt_started_training": false,
+  "changes_to_model_or_data_code": false
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "corrected_cache_accepted": true,
+  "old_true_sampling_cache_rejected": true,
+  "wrong_target_checksum_rejected": true,
+  "target_tensors_modified": false,
+  "negative_fixture": "/home/ubuntu/robotwin_evaluations/spatial_corrected_alignment_v1/audit/cache-guard-negative"
+}

@@ -1,0 +1,12 @@
+{
+  "protocol.json": "4fdf192670f2829725c95d98fae0ccca22966634a02a1a2dc5af3b657add5a3f",
+  "tools/train_robotwin.py": "abf54b8105954dd1b95f4850cd40d32f06ca32c1b27e96dfc66bba920a67d7d3",
+  "tools/train_corrected_alignment.py": "27583a261c607c39423a496a52127bfc6284d95753fd6dba6f15ff14ecbe0709",
+  "tools/runtime_env.sh": "f79a0011aba1483d68562471a16dc8676330b4e6cfe4d790bd5eb81644d9509f",
+  "tools/audit_runtime_controls.py": "861dee65ef0655f690b643f3804e550764b3358b30112efd71b02c8e1e9172b0",
+  "tools/probe_teacher.py": "dce45200ee71058c023883a15efd5742ea6fa84f63824f66b0a4806b3ef2ed2a",
+  "tools/diagnose_spatial_alignment.py": "8c0fa2ec4a472d7263b8689e4a30f0719f8077d281aa0937774f228a8270feea",
+  "tools/model_runtime.py": "0426d9ef4ae438218c382599345ef13fd6cf258d57e6327d2e1585ab98810f1c",
+  "inputs/cases.json": "393939e7ef61c0e5670925767492bcc2222c969099a6640a3df3c602eec6c4d5",
+  "inputs/model-spec.json": "1376e9162965e8dcae0ef36fedb9c7517c0c85120c2f8d219260b714f12e0225"
+}

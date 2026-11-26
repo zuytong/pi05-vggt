@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-11-23",
+  "run_directory": "/data/pi_robotwin_vggt/experiments/spatial_diagnostics_v1",
+  "reference_run": "/data/pi_robotwin_vggt/experiments/spatial_v1",
+  "purpose": "Audit the ordinary and captured-visual action paths, action/alignment gradients, and patch-center correspondence before another training intervention",
+  "training_seeds": [42, 43],
+  "validation_selection": "First anchor of each of the first four distinct validation trajectories per task in the frozen manifest order",
+  "validation_anchors_per_task": 4,
+  "validation_noise": "fold_in(key(2718), original_validation_index)",
+  "historical_replay": "The original first training anchor and RNG of each seed; compute one ephemeral update without saving or changing weights",
+  "equivalence_states": ["initial", "B500", "C500"],
+  "gradient_states": ["initial", "C500"],
+  "gradient_views": "All three views at both states; each camera separately at C500, normalized to its one-third contribution to the actual auxiliary objective",
+  "strict_diagnostic_tolerances": {
+    "action_loss_atol": 0.000001,
+    "action_loss_rtol": 0.0001,
+    "action_sample_atol": 0.00001,
+    "action_sample_rtol": 0.00001,
+    "gradient_relative_l2": 0.001,
+    "gradient_cosine_minimum": 0.999
+  },
+  "tolerance_interpretation": "A strict mismatch is a diagnostic finding, not proof of a software defect; inspect compiler and BF16 effects before attributing causality",
+  "weights_to_diagnose": [0.1, 0.01],
+  "maximum_compute_seconds": 3600,
+  "minimum_free_bytes": 1073741824,
+  "write_checkpoint_tensors": false,
+  "modify_reference_sources_or_targets": false,
+  "new_simulation_episodes": 0,
+  "automatic_training": false,
+  "next_training_gate": "Review equivalence, gradient and grid findings before a single-factor intervention; no blind hyperparameter sweep"
+}

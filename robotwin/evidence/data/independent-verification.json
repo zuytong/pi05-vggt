@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "episodes": 60,
+  "split_counts": {
+    "pick_dual_bottles": {
+      "train": 20,
+      "validation": 10
+    },
+    "stack_bowls_two": {
+      "train": 20,
+      "validation": 10
+    }
+  },
+  "anchors": {
+    "train": 100,
+    "validation": 20
+  },
+  "teacher_files_verified": 120,
+  "data_manifest_sha256": "8c930d2bf5a70b28fb4b8ae30705dfc0b26a2a59c29e3948c853fc8411a624b0"
+}

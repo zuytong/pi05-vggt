@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-24T21:07:16+0800",
+  "exit_code": 0,
+  "primary_records": 300,
+  "new_records": 260,
+  "unique_initial_states": 100,
+  "videos_and_traces_verified": 300,
+  "locked_inputs": 81,
+  "checkpoint_sha256": {
+    "B43": "f3e8a886aa026e6ecebc005d6f4f431a988af256eb23dc167b2aca84f2b84e3c",
+    "C_0_1_43": "8d77c671e20f785b3f5a9ca3c18704f663969a60c5369244a0f2e1990b94182a",
+    "C_0_01_43": "3c13096db32a0b1e8c3c1cf80a7ab8bcdeb93e11ca5d01d0dadc8d0f1c0326a9"
+  },
+  "verification_seconds": 26.94715452194214
+}

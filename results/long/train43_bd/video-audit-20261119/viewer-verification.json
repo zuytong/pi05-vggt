@@ -1,0 +1,30 @@
+{
+  "html_video_elements": 440,
+  "case_count": 110,
+  "checked_links": 553,
+  "missing_links": [],
+  "script_syntax": "passed",
+  "filter_and_seek_checks": [
+    {
+      "filter": "all",
+      "count": "110 / 110"
+    },
+    {
+      "filter": "D",
+      "count": "57 / 110"
+    },
+    {
+      "filter": "D/task8",
+      "count": "24 / 110"
+    },
+    {
+      "filter": "D/task8/grasp",
+      "count": "16 / 110"
+    },
+    {
+      "seekFrame": 210,
+      "resultSeconds": 21
+    }
+  ],
+  "browser_rendering": "not verified; Edge preview process exited with access violation"
+}

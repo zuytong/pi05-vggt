@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100000,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100001,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100002,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100003,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100004,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100005,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100006,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100007,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100008,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "pick_dual_bottles",
+      "seed": 100009,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100000,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100001,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100002,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100003,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100004,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100009,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100011,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100014,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100015,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    },
+    {
+      "task": "stack_bowls_two",
+      "seed": 100016,
+      "geometry_max_abs_difference": 0.0,
+      "initial_rgb_matches": true
+    }
+  ]
+}

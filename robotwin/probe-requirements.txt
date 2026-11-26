@@ -1,0 +1,10 @@
+sapien==3.0.0b1
+setuptools==69.5.1
+numpy==1.26.4
+pillow==10.4.0
+trimesh==4.4.3
+requests==2.32.3
+remotezip==0.12.3
+h5py==3.11.0
+opencv-python-headless==4.10.0.84
+opencv-python==4.10.0.84

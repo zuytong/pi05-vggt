@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-23T21:12:43.400355+08:00",
+  "complete": true,
+  "model_case_records": 220,
+  "unique_initial_states": 40,
+  "technical_errors": 0,
+  "archive_checksums_verified": 3,
+  "source_sha256": {
+    "analyze_all_results.py": "9d1d49f8608671246ee80ba3c73de36c7b74dc61185ebf3fcd63219d2b07c82b",
+    "plot_all_results.py": "300a95c8974392f6b110842fbe5e10fde095947ca9f458bdeb876f0d8f7f4072",
+    "extract_spatial_comparison_frames.py": "3332452cc1c62f3b18c77ffe9ec079aee4207b2d131a26d0de0e7d200c3ca625"
+  },
+  "output_sha256": {
+    "analysis-environment.json": "aba418fa73be62a8129d4572d718d8e7eac2ae5312dc88b6e0b3b57193ba8d96",
+    "analysis.json": "78f3cd44c9f42cc6b0a50240b34062c36d3cb173df282f769dd4b31098f12c3a",
+    "case-tables.md": "85330cac3335a6ef3a9fdf2965a2ae54d693afca74cf243617dca88965bb417d",
+    "RoboTwin_\u5168\u90e8\u5b9e\u9a8c\u5bf9\u6bd4\u4e0e\u4e0b\u4e00\u6b65\u5efa\u8bae.md": "f399b50de13948976a6af69bfe3f14fcbb2cf27ccbe572c1bda61418f53cae84",
+    "spatial-training-losses.png": "026a2bc3959f69e5f7ea4ccdef1e3e9ab48a4fd0db2abb5265e075eae0f913db",
+    "spatial-training-losses.svg": "3f7d658f189cdba3825028bbdb791a453ffc23652e204dc1b2f6994115a0c516",
+    "success-rates.png": "af3b87dae135c9f784fffd7dbedbbedbdf94c42c58c092206f46ad9cb870038a",
+    "success-rates.svg": "85f19083d9f0cf1de0911e981719f41bcaf54b777511bdc98db8c031509c3a5d"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "condition": "B42",
+  "episodes": 20,
+  "successes": 11,
+  "case_catalog_sha256": "84befc5234d542a9f0c0a3ab96e8f163a400fa683f8bf687567093f0b178de4b"
+}

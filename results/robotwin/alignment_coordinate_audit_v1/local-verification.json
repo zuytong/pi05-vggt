@@ -1,0 +1,342 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-25T16:53:14.439447+08:00",
+  "server_archive_sha256": "5b7b1835225127ecb295043128dbced15c68a60edd74289c9c263e09ad3d8f96",
+  "archive_files_verified": 64,
+  "source_snapshots_verified": 18,
+  "current_audit_source_sha256": "96847ecc8110c190d25534124397a802d52f752bde9ae551f3ab64cea01039c9",
+  "all_four_mode_reports_passed": true,
+  "all_four_teacher_replays_exact": true,
+  "new_report_local_links_checked": 22,
+  "python_syntax_files_checked": 2,
+  "plot_png_size": [
+    2140,
+    1609
+  ],
+  "plot_svg_xml_valid": true,
+  "plot_visually_reviewed": true,
+  "training_runs": 0,
+  "new_policy_rollouts": 0,
+  "server_evidence_files": [
+    {
+      "file": "audit-verification.json",
+      "sha256": "96b2c1c3319e2449b66f14b66b263f6a7b9be934f7d5ab747928252e3dce96e6",
+      "bytes": 2966
+    },
+    {
+      "file": "feature-audit.json",
+      "sha256": "a0be375ea30487789ee8596c5776a3dfeaf724cd0168fac8b133a344eeb65fc4",
+      "bytes": 6458
+    },
+    {
+      "file": "features.log",
+      "sha256": "f54e68d402b8b1484d9e8581eb40f223070c4d13b572130e61ca21536b9a395c",
+      "bytes": 4435
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000001_0114_cam_head_raw.png",
+      "sha256": "bb9118c2a0c074f69091a683e342436547cef0347526c6a17eb83a749989b26c",
+      "bytes": 48028
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000001_0114_cam_head_student.png",
+      "sha256": "c8a960500de692f4e01939e49f4821d65fa9db45acca7042da03102c674785cc",
+      "bytes": 28092
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000001_0114_cam_left_wrist_raw.png",
+      "sha256": "e0abadae9acf3d30bdea600eab731f07d43d95a2deecff320b88383af88ed24f",
+      "bytes": 17783
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000001_0114_cam_left_wrist_student.png",
+      "sha256": "a762e7d682159f83a9b3f68e1b83edb181e8a49aeb88bf698e987627778ccabe",
+      "bytes": 11393
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000001_0114_cam_right_wrist_raw.png",
+      "sha256": "16c063125869832117144abd0d326b51ad2920b4be025815133115229bcf3975",
+      "bytes": 23496
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000001_0114_cam_right_wrist_student.png",
+      "sha256": "b984c7ab204d7a95a832499556db8bace5caa55d141ed74bc67230ff5f3e7399",
+      "bytes": 15714
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000031_0112_cam_head_raw.png",
+      "sha256": "8740e139b3dc9ad2d64d1d16f5606c81a80b70b7c60bdb5189750df16c5e7a4e",
+      "bytes": 58392
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000031_0112_cam_head_student.png",
+      "sha256": "52dccecfac33e4aac9a633ded516331ec4183e12aa8c461349cbddb5725a96dc",
+      "bytes": 33758
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000031_0112_cam_left_wrist_raw.png",
+      "sha256": "8d5b5a855464a7d9dabeec4733ad0641de0e5e034205c2c8f6104328e6b0a133",
+      "bytes": 27656
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000031_0112_cam_left_wrist_student.png",
+      "sha256": "6df053ba6be8e010bdbe69c87cba97fb7706c479874221e2b8600aa104085ea7",
+      "bytes": 18272
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000031_0112_cam_right_wrist_raw.png",
+      "sha256": "2b13feffaa250b2a855e6011edfbba0dfaef3629a9bce38730bcdea9d1d66060",
+      "bytes": 19020
+    },
+    {
+      "file": "images/blocks_ranking_size_episode_0000031_0112_cam_right_wrist_student.png",
+      "sha256": "d5fcd4da70173dab64d6d3b79aaa78e8885547b7068640faef7388633d0c24ea",
+      "bytes": 12362
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_head_raw.png",
+      "sha256": "912981381c1822653b9cc6b81c7c853345f8f5b2b45142b0d82e6ddf324705fa",
+      "bytes": 56950
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_head_square.png",
+      "sha256": "7a7a2945214a90304fb93fdc4a1fed429ee23dad9cc66f5f2d25424d4cf7ad43",
+      "bytes": 57449
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_head_student.png",
+      "sha256": "d078d79cb05989c3ff61a5868c60930472214d9b2d54920508f705f8e885d0b8",
+      "bytes": 32901
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_head_teacher.png",
+      "sha256": "a6350b74bbb4dfc6667c50a34b65b13b43b234b7f7e0ff490e910e9208449489",
+      "bytes": 112783
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_left_wrist_raw.png",
+      "sha256": "f77b43bb30d9a6556f7eda08603462f9cdb95c045a0c120caf4cf9f0eae5d1fe",
+      "bytes": 21201
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_left_wrist_square.png",
+      "sha256": "02e316bc6b54d8dfe45ff0e6115c17f40b27b589ce3b99e0b69d872820823879",
+      "bytes": 21547
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_left_wrist_student.png",
+      "sha256": "d6326364aa91bc757a272c95f8f433621cd43349529f429077658a92e8f0c400",
+      "bytes": 13082
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_left_wrist_teacher.png",
+      "sha256": "4972b5d8b97533398bf5448389566a916dcae284559f0de119ce6d3fea33fed4",
+      "bytes": 38555
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_right_wrist_raw.png",
+      "sha256": "e66d7bfd787b991332207d62eb6cf01d113c6d22fac333c8567ccc42bb02243f",
+      "bytes": 31641
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_right_wrist_square.png",
+      "sha256": "ddcf3bd676a9a5630b7ebe331e7c146dde7cba506bfab61fe7b343a674c3b66b",
+      "bytes": 32078
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_right_wrist_student.png",
+      "sha256": "f5a64c9e05ba657497ba0bfe8fca4d86f1f3e7eceb110fdd15c59c11c1c69336",
+      "bytes": 20830
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000001_0123_cam_right_wrist_teacher.png",
+      "sha256": "12cdf618a634d5ec8e4dd173900f33b57fad92095e7bbeb5f1308e04937be092",
+      "bytes": 56231
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000032_0115_cam_head_raw.png",
+      "sha256": "076f594e3abc36f3f665f36b094c876e9adf0d0b7e0e95948dc97b1a15cefb4e",
+      "bytes": 60343
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000032_0115_cam_head_student.png",
+      "sha256": "a2b845ae99ba823c6df71f2b28a78886343b8b665641b4ba1a63ebb6452e5926",
+      "bytes": 34497
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000032_0115_cam_left_wrist_raw.png",
+      "sha256": "a5ebf3a4a7eff0045fe2d5ff56afacda7a14ccea3c4ce88111533fd8d3ec8524",
+      "bytes": 31673
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000032_0115_cam_left_wrist_student.png",
+      "sha256": "01561bdeb5c0598da32cb7e0e40ffab70ca3d8f83a6ce0dd96d48c927eff9b19",
+      "bytes": 20764
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000032_0115_cam_right_wrist_raw.png",
+      "sha256": "8a171bf35bfa2a5905253e0629ab54e98054e2ed4b60607d21d16fcdf65a3af3",
+      "bytes": 16202
+    },
+    {
+      "file": "images/stack_blocks_three_episode_0000032_0115_cam_right_wrist_student.png",
+      "sha256": "feb9be1fe0eea9481434a2622128d63a0f3e7b4828bbdb8804c4ffce42d375db",
+      "bytes": 10598
+    },
+    {
+      "file": "initial-probe/audit_visual_coordinates.py",
+      "sha256": "b9ed9aa7e14ead5a7cc4b0b1aa04b344dbcaf6e24ea5a3735b287247b03a90d3",
+      "bytes": 19296
+    },
+    {
+      "file": "initial-probe/input-audit.json",
+      "sha256": "a63189b3c4a32948b88f68d144f07d1a22f9924c3ed6e60fc3ab0a293ae3a03e",
+      "bytes": 54367
+    },
+    {
+      "file": "initial-probe/student.log",
+      "sha256": "eda7b034e692df80f79a6f23765ed94a55c9b77c35d8c6eb035e5c2e44d38bdf",
+      "bytes": 651
+    },
+    {
+      "file": "initial-probe/teacher-audit.json",
+      "sha256": "d332fb47b1fb5d502ead1c84321868029e915d50931b600761425e49487a4063",
+      "bytes": 57344
+    },
+    {
+      "file": "input-audit.json",
+      "sha256": "147dcd7c33d64811c6ffcb621599028f8492373feea1c07e9ce8fe46d0433e76",
+      "bytes": 54521
+    },
+    {
+      "file": "inputs.log",
+      "sha256": "3a4782d6942bd90ff88d14fa4b5b7a74a6d11c1cb9ac411f08dc3aa198b27613",
+      "bytes": 696
+    },
+    {
+      "file": "probe-samples.json",
+      "sha256": "bbf3e797000ccab856e8cb7299d27443f4ad682cd1333c1f30c3d2a55d062f21",
+      "bytes": 1444
+    },
+    {
+      "file": "protocol.json",
+      "sha256": "344e6136e48715e6fb7b301da1ba35225899da22dc7c125e360e06c6b827e2cb",
+      "bytes": 1277
+    },
+    {
+      "file": "sources/data/pi_libero/openpi/packages/openpi-client/src/openpi_client/image_tools.py",
+      "sha256": "d48b4bd7f44e79fe6db8a8e07c9161144fa250be686e1245014a8b47e6171977",
+      "bytes": 2426
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/experiments/spatial_low_alignment_v1/tools/train_low_alignment.py",
+      "sha256": "27583a261c607c39423a496a52127bfc6284d95753fd6dba6f15ff14ecbe0709",
+      "bytes": 7730
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/experiments/spatial_v1/tools/cache_teacher.py",
+      "sha256": "75715fdf7c43975f5a943a767ab3e68fc09d1e5f2eab546d0ba86c966df8ee94",
+      "bytes": 5232
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/experiments/spatial_v1/tools/model_runtime.py",
+      "sha256": "0426d9ef4ae438218c382599345ef13fd6cf258d57e6327d2e1585ab98810f1c",
+      "bytes": 6413
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/experiments/spatial_v1/tools/probe_teacher.py",
+      "sha256": "dce45200ee71058c023883a15efd5742ea6fa84f63824f66b0a4806b3ef2ed2a",
+      "bytes": 5826
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/experiments/spatial_v1/tools/train_robotwin.py",
+      "sha256": "abf54b8105954dd1b95f4850cd40d32f06ca32c1b27e96dfc66bba920a67d7d3",
+      "bytes": 7742
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/overlay/openpi/models/gemma.py",
+      "sha256": "cda70b30efb4cc7aa047dbf89ca1b7242ff1f8a4badb4c3a886fb42c1463f4a5",
+      "bytes": 17439
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/overlay/openpi/models/model.py",
+      "sha256": "0d74bc1d8f4623ac3d8e543710b8bf75f9b95e588a3ebf6127c659e001385cff",
+      "bytes": 12270
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/overlay/openpi/models/pi0.py",
+      "sha256": "7414b8452cd03364d9a2fe9c2d75fc299032331995181c12fd05f6ffca1362e6",
+      "bytes": 13105
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/overlay/openpi/models/siglip.py",
+      "sha256": "14b4df0be280d5769fb0dc31a40cde27525dbb1980cc998c28475d62fa3cad32",
+      "bytes": 12078
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/overlay/openpi/policies/aloha_policy.py",
+      "sha256": "50d7ad972d80142ecb0f03b0780dacfd3af212946f4c9aac31a204b02db4543d",
+      "bytes": 7543
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/overlay/openpi/shared/image_tools.py",
+      "sha256": "0f8fcb355288119e56acb56d550c1cc1f3a9edddceb0dc5b319f955943ef7767",
+      "bytes": 4665
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/overlay/openpi/training/config.py",
+      "sha256": "c34231f888dba5dc981d808765b3d98775ab845b04313bf53fcecd567c520b0d",
+      "bytes": 44594
+    },
+    {
+      "file": "sources/data/pi_robotwin_vggt/overlay/openpi/transforms.py",
+      "sha256": "a1b94e9e72849a18834778f229c6bb389a495eb7fbe0aa800edea728b9424ff4",
+      "bytes": 15752
+    },
+    {
+      "file": "sources/data/pi_vggt_sf/sources/vggt/vggt/layers/patch_embed.py",
+      "sha256": "c2543ec293951d081db662b2125027625f6e632971630facaa7f911c2377d335",
+      "bytes": 2794
+    },
+    {
+      "file": "sources/data/pi_vggt_sf/sources/vggt/vggt/layers/vision_transformer.py",
+      "sha256": "857932a5a7cf8fa062535464b4831493544715cdfb729648a83a10098a5eae87",
+      "bytes": 15075
+    },
+    {
+      "file": "sources/data/pi_vggt_sf/sources/vggt/vggt/models/aggregator.py",
+      "sha256": "c994d7231eda2380f208355a64bce3cd7c4b97ef06393355e632415bfc1513e5",
+      "bytes": 13387
+    },
+    {
+      "file": "sources/data/pi_vggt_sf/sources/vggt/vggt/models/vggt.py",
+      "sha256": "dbc92d6214882161d9042b1bc60cc932a9fd6bb609fc913d14906328f7833607",
+      "bytes": 4862
+    },
+    {
+      "file": "student-audit.json",
+      "sha256": "d55951c8fe014950b96f774725c061863f2c4986a9fe3e7035627c623866e8cc",
+      "bytes": 4039
+    },
+    {
+      "file": "student.log",
+      "sha256": "04b1947fa70a4ce51ef32b195958384c4aed03029a6367994f2a197d50e55eb7",
+      "bytes": 936
+    },
+    {
+      "file": "teacher-audit.json",
+      "sha256": "0f1702ca7094c5999705f074bf0c2723732c7980d51ec5f7ed442c4b89468d66",
+      "bytes": 57344
+    },
+    {
+      "file": "teacher.log",
+      "sha256": "af1c14bb292c31a4a2f3342eb9d066c6e1665752c0eaacf5444ac10ec1f8ec2e",
+      "bytes": 1783
+    },
+    {
+      "file": "tools/audit_visual_coordinates.py",
+      "sha256": "96847ecc8110c190d25534124397a802d52f752bde9ae551f3ab64cea01039c9",
+      "bytes": 20381
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "training_controls_passed": true,
+  "training": {
+    "B": {
+      "passed": true,
+      "group": "B",
+      "steps": 50,
+      "seed": 42,
+      "initial_adapter_sha256": "7fefa8cd71da6438c798a1ac76262232f2d8055324fc1adf11d309666a3288d5",
+      "initial_projector_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+      "frozen_unchanged": true,
+      "order_sha256": "b850c3037649a7533e435eda865e17e74cc1b0f298c5c483c1b8a4825368572c",
+      "sample_sequence_sha256": "7364cad92e4a3b1e858c53c250ddca00233757a972dc683c5fd323de1d11cb56",
+      "alignment_student_gradient": null,
+      "validation_action_loss": 0.0006762755354429828,
+      "dataset_manifest_sha256": "8c930d2bf5a70b28fb4b8ae30705dfc0b26a2a59c29e3948c853fc8411a624b0",
+      "seconds": 125.02141310700245
+    },
+    "C": {
+      "passed": true,
+      "group": "C",
+      "steps": 50,
+      "seed": 42,
+      "initial_adapter_sha256": "7fefa8cd71da6438c798a1ac76262232f2d8055324fc1adf11d309666a3288d5",
+      "initial_projector_sha256": "d8b5ea4dfdf0859f9b4a39d10948bccec0324bdf3fc6b5830ee91ab06d1f473b",
+      "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+      "frozen_unchanged": true,
+      "order_sha256": "b850c3037649a7533e435eda865e17e74cc1b0f298c5c483c1b8a4825368572c",
+      "sample_sequence_sha256": "7364cad92e4a3b1e858c53c250ddca00233757a972dc683c5fd323de1d11cb56",
+      "alignment_student_gradient": 0.005633706226944923,
+      "validation_action_loss": 0.0006977399032621178,
+      "dataset_manifest_sha256": "8c930d2bf5a70b28fb4b8ae30705dfc0b26a2a59c29e3948c853fc8411a624b0",
+      "seconds": 161.08261600400147
+    },
+    "D": {
+      "passed": true,
+      "group": "D",
+      "steps": 50,
+      "seed": 42,
+      "initial_adapter_sha256": "7fefa8cd71da6438c798a1ac76262232f2d8055324fc1adf11d309666a3288d5",
+      "initial_projector_sha256": "d8b5ea4dfdf0859f9b4a39d10948bccec0324bdf3fc6b5830ee91ab06d1f473b",
+      "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+      "frozen_unchanged": true,
+      "order_sha256": "b850c3037649a7533e435eda865e17e74cc1b0f298c5c483c1b8a4825368572c",
+      "sample_sequence_sha256": "7364cad92e4a3b1e858c53c250ddca00233757a972dc683c5fd323de1d11cb56",
+      "alignment_student_gradient": 0.00563989719375968,
+      "validation_action_loss": 0.0006701103000523289,
+      "dataset_manifest_sha256": "8c930d2bf5a70b28fb4b8ae30705dfc0b26a2a59c29e3948c853fc8411a624b0",
+      "seconds": 163.48679889100094
+    }
+  },
+  "adapter_sha256": {
+    "B": "8b068192e844448e897f67abfe542e109610bdbb67977b8e26d102f3c9db84f8",
+    "C": "017dd4fb9f2b421f88e8275bb28f3c1c2d151c3459bde0c61eed68b7db0a215c",
+    "D": "8315ef1a6d394250a1e6cf928a76d295386577e8747c6cc0bda83acc392f5fe9"
+  },
+  "by_task": {
+    "pick_dual_bottles": {
+      "episodes_per_group": 10,
+      "successes": {
+        "B": 9,
+        "C": 9,
+        "D": 9
+      },
+      "comparisons": {
+        "C-B": {
+          "gains": 0,
+          "losses": 0,
+          "difference_percentage_points": 0.0
+        },
+        "D-C": {
+          "gains": 0,
+          "losses": 0,
+          "difference_percentage_points": 0.0
+        },
+        "D-B": {
+          "gains": 0,
+          "losses": 0,
+          "difference_percentage_points": 0.0
+        }
+      }
+    },
+    "stack_bowls_two": {
+      "episodes_per_group": 10,
+      "successes": {
+        "B": 8,
+        "C": 10,
+        "D": 10
+      },
+      "comparisons": {
+        "C-B": {
+          "gains": 2,
+          "losses": 0,
+          "difference_percentage_points": 20.0
+        },
+        "D-C": {
+          "gains": 0,
+          "losses": 0,
+          "difference_percentage_points": 0.0
+        },
+        "D-B": {
+          "gains": 2,
+          "losses": 0,
+          "difference_percentage_points": 20.0
+        }
+      }
+    },
+    "all": {
+      "episodes_per_group": 20,
+      "successes": {
+        "B": 17,
+        "C": 19,
+        "D": 19
+      },
+      "comparisons": {
+        "C-B": {
+          "gains": 2,
+          "losses": 0,
+          "difference_percentage_points": 10.0
+        },
+        "D-C": {
+          "gains": 0,
+          "losses": 0,
+          "difference_percentage_points": 0.0
+        },
+        "D-B": {
+          "gains": 2,
+          "losses": 0,
+          "difference_percentage_points": 10.0
+        }
+      }
+    }
+  },
+  "evaluation_controls_passed": true,
+  "identical_initial_rgb_cases": 20,
+  "scope": "Ten cases per task, one training seed, one policy seed; exploratory pipeline check"
+}

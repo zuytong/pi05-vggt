@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "sha256": {
+    "analysis.json": "fd9dbdd625649b90f8a3776939db033b7b6d4998bcab54d8b6fffeb8337d08d6",
+    "diagnostics.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "launch-verification.json": "ff0a220d069ffa6a2b22ee6acd1fda36b2941c94a283ec028579cf5f618afc87",
+    "logs/equivalence-42.log": "0aa577a954ff806393dbd7d5a2bd22f94fbe3a74a32958dfb631b24eac5543b0",
+    "logs/equivalence-43.log": "a794b89516a3599a96a9c2c5fcf600c8da3781a65eaeb91fda511ece98845285",
+    "logs/gradients-42.log": "3fcaecefb43d99e8974b3efde9e7437abb5ef7cd203f02608b7dc2ce4935f2db",
+    "logs/gradients-43.log": "314600508b154bdca6122d8b112461eb300fa5b57149e2e2443aba30bb3de69f",
+    "logs/launch.log": "45541d619cb5b17c0a16e052a5c2dd5e01bee0ec3ab6305f0763cb4da70a876a",
+    "logs/summary.log": "a87f932481889f45bda6dc2cefa5bb936e97a7ecc377962883ab7ce575efe192",
+    "patch-grid-probe.json": "9808d522302eb97644891e93b52cbcd07df8a09275120d02e132511dc2f23a3f",
+    "protocol.json": "70f9224c5b9e1a4b20e0d292f7e0e6afa4b3cfaad6f2950ddaaac9d7a6df8183",
+    "seed42/equivalence/first-update-replay.json": "2574749f836697ea66ecf544e280908418331a0e99ac0f6bb10754267863a587",
+    "seed42/equivalence/records.jsonl": "cb6a42169625dcb5a0fb6ab7fb1713cc1d2605806cbe8fcc31ad3ef62fa524cf",
+    "seed42/equivalence/verification.json": "ebbda94b72a257da63a6dfab8029af80d4741164f6a255aa7a3034fed09038bc",
+    "seed42/gradients/records.jsonl": "0bef891b047a9fd9a8e95a1898e89e81bff03455bc6b651a0d545effd43597ca",
+    "seed42/gradients/verification.json": "4955a47d0a402bb03f5fb427aa2164241ed01b9e76ebe667c74a37fe12610361",
+    "seed43/equivalence/first-update-replay.json": "f26b14e995dba889609f9437a3dccd7a6616797cfb1474c7555ab442488c902d",
+    "seed43/equivalence/records.jsonl": "713e07edbc205f2e39aa4d6d92ae8083deeed66f82596fad202c513c629de7cf",
+    "seed43/equivalence/verification.json": "a2e9cdf806f20ba3e3fdda2b8e37213f09265b4a9dc085af380480177efee060",
+    "seed43/gradients/records.jsonl": "9e25bd532155dc51f8e62cc56c7cc025e2edcec8cf0b517e4b8389541ed1c789",
+    "seed43/gradients/verification.json": "74dbea9c6ae7a70df8fd900cb17077891dfff043351400647415a978cbd7b0d3",
+    "status.txt": "42d1b583d2d879010b8f1bce065eb33c1b94b6c6149ae5b531d1473899fd631d",
+    "tools/alignment-diagnostics-protocol.json": "70f9224c5b9e1a4b20e0d292f7e0e6afa4b3cfaad6f2950ddaaac9d7a6df8183",
+    "tools/diagnose_spatial_alignment.py": "8c0fa2ec4a472d7263b8689e4a30f0719f8077d281aa0937774f228a8270feea",
+    "tools/run_alignment_diagnostics.sh": "d9c26f42e62a55545f6c75218243a0482ac50b23bc3116b8e22f7bc6fed5916e",
+    "tools/source-sha256.json": "dacc734de7d3d9794756012dca0304f2712babcbd4aa8e61c8a5a2c80fa33ebb",
+    "tools/summarize_alignment_diagnostics.py": "f22209b366cbeb2d359f7313676b7c3ff06513a964f35c50873240fd789e2ad1"
+  }
+}

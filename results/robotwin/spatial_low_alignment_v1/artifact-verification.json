@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-23T21:58:44.747771+08:00",
+  "training_updates_verified": 1000,
+  "validation_records_verified": 240,
+  "new_checkpoints_backed_up": 2,
+  "new_rollouts": 0,
+  "report_links_verified": true,
+  "files_sha256": {
+    "alignment-diagnostics.png": "4f22a4254ff0304f41b9115bf45b2648c13c0fb7c3dc111d6bb5e38ebb7ae3d1",
+    "alignment-diagnostics.svg": "4ff99f57e11afb4c2931f4261571940c8381bb1e5316f87cab0a4f34a1d96518",
+    "archive-verification.json": "24df4c154bf51bab8ea781895100ba978598c5ed65ae1330a587c138f40200af",
+    "collection-manifest.json": "e9baafbe942f8f87ac0b081244f851858b5573df5875e8015af5a55a697b133e",
+    "comparison.json": "84f6bacb72bdad3861b92276fe7efe4094ff19058e6c5c44b87b6231fc5f0e23",
+    "independent-verification.json": "c9abc586884391efcf8f335030602ec3886a1d61863082ec9dbb77eff27660ee",
+    "launch-verification.json": "c25c8c02e3be6ad97e782962dcaa6fc75b78ce89ab9283d740156bbf67f7ef54",
+    "protocol.json": "1396b17f57752403209ca406a7098841181986c45226602bdfc23c429a310df4",
+    "server-final-verification.json": "7b0814dd2b28a93875b36005c854a12943b18b8e9a08305c5e78c1c38c4068c8",
+    "status.txt": "9ff3d562065e6ee09333be8ae70c93d3a8cccdb1b4e19ae0cfec72b4645ba7f5",
+    "validation-samples.jsonl": "8d67c314b6cacd687fc2d98c23f2a726bd5ad9936c105d795cae97632f9f5302",
+    "validation.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "\u5bf9\u9f50\u8bca\u65ad\u4e0e\u4f4e\u6743\u91cd\u9a8c\u8bc1.md": "82ed60bd0f0b24030b8be2de071b8554c32980d2d072282b520d3f3cf0e239cd"
+  }
+}

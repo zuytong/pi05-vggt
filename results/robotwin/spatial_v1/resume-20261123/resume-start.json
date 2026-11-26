@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-11-23T18:02:13.926022+08:00",
+  "maximum_finish_at": "2026-11-23T21:22:04.926022+08:00",
+  "session": "robotwin_spatial_resume",
+  "log": "/data/pi_robotwin_vggt/experiments/spatial_v1/logs/resume-20261123.launch.log",
+  "baseline_reused": true,
+  "additional_episodes": 80,
+  "training_groups": [
+    "B",
+    "C"
+  ],
+  "training_seeds": [
+    42,
+    43
+  ],
+  "updates": 500
+}

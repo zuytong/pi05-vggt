@@ -1,0 +1,240 @@
+{
+  "passed": true,
+  "training_seed": 43,
+  "unique_initial_states": 20,
+  "new_episodes": 20,
+  "by_task": {
+    "stack_blocks_three": {
+      "episodes_per_condition": 10,
+      "successes": {
+        "B43": 8,
+        "C_0_1_43": 8,
+        "C_0_01_43": 8
+      },
+      "success_rate_percent": {
+        "B43": 80.0,
+        "C_0_1_43": 80.0,
+        "C_0_01_43": 80.0
+      },
+      "paired_comparisons": {
+        "C_0_1_43-B43": {
+          "gains": [
+            [
+              "stack_blocks_three",
+              300002
+            ]
+          ],
+          "losses": [
+            [
+              "stack_blocks_three",
+              300003
+            ]
+          ],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p_exploratory": 1.0
+        },
+        "C_0_01_43-B43": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p_exploratory": 1.0
+        },
+        "C_0_01_43-C_0_1_43": {
+          "gains": [
+            [
+              "stack_blocks_three",
+              300003
+            ]
+          ],
+          "losses": [
+            [
+              "stack_blocks_three",
+              300002
+            ]
+          ],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p_exploratory": 1.0
+        }
+      }
+    },
+    "blocks_ranking_size": {
+      "episodes_per_condition": 10,
+      "successes": {
+        "B43": 7,
+        "C_0_1_43": 5,
+        "C_0_01_43": 6
+      },
+      "success_rate_percent": {
+        "B43": 70.0,
+        "C_0_1_43": 50.0,
+        "C_0_01_43": 60.0
+      },
+      "paired_comparisons": {
+        "C_0_1_43-B43": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300006
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300001
+            ],
+            [
+              "blocks_ranking_size",
+              300003
+            ],
+            [
+              "blocks_ranking_size",
+              300004
+            ]
+          ],
+          "difference_percentage_points": -20.0,
+          "exact_mcnemar_two_sided_p_exploratory": 0.625
+        },
+        "C_0_01_43-B43": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300006
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300000
+            ],
+            [
+              "blocks_ranking_size",
+              300004
+            ]
+          ],
+          "difference_percentage_points": -10.0,
+          "exact_mcnemar_two_sided_p_exploratory": 1.0
+        },
+        "C_0_01_43-C_0_1_43": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300001
+            ],
+            [
+              "blocks_ranking_size",
+              300003
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300000
+            ]
+          ],
+          "difference_percentage_points": 10.0,
+          "exact_mcnemar_two_sided_p_exploratory": 1.0
+        }
+      }
+    },
+    "all": {
+      "episodes_per_condition": 20,
+      "successes": {
+        "B43": 15,
+        "C_0_1_43": 13,
+        "C_0_01_43": 14
+      },
+      "success_rate_percent": {
+        "B43": 75.0,
+        "C_0_1_43": 65.0,
+        "C_0_01_43": 70.0
+      },
+      "paired_comparisons": {
+        "C_0_1_43-B43": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300006
+            ],
+            [
+              "stack_blocks_three",
+              300002
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300001
+            ],
+            [
+              "blocks_ranking_size",
+              300003
+            ],
+            [
+              "blocks_ranking_size",
+              300004
+            ],
+            [
+              "stack_blocks_three",
+              300003
+            ]
+          ],
+          "difference_percentage_points": -10.0,
+          "exact_mcnemar_two_sided_p_exploratory": 0.6875
+        },
+        "C_0_01_43-B43": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300006
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300000
+            ],
+            [
+              "blocks_ranking_size",
+              300004
+            ]
+          ],
+          "difference_percentage_points": -5.0,
+          "exact_mcnemar_two_sided_p_exploratory": 1.0
+        },
+        "C_0_01_43-C_0_1_43": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300001
+            ],
+            [
+              "blocks_ranking_size",
+              300003
+            ],
+            [
+              "stack_blocks_three",
+              300003
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300000
+            ],
+            [
+              "stack_blocks_three",
+              300002
+            ]
+          ],
+          "difference_percentage_points": 5.0,
+          "exact_mcnemar_two_sided_p_exploratory": 1.0
+        }
+      }
+    }
+  },
+  "checkpoint_sha256": {
+    "B43": "f3e8a886aa026e6ecebc005d6f4f431a988af256eb23dc167b2aca84f2b84e3c",
+    "C_0_1_43": "8d77c671e20f785b3f5a9ca3c18704f663969a60c5369244a0f2e1990b94182a",
+    "C_0_01_43": "3c13096db32a0b1e8c3c1cf80a7ab8bcdeb93e11ca5d01d0dadc8d0f1c0326a9"
+  }
+}

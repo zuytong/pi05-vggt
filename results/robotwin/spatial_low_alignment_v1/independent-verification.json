@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "training_updates_verified": 1000,
+  "validation_rows_verified": 240,
+  "validation_anchors": 40,
+  "validation_trajectories": 20,
+  "means": {
+    "42": {
+      "B": 0.000635368068014941,
+      "C_0_1": 0.000898596970091603,
+      "C_0_01": 0.0006673650941593223
+    },
+    "43": {
+      "B": 0.0004892842271146947,
+      "C_0_1": 0.0009465583651035558,
+      "C_0_01": 0.0005044809263381467
+    }
+  },
+  "weight_backups": {
+    "42": {
+      "path": "E:\\AAAwork\\PI_study\\RoboTwin_Alignment_Backup_20261123\\spatial_low_alignment_v1\\seed42\\train-C\\adapters_0500.npz",
+      "sha256": "0ae6b1d7b16ee836f273c74a706cadd1c900883f3d367c2246bdf90ddd0e87b4",
+      "bytes": 359638694
+    },
+    "43": {
+      "path": "E:\\AAAwork\\PI_study\\RoboTwin_Alignment_Backup_20261123\\spatial_low_alignment_v1\\seed43\\train-C\\adapters_0500.npz",
+      "sha256": "3c13096db32a0b1e8c3c1cf80a7ab8bcdeb93e11ca5d01d0dadc8d0f1c0326a9",
+      "bytes": 359638694
+    }
+  },
+  "candidate_for_fresh_case_rollout_review": true,
+  "new_rollout_episodes": 0
+}

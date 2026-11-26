@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/data/pi_robotwin_vggt/experiments/spatial_v1/recovery/stop_after_spatial_baseline.py", line 115, in <module>
+    main()
+  File "/data/pi_robotwin_vggt/experiments/spatial_v1/recovery/stop_after_spatial_baseline.py", line 81, in main
+    stopped["original_worker"]=stop_session("robotwin_spatial","run_spatial_v1.sh")
+  File "/data/pi_robotwin_vggt/experiments/spatial_v1/recovery/stop_after_spatial_baseline.py", line 34, in stop_session
+    raise ValueError("A named session is running an unexpected command")
+ValueError: A named session is running an unexpected command

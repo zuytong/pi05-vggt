@@ -1,0 +1,489 @@
+{
+  "passed": true,
+  "scope": "Diagnostics completed; strict numerical equivalence is reported separately",
+  "strict_equivalence_passed": true,
+  "equivalence_tables": {
+    "42_initial": {
+      "samples": 8,
+      "strict_loss_close_count": 8,
+      "strict_gradient_close_count": 8,
+      "strict_action_close_count": 2,
+      "action_samples": 2,
+      "max_action_loss_abs_difference": 0.0,
+      "max_gradient_relative_l2": 0.0,
+      "minimum_gradient_cosine": 0.9999999403953552,
+      "max_sampled_action_abs_difference": 0.0
+    },
+    "42_B500": {
+      "samples": 8,
+      "strict_loss_close_count": 8,
+      "strict_gradient_close_count": 8,
+      "strict_action_close_count": 2,
+      "action_samples": 2,
+      "max_action_loss_abs_difference": 0.0,
+      "max_gradient_relative_l2": 0.0,
+      "minimum_gradient_cosine": 0.9999998807907104,
+      "max_sampled_action_abs_difference": 0.0
+    },
+    "42_C500": {
+      "samples": 8,
+      "strict_loss_close_count": 8,
+      "strict_gradient_close_count": 8,
+      "strict_action_close_count": 2,
+      "action_samples": 2,
+      "max_action_loss_abs_difference": 0.0,
+      "max_gradient_relative_l2": 0.0,
+      "minimum_gradient_cosine": 0.9999999403953552,
+      "max_sampled_action_abs_difference": 0.0
+    },
+    "43_initial": {
+      "samples": 8,
+      "strict_loss_close_count": 8,
+      "strict_gradient_close_count": 8,
+      "strict_action_close_count": 2,
+      "action_samples": 2,
+      "max_action_loss_abs_difference": 0.0,
+      "max_gradient_relative_l2": 0.0,
+      "minimum_gradient_cosine": 1.0,
+      "max_sampled_action_abs_difference": 0.0
+    },
+    "43_B500": {
+      "samples": 8,
+      "strict_loss_close_count": 8,
+      "strict_gradient_close_count": 8,
+      "strict_action_close_count": 2,
+      "action_samples": 2,
+      "max_action_loss_abs_difference": 0.0,
+      "max_gradient_relative_l2": 0.0,
+      "minimum_gradient_cosine": 0.9999999403953552,
+      "max_sampled_action_abs_difference": 0.0
+    },
+    "43_C500": {
+      "samples": 8,
+      "strict_loss_close_count": 8,
+      "strict_gradient_close_count": 8,
+      "strict_action_close_count": 2,
+      "action_samples": 2,
+      "max_action_loss_abs_difference": 0.0,
+      "max_gradient_relative_l2": 0.0,
+      "minimum_gradient_cosine": 1.0,
+      "max_sampled_action_abs_difference": 0.0
+    }
+  },
+  "gradient_tables": {
+    "42_initial_stack_blocks_three_all": {
+      "samples": 4,
+      "median_cosine": 0.009043613215908408,
+      "negative_cosine_fraction": 0.5,
+      "median_weighted_norm_ratio_0_1": 0.29909371264339135,
+      "median_weighted_norm_ratio_0_01": 0.029909371264339138,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_initial_blocks_ranking_size_all": {
+      "samples": 4,
+      "median_cosine": -0.0004384559579193592,
+      "negative_cosine_fraction": 0.5,
+      "median_weighted_norm_ratio_0_1": 0.26144681104526213,
+      "median_weighted_norm_ratio_0_01": 0.02614468110452621,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_initial_all_all": {
+      "samples": 8,
+      "median_cosine": 0.004636583151295781,
+      "negative_cosine_fraction": 0.5,
+      "median_weighted_norm_ratio_0_1": 0.29024112199877805,
+      "median_weighted_norm_ratio_0_01": 0.0290241121998778,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_stack_blocks_three_all": {
+      "samples": 4,
+      "median_cosine": -0.007893427275121212,
+      "negative_cosine_fraction": 0.5,
+      "median_weighted_norm_ratio_0_1": 0.9360540712252758,
+      "median_weighted_norm_ratio_0_01": 0.09360540712252759,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_stack_blocks_three_head": {
+      "samples": 4,
+      "median_cosine": 0.011080281110480428,
+      "negative_cosine_fraction": 0.5,
+      "median_weighted_norm_ratio_0_1": 0.39868357501594776,
+      "median_weighted_norm_ratio_0_01": 0.03986835750159477,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_stack_blocks_three_left_wrist": {
+      "samples": 4,
+      "median_cosine": 0.009852842544205487,
+      "negative_cosine_fraction": 0.25,
+      "median_weighted_norm_ratio_0_1": 0.5440053708621542,
+      "median_weighted_norm_ratio_0_01": 0.05440053708621541,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_stack_blocks_three_right_wrist": {
+      "samples": 4,
+      "median_cosine": -0.06149519979953766,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.5208824924928009,
+      "median_weighted_norm_ratio_0_01": 0.05208824924928009,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_blocks_ranking_size_all": {
+      "samples": 4,
+      "median_cosine": -0.11680659279227257,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.7283770968581724,
+      "median_weighted_norm_ratio_0_01": 0.07283770968581724,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_blocks_ranking_size_head": {
+      "samples": 4,
+      "median_cosine": -0.06420664675533772,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.3687157144680083,
+      "median_weighted_norm_ratio_0_01": 0.036871571446800824,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_blocks_ranking_size_left_wrist": {
+      "samples": 4,
+      "median_cosine": -0.025797279551625252,
+      "negative_cosine_fraction": 1.0,
+      "median_weighted_norm_ratio_0_1": 0.5413568125825755,
+      "median_weighted_norm_ratio_0_01": 0.05413568125825755,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_blocks_ranking_size_right_wrist": {
+      "samples": 4,
+      "median_cosine": -0.07850390486419201,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.33642661196522294,
+      "median_weighted_norm_ratio_0_01": 0.03364266119652229,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_all_all": {
+      "samples": 8,
+      "median_cosine": -0.027339412830770016,
+      "negative_cosine_fraction": 0.625,
+      "median_weighted_norm_ratio_0_1": 0.8357695332219367,
+      "median_weighted_norm_ratio_0_01": 0.08357695332219367,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_all_head": {
+      "samples": 8,
+      "median_cosine": -0.013610360911116004,
+      "negative_cosine_fraction": 0.625,
+      "median_weighted_norm_ratio_0_1": 0.39868357501594776,
+      "median_weighted_norm_ratio_0_01": 0.03986835750159477,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_all_left_wrist": {
+      "samples": 8,
+      "median_cosine": -0.010603222530335188,
+      "negative_cosine_fraction": 0.625,
+      "median_weighted_norm_ratio_0_1": 0.5440053708621542,
+      "median_weighted_norm_ratio_0_01": 0.05440053708621541,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "42_C500_all_right_wrist": {
+      "samples": 8,
+      "median_cosine": -0.06149519979953766,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.3540895385669198,
+      "median_weighted_norm_ratio_0_01": 0.03540895385669198,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_initial_stack_blocks_three_all": {
+      "samples": 4,
+      "median_cosine": -0.01391161559149623,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.25984375923032177,
+      "median_weighted_norm_ratio_0_01": 0.025984375923032176,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_initial_blocks_ranking_size_all": {
+      "samples": 4,
+      "median_cosine": 0.01336192071903497,
+      "negative_cosine_fraction": 0.5,
+      "median_weighted_norm_ratio_0_1": 0.2373750104992293,
+      "median_weighted_norm_ratio_0_01": 0.02373750104992293,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_initial_all_all": {
+      "samples": 8,
+      "median_cosine": -0.00399070221465081,
+      "negative_cosine_fraction": 0.625,
+      "median_weighted_norm_ratio_0_1": 0.2538929221714601,
+      "median_weighted_norm_ratio_0_01": 0.02538929221714601,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_stack_blocks_three_all": {
+      "samples": 4,
+      "median_cosine": -0.024336358532309532,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.6951186078450626,
+      "median_weighted_norm_ratio_0_01": 0.06951186078450627,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_stack_blocks_three_head": {
+      "samples": 4,
+      "median_cosine": -0.008873997488990426,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.11701023594665425,
+      "median_weighted_norm_ratio_0_01": 0.011701023594665422,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_stack_blocks_three_left_wrist": {
+      "samples": 4,
+      "median_cosine": -0.012109781615436077,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.6154589879340079,
+      "median_weighted_norm_ratio_0_01": 0.06154589879340079,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_stack_blocks_three_right_wrist": {
+      "samples": 4,
+      "median_cosine": -0.05629591643810272,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.19485866394418752,
+      "median_weighted_norm_ratio_0_01": 0.01948586639441875,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_blocks_ranking_size_all": {
+      "samples": 4,
+      "median_cosine": -0.0714908093214035,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.26969116086831224,
+      "median_weighted_norm_ratio_0_01": 0.026969116086831217,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_blocks_ranking_size_head": {
+      "samples": 4,
+      "median_cosine": -0.04127919301390648,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.11712787428551918,
+      "median_weighted_norm_ratio_0_01": 0.011712787428551917,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_blocks_ranking_size_left_wrist": {
+      "samples": 4,
+      "median_cosine": -0.04447862505912781,
+      "negative_cosine_fraction": 1.0,
+      "median_weighted_norm_ratio_0_1": 0.23786664725545897,
+      "median_weighted_norm_ratio_0_01": 0.0237866647255459,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_blocks_ranking_size_right_wrist": {
+      "samples": 4,
+      "median_cosine": -0.05983725003898144,
+      "negative_cosine_fraction": 0.5,
+      "median_weighted_norm_ratio_0_1": 0.12700343948294573,
+      "median_weighted_norm_ratio_0_01": 0.012700343948294574,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_all_all": {
+      "samples": 8,
+      "median_cosine": -0.024336358532309532,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.4179783082207491,
+      "median_weighted_norm_ratio_0_01": 0.041797830822074916,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_all_head": {
+      "samples": 8,
+      "median_cosine": -0.022483387030661106,
+      "negative_cosine_fraction": 0.75,
+      "median_weighted_norm_ratio_0_1": 0.11701023594665425,
+      "median_weighted_norm_ratio_0_01": 0.011701023594665422,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_all_left_wrist": {
+      "samples": 8,
+      "median_cosine": -0.021256092004477978,
+      "negative_cosine_fraction": 0.875,
+      "median_weighted_norm_ratio_0_1": 0.36930144971566625,
+      "median_weighted_norm_ratio_0_01": 0.03693014497156663,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    },
+    "43_C500_all_right_wrist": {
+      "samples": 8,
+      "median_cosine": -0.05629591643810272,
+      "negative_cosine_fraction": 0.625,
+      "median_weighted_norm_ratio_0_1": 0.12700343948294573,
+      "median_weighted_norm_ratio_0_01": 0.012700343948294574,
+      "sgd_adverse_direction_fraction_0_1": 0.0,
+      "sgd_adverse_direction_fraction_0_01": 0.0
+    }
+  },
+  "first_update_replays": {
+    "42": {
+      "sample": {
+        "task": "blocks_ranking_size",
+        "episode": "episode_0000009",
+        "frame": 238,
+        "path": "raw/blocks_ranking_size/episode_0000009.hdf5",
+        "prompt": "Position large block, medium block, then small block at the center in size order.",
+        "teacher": "blocks_ranking_size_episode_0000009_0238.npy"
+      },
+      "ephemeral_updates": {
+        "B": {
+          "action_loss": 0.0020272857509553432,
+          "adapter_gradient": 0.003268280765041709,
+          "adapter_update": 0.00812599342316389,
+          "alignment_loss": 0.0,
+          "loss": 0.0020272857509553432
+        },
+        "C0": {
+          "action_loss": 0.0020272857509553432,
+          "adapter_gradient": 0.003268280765041709,
+          "adapter_update": 0.00812599342316389,
+          "alignment_loss": 1.0033507347106934,
+          "loss": 0.0020272857509553432
+        },
+        "C0_1": {
+          "action_loss": 0.0020272857509553432,
+          "adapter_gradient": 0.003330220701172948,
+          "adapter_update": 0.008168496191501617,
+          "alignment_loss": 1.0033507347106934,
+          "loss": 0.10236235707998276
+        }
+      },
+      "scope": "No checkpoint written; the initial parameters are not replaced"
+    },
+    "43": {
+      "sample": {
+        "task": "stack_blocks_three",
+        "episode": "episode_0000027",
+        "frame": 226,
+        "path": "raw/stack_blocks_three/episode_0000027.hdf5",
+        "prompt": "Use the right arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+        "teacher": "stack_blocks_three_episode_0000027_0226.npy"
+      },
+      "ephemeral_updates": {
+        "B": {
+          "action_loss": 0.0006907572969794273,
+          "adapter_gradient": 0.0017982625868171453,
+          "adapter_update": 0.007638794369995594,
+          "alignment_loss": 0.0,
+          "loss": 0.0006907572969794273
+        },
+        "C0": {
+          "action_loss": 0.0006907572969794273,
+          "adapter_gradient": 0.0017982625868171453,
+          "adapter_update": 0.007638794369995594,
+          "alignment_loss": 0.9763092398643494,
+          "loss": 0.0006907572969794273
+        },
+        "C0_1": {
+          "action_loss": 0.0006907572969794273,
+          "adapter_gradient": 0.0018872026121243834,
+          "adapter_update": 0.007754392921924591,
+          "alignment_loss": 0.9763092398643494,
+          "loss": 0.09832168370485306
+        }
+      },
+      "scope": "No checkpoint written; the initial parameters are not replaced"
+    }
+  },
+  "patch_grid": {
+    "current_teacher_resize_align_corners": true,
+    "teacher_patch_grid": 37,
+    "student_patch_grid": 16,
+    "source_square_pixels": 320,
+    "student_patch_centers_normalized": [
+      0.03125,
+      0.09375,
+      0.15625,
+      0.21875,
+      0.28125,
+      0.34375,
+      0.40625,
+      0.46875,
+      0.53125,
+      0.59375,
+      0.65625,
+      0.71875,
+      0.78125,
+      0.84375,
+      0.90625,
+      0.96875
+    ],
+    "current_pooled_teacher_centers_normalized": [
+      0.013513513513513514,
+      0.07837837837837838,
+      0.14324324324324325,
+      0.20810810810810812,
+      0.27297297297297296,
+      0.33783783783783783,
+      0.4027027027027027,
+      0.46756756756756757,
+      0.5324324324324324,
+      0.5972972972972973,
+      0.6621621621621622,
+      0.727027027027027,
+      0.7918918918918919,
+      0.8567567567567568,
+      0.9216216216216216,
+      0.9864864864864865
+    ],
+    "source_pixel_offsets": [
+      -5.675675675675675,
+      -4.9189189189189175,
+      -4.16216216216216,
+      -3.4054054054054017,
+      -2.6486486486486527,
+      -1.8918918918918948,
+      -1.1351351351351369,
+      -0.37837837837837895,
+      0.37837837837837895,
+      1.1351351351351369,
+      1.8918918918918948,
+      2.6486486486486527,
+      3.4054054054054106,
+      4.1621621621621685,
+      4.918918918918926,
+      5.675675675675684
+    ],
+    "max_abs_x_offset_source_pixels": 5.675675675675684,
+    "max_abs_y_offset_valid_rows_source_pixels": 4.1621621621621685,
+    "align_corners_false_max_abs_center_offset": 0.0,
+    "scope": "Analytical patch-center coordinates; not a measurement of learned-feature receptive fields or causal rollout effects",
+    "reference_targets_modified": false
+  },
+  "validation_samples": 8,
+  "independent_validation_trajectories": 8,
+  "training_seeds": [
+    42,
+    43
+  ],
+  "new_rollout_episodes": 0,
+  "new_training_runs": 0,
+  "automatic_training_started": false
+}

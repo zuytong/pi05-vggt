@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-11-21",
+  "workflow": "small staged follow-up",
+  "authorization": "Extend A to the original twenty cases, then repeat B/C with training seed 43",
+  "run_directory": "/data/pi_robotwin_vggt/experiments/followup_43_v1",
+  "reference_directory": "/data/pi_robotwin_vggt/experiments/pilot_v1",
+  "starting_point": "The same official RoboTwin Pi_05 checkpoint at update 29999",
+  "baseline": {
+    "preserved_episodes": 4,
+    "additional_episodes": 16,
+    "final_episodes": 20,
+    "adapter": null
+  },
+  "training": {
+    "groups": ["B", "C"],
+    "seed": 43,
+    "updates_per_group": 50,
+    "independent_repeat": "Change initialization, sample order and training randomness together through the training seed",
+    "unchanged": ["data split", "frozen backbone", "training implementation", "optimizer", "alignment weight", "LoRA rank", "alignment layer", "batch size", "teacher cache"]
+  },
+  "evaluation": {
+    "tasks": ["pick_dual_bottles", "stack_bowls_two"],
+    "configuration": "demo_clean",
+    "cases_per_task_per_group": 10,
+    "strategy_seed": 0,
+    "same_frozen_cases_as_pilot": true,
+    "required_identical_initial_rgb_cases": 20,
+    "new_episodes_total": 56,
+    "technical_errors": "Stop and preserve the error record without substituting a different case"
+  },
+  "completion_gates": [
+    "The original four A records remain unchanged",
+    "A covers the same twenty fixed cases as the pilot B/C/D",
+    "B/C training seed 43 controls match within the pair and preserve the original backbone and split",
+    "The student alignment gradient is finite and positive",
+    "Each B/C group has twenty unique complete cases and no technical errors",
+    "Initial RGB, instructions, policy seeds and action limits match the original paired cases",
+    "Checkpoint hashes remain locked during evaluation"
+  ],
+  "limits": {
+    "execution_seconds": 5400,
+    "automatic_additional_training_seeds": false,
+    "automatic_D_repeat": false,
+    "automatic_full_benchmark": false
+  },
+  "interpretation": "Use A to distinguish improvement over the original policy from recovery of fine-tuning damage. Use seed 43 to assess repeatability of C-B. The same twenty initial states across training seeds are repeated measurements, not forty independent initial states."
+}

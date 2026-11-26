@@ -1,0 +1,13 @@
+{
+  "requested_at": "2026-11-21T23:09:32.779343+08:00",
+  "instruction": "Finish A, then stop all work tonight; resume only after a new user instruction",
+  "allow_BC_training": false,
+  "preserve_downloaded_data": true,
+  "queued_continuation_cancelled": true,
+  "stopped_pids": [
+    203309,
+    203307,
+    203304
+  ],
+  "no_training_output_directories": true
+}

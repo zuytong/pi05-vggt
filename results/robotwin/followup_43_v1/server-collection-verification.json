@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-21T22:23:47.807475+08:00",
+  "input_files_verified": 77,
+  "final_adapter_hashes_verified": {
+    "B": "e04f78bfcda40c22c81b0cf3aeab8d0ca562a883407504e0a7a60ca8cbcec8b9",
+    "C": "2528acf8f79299a49a4966d2db354a932bda0eb5d3f4e82302c7bd54794fc7e6"
+  },
+  "followup_exit": 0,
+  "comparison_sha256": "473d6a08e8639ea2100a185704294790f8d5a0368e9610773faa848513c61e37",
+  "model_weights_in_result_archive": false
+}

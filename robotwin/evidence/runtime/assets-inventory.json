@@ -1,0 +1,673 @@
+{
+  "revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+  "files": [
+    {
+      "archive": "objects.zip",
+      "path": "objects/same.json",
+      "size_bytes": 5865,
+      "crc32": 3393093797,
+      "sha256": "3bcaa1618ff9d0b50478dd22183f77ca3557d9d5406442b17e39337e68cb5edd"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/001_bottle/model_data13.json",
+      "size_bytes": 7702,
+      "crc32": 3774306675,
+      "sha256": "a0b94d276bf41e03a7b0c2fa7f8352c8c45b7bcaa8db2925328955fc8e18ef1f"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/001_bottle/model_data16.json",
+      "size_bytes": 7704,
+      "crc32": 3711189522,
+      "sha256": "1c7fa677c6879c2ff3b31b0bb1e433330a9ca427a32dca5e20e6bd44680885c4"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/001_bottle/points_info.json",
+      "size_bytes": 378,
+      "crc32": 3884550258,
+      "sha256": "028dd9f34f655ce16c9c72887a6a350e4c932f8e3b5295b5a9ea72415669e2d5"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/001_bottle/collision/base13.glb",
+      "size_bytes": 288896,
+      "crc32": 1790896867,
+      "sha256": "3e661138f5dfbcda201766d181525c8e6e2cce26400df95829eb2772fed1a9e8"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/001_bottle/collision/base16.glb",
+      "size_bytes": 274068,
+      "crc32": 4284213799,
+      "sha256": "c12854c92cc00c014210940effdcbbf57c30a425e6646e9c3e080c26be89cda9"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/001_bottle/visual/base13.glb",
+      "size_bytes": 2062028,
+      "crc32": 327798255,
+      "sha256": "bcf7da24d20a2d2b4b79ca6b7bf9de175ea649d53461dc820d857437df116cb7"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/001_bottle/visual/base16.glb",
+      "size_bytes": 9744076,
+      "crc32": 310810264,
+      "sha256": "8eec8d9b896accd7287a9756361a8ce3d7f58d55549fc4f579053840131b31b9"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/002_bowl/model_data3.json",
+      "size_bytes": 4497,
+      "crc32": 2773903644,
+      "sha256": "ee29eeaff742b3595be18e9d21752a988f6c11b5cc0e9d9e262969d98745f28b"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/002_bowl/points_info.json",
+      "size_bytes": 381,
+      "crc32": 4292969186,
+      "sha256": "2e120669ac36293aa00012fa88de4c0c4e978d13b6574244ec69231f74c3306a"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/002_bowl/collision/base3.glb",
+      "size_bytes": 804568,
+      "crc32": 2192935300,
+      "sha256": "d52b74783637f4f86a40bc53d49c61e40464ee3d32279252b4a335414e82e9a4"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/002_bowl/visual/base3.glb",
+      "size_bytes": 1537976,
+      "crc32": 4117181092,
+      "sha256": "f99e9609f59b3a560dc3bef52551fb9346d291aaeea13e65e2af3f034029712b"
+    },
+    {
+      "archive": "objects.zip",
+      "path": "objects/objaverse/list.json",
+      "size_bytes": 22531,
+      "crc32": 3807972790,
+      "sha256": "9c33b70f6e91788033d6cc3e1d58fe0ad09ced472679440083b31513f9c4bc6f"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/collision_aloha_left.yml",
+      "size_bytes": 4934,
+      "crc32": 1525968989,
+      "sha256": "19e21fbba8b6657ffc6d405ac53b277902ce118821b818aa77aad2e0b0d7f83d"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/curobo_left_tmp.yml",
+      "size_bytes": 2383,
+      "crc32": 3092075157,
+      "sha256": "5860346baf83c74da3dfacbc548f3165fe6caba5797fd28da158a618576556c8"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/config.yml",
+      "size_bytes": 1210,
+      "crc32": 2635786002,
+      "sha256": "a4f043d2d4b44cca5ec47fb498a3194da3f87ff9530dcbfdcee1539a44423d57"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/collision_aloha_right.yml",
+      "size_bytes": 2340,
+      "crc32": 508023976,
+      "sha256": "d22850769a5c28fec35434e12ffb597837853cb4dd916b74969e6e615faf5cdd"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/curobo_right_tmp.yml",
+      "size_bytes": 2391,
+      "crc32": 1679119238,
+      "sha256": "bebc418e0bb02cc70a4cb124b9cda6c4c12ce27c5bdbf1b4153654d781fb62f8"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/arx5_description_isaac.urdf",
+      "size_bytes": 61574,
+      "crc32": 1972426255,
+      "sha256": "097c59fb19a7b482249c6097df8319586ea7cfd268c015516f103b289a7e761a"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/srdf/arx5_description_isaac.srdf",
+      "size_bytes": 26322,
+      "crc32": 2972318404,
+      "sha256": "ee5669f617d1d4806998da3ab890bc487d0eba06692f4b5498ac3d5c5fccff66"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/box1_Link.STL",
+      "size_bytes": 71584,
+      "crc32": 3919723394,
+      "sha256": "e48fbe760dc7c1d98c3e655ca5788dd09a1c1c6544b1ad3f0aeaaaa2c8121917"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/right_cam_link.dae",
+      "size_bytes": 1965184,
+      "crc32": 3195901788,
+      "sha256": "58d9ac989e277bc14669990db5e89f317cf5d9cf0d7373de8ab27b056ce503e6"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/box2_Link.dae",
+      "size_bytes": 215110363,
+      "crc32": 927285905,
+      "sha256": "511af26229e2ec9c9c014c12b04bfda50253b800dbaa129aca69c2c2b81ecc74"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/castor_joint.dae",
+      "size_bytes": 543388,
+      "crc32": 1256017594,
+      "sha256": "901cad2da533c8fd0f3e3ce25a4d5b5d1c689d5f852640cd7dab041dc647d629"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/link8.STL",
+      "size_bytes": 65284,
+      "crc32": 1024446023,
+      "sha256": "29f7a8379cad81797e82e4ba099455cc275ac6ac5bb9e264ce46719fd7d2bb60"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/tracer_wheel.dae",
+      "size_bytes": 937442,
+      "crc32": 1947891653,
+      "sha256": "42784402bca05e9f406f4e08d8ea1cc7ff57db9fee0e0b0b557670d0ee1d10c1"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/tracer_base_link_no_wheel.dae",
+      "size_bytes": 13769590,
+      "crc32": 1290838320,
+      "sha256": "d3a1ee3b34dbc418e888d68148d04fccda589e00d5100fbd3cbc2f17154e0a08"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/base_arm.STL",
+      "size_bytes": 90384,
+      "crc32": 2462930644,
+      "sha256": "3d6524754df3c5b50ea4196c473b447cd7dc0c00afb9a31e7db3bb6d1cd52c60"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/Image_442.png",
+      "size_bytes": 243,
+      "crc32": 911889418,
+      "sha256": "c7592ae2330254399b5dde4920302a5fe36468315e44ac496d1abdf8c97d913f"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/Image_290.png",
+      "size_bytes": 245,
+      "crc32": 2916701384,
+      "sha256": "6c6a1150da771c04ede783ae05194b2d8359292196809fff137e76f31a5bf974"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/tracer_base_link.dae",
+      "size_bytes": 21933502,
+      "crc32": 2996598469,
+      "sha256": "53c27a6f52d019e02f93748e463448e0c5173d256a9a5772a1b7267047d15c08"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/caster_L.stl",
+      "size_bytes": 9484,
+      "crc32": 2318354804,
+      "sha256": "ccdcddd66710a71c5a04475aa16269ef73e5bdba6818d5632ca5c5d4e046497d"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/d435.dae",
+      "size_bytes": 21433515,
+      "crc32": 2017616315,
+      "sha256": "df2f22fce9f1865fe5a1597b16d43f6aca62b694c573b8d195c36c945bdf26a6"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/castor.dae",
+      "size_bytes": 323187,
+      "crc32": 1821841301,
+      "sha256": "0a61bca6839f37ebebd89021474821abfd908d2b50867f221e3504db4d84a06a"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/caster.stl",
+      "size_bytes": 50084,
+      "crc32": 1886740835,
+      "sha256": "481e84ec3f7c17fef8f8b74f0c6d821595dfecfcef137d37fc1a50b14e23eb3f"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/Image_0.png",
+      "size_bytes": 263,
+      "crc32": 1797736244,
+      "sha256": "68be90aadacc218aa9ac4c2c4dd9dcda39e5a7b30c791ccfafce2c86fd6c1b0a"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/box2_Link.STL",
+      "size_bytes": 1385984,
+      "crc32": 2717314193,
+      "sha256": "1df67ea5a9c57759ab51e54e23687a439e0598d478ca84c485b1a01eb5c7ea25"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/link3.STL",
+      "size_bytes": 1290084,
+      "crc32": 2279302716,
+      "sha256": "76ded14e5f919e7a77ae7501883d55fb349be5c3c16499f59c1de5b552cad842"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/base_link.STL",
+      "size_bytes": 4593634,
+      "crc32": 922362380,
+      "sha256": "e227e452102c9be1bb7effc579fd876771c9d075ee84f0368c5fed6f21cb58e6"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/link2.STL",
+      "size_bytes": 1212884,
+      "crc32": 3295599849,
+      "sha256": "87e1386ed2533e68743f50f448e8cbdc366c2b37f0df3ede1fa2de340666786c"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/link1.STL",
+      "size_bytes": 122284,
+      "crc32": 1984701764,
+      "sha256": "079a59fd0a94237c5042d6c7542b79bdc4c8db396758fdb7860f7b464e3c25ed"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/link5.STL",
+      "size_bytes": 467884,
+      "crc32": 2298364109,
+      "sha256": "dc58ea92599295aaa980e090a034c68397e505b79b681a223cd98ba7f10bab03"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/d435.dae.backup",
+      "size_bytes": 15782439,
+      "crc32": 3071465900,
+      "sha256": "42f3b66f47a1f8f425a2e4dc07c1d9c283183167d8441f520a15623d98f9bf78"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/link4.STL",
+      "size_bytes": 207984,
+      "crc32": 2197648685,
+      "sha256": "d234f4b96822ecf8a2f62219031053f7950d685faa15b4d23f8115c1b434cbbd"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/link6.STL",
+      "size_bytes": 467084,
+      "crc32": 259915000,
+      "sha256": "ffb2de0357066957db00fd7599dd4a7fbc147c8ef5916a492aa9070fdbdf5740"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/meshes/link7.STL",
+      "size_bytes": 65284,
+      "crc32": 1951858982,
+      "sha256": "ec3d40b39cccde0075ca3d16603f14f180fce41a46b446473d384def7a1b0be0"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/camera_link2.dae",
+      "size_bytes": 43398455,
+      "crc32": 2124124677,
+      "sha256": "0692aa9f29f5d3aa9c21b81bff671e22128ae9110f3af809196a0d1f9a1b2e02"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/box1_Link.STL",
+      "size_bytes": 71584,
+      "crc32": 3919723394,
+      "sha256": "e48fbe760dc7c1d98c3e655ca5788dd09a1c1c6544b1ad3f0aeaaaa2c8121917"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/camera_link1.dae",
+      "size_bytes": 43398455,
+      "crc32": 2124124677,
+      "sha256": "0692aa9f29f5d3aa9c21b81bff671e22128ae9110f3af809196a0d1f9a1b2e02"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/right_cam_link.dae",
+      "size_bytes": 1965184,
+      "crc32": 3195901788,
+      "sha256": "58d9ac989e277bc14669990db5e89f317cf5d9cf0d7373de8ab27b056ce503e6"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/box2_Link.dae",
+      "size_bytes": 215110363,
+      "crc32": 927285905,
+      "sha256": "511af26229e2ec9c9c014c12b04bfda50253b800dbaa129aca69c2c2b81ecc74"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/castor_joint.dae",
+      "size_bytes": 543388,
+      "crc32": 1256017594,
+      "sha256": "901cad2da533c8fd0f3e3ce25a4d5b5d1c689d5f852640cd7dab041dc647d629"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link8.STL",
+      "size_bytes": 65284,
+      "crc32": 1024446023,
+      "sha256": "29f7a8379cad81797e82e4ba099455cc275ac6ac5bb9e264ce46719fd7d2bb60"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link4.dae",
+      "size_bytes": 249774,
+      "crc32": 2842166204,
+      "sha256": "3b50cf11a5271fe34aca0c186e623137875fd02c764cb7238c20b898f175f150"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/tracer_wheel.dae",
+      "size_bytes": 937442,
+      "crc32": 1947891653,
+      "sha256": "42784402bca05e9f406f4e08d8ea1cc7ff57db9fee0e0b0b557670d0ee1d10c1"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/tracer_base_link_no_wheel.dae",
+      "size_bytes": 13769590,
+      "crc32": 1290838320,
+      "sha256": "d3a1ee3b34dbc418e888d68148d04fccda589e00d5100fbd3cbc2f17154e0a08"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link5.dae",
+      "size_bytes": 568590,
+      "crc32": 1047220104,
+      "sha256": "c8a96bc00fa9c67723d0a2626bfd015b00a872d7be1588b61f0ae002dd189b13"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/base_arm.STL",
+      "size_bytes": 90384,
+      "crc32": 2462930644,
+      "sha256": "3d6524754df3c5b50ea4196c473b447cd7dc0c00afb9a31e7db3bb6d1cd52c60"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/Image_442.png",
+      "size_bytes": 243,
+      "crc32": 911889418,
+      "sha256": "c7592ae2330254399b5dde4920302a5fe36468315e44ac496d1abdf8c97d913f"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/d435_back.dae",
+      "size_bytes": 21433515,
+      "crc32": 2017616315,
+      "sha256": "df2f22fce9f1865fe5a1597b16d43f6aca62b694c573b8d195c36c945bdf26a6"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link7.dae",
+      "size_bytes": 77172,
+      "crc32": 3631606573,
+      "sha256": "cf87ef550d6ab5d71058e7da63ba6ac4c492a9385b3ca0eed37eee0fd0cab97e"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/Image_290.png",
+      "size_bytes": 245,
+      "crc32": 2916701384,
+      "sha256": "6c6a1150da771c04ede783ae05194b2d8359292196809fff137e76f31a5bf974"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link6.dae",
+      "size_bytes": 562991,
+      "crc32": 1664761155,
+      "sha256": "e0c0f316065921fdab8704e5301baaa2b8c50867846a19c489393bc4ab83cbfa"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link2.dae",
+      "size_bytes": 1529979,
+      "crc32": 2652960489,
+      "sha256": "9bb90c7a6c6d9bfab562349bf647f833433d71f2804a7981eba775f31e78723d"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/tracer_base_link.dae",
+      "size_bytes": 21933502,
+      "crc32": 2996598469,
+      "sha256": "53c27a6f52d019e02f93748e463448e0c5173d256a9a5772a1b7267047d15c08"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link3.dae",
+      "size_bytes": 1620958,
+      "crc32": 2216891321,
+      "sha256": "1eabf99eb30c6cc9bf7c61bf650102fd22d35ac2ce67f36e42d700e3e2442318"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/caster_L.stl",
+      "size_bytes": 9484,
+      "crc32": 2318354804,
+      "sha256": "ccdcddd66710a71c5a04475aa16269ef73e5bdba6818d5632ca5c5d4e046497d"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/box1_Link.STL.convex.stl",
+      "size_bytes": 71584,
+      "crc32": 3919723394,
+      "sha256": "e48fbe760dc7c1d98c3e655ca5788dd09a1c1c6544b1ad3f0aeaaaa2c8121917"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link1.dae",
+      "size_bytes": 141347,
+      "crc32": 1274316181,
+      "sha256": "49480bb69e5daffdd9092b33d9af6c6b3e6b9a069419e3e76fb9947e3e1753f9"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/d435.dae",
+      "size_bytes": 42224725,
+      "crc32": 1650192546,
+      "sha256": "552a84a19ffbce76329911860095f1b16e5f837cc4228d35d6481b178a721f8e"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/Image_269.png",
+      "size_bytes": 250,
+      "crc32": 3806908929,
+      "sha256": "372012c8cb6982b9a7ee254beb825aab80af143a832f664eaecf69fdbd9987e6"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/back_link7.dae",
+      "size_bytes": 1836184,
+      "crc32": 3263602517,
+      "sha256": "5ef2f06e003b0463868460504951fc864130779cc35e87bb54a8ad7c524bc513"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/castor.dae",
+      "size_bytes": 323187,
+      "crc32": 1821841301,
+      "sha256": "0a61bca6839f37ebebd89021474821abfd908d2b50867f221e3504db4d84a06a"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/camera_base_link.dae",
+      "size_bytes": 71882,
+      "crc32": 58866885,
+      "sha256": "2392dd35f69ea9f364e0acd30951cc0128ba51baa662513d7dbf52a87b2ba346"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/caster.stl",
+      "size_bytes": 50084,
+      "crc32": 1886740835,
+      "sha256": "481e84ec3f7c17fef8f8b74f0c6d821595dfecfcef137d37fc1a50b14e23eb3f"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/Image_0.png",
+      "size_bytes": 263,
+      "crc32": 1797736244,
+      "sha256": "68be90aadacc218aa9ac4c2c4dd9dcda39e5a7b30c791ccfafce2c86fd6c1b0a"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/Image_100.png",
+      "size_bytes": 250,
+      "crc32": 3981045977,
+      "sha256": "9e3510daf08a666c32cfcca0c91ac1ee9e2f042c1a4de1052e7f1aa100891061"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/camera_link2.STL",
+      "size_bytes": 11547734,
+      "crc32": 4058123288,
+      "sha256": "e37b71296958e665006034f3432ac4f74b25aea8268dfaa9bfb2164d452ac015"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/BrushedAluminum_BaseColor.jpg",
+      "size_bytes": 49497,
+      "crc32": 2274761093,
+      "sha256": "10c220f63daf3f9be7bb0cac60a9584aec1090aa9949e280a5d7feb7519e1089"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link8.dae",
+      "size_bytes": 77778,
+      "crc32": 3042317491,
+      "sha256": "e58e8cbc674bb7465ec81a2db6c4b1d08ccf1d63352e245739aa6418d62b0fd7"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/box2_Link.STL",
+      "size_bytes": 1385984,
+      "crc32": 2717314193,
+      "sha256": "1df67ea5a9c57759ab51e54e23687a439e0598d478ca84c485b1a01eb5c7ea25"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/camera_link1.STL",
+      "size_bytes": 11547734,
+      "crc32": 4058123288,
+      "sha256": "e37b71296958e665006034f3432ac4f74b25aea8268dfaa9bfb2164d452ac015"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link3.STL",
+      "size_bytes": 1290084,
+      "crc32": 2279302716,
+      "sha256": "76ded14e5f919e7a77ae7501883d55fb349be5c3c16499f59c1de5b552cad842"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/tracer_base_link.STL",
+      "size_bytes": 15389684,
+      "crc32": 10375206,
+      "sha256": "bf816a05cd083357ebd4ccc554b0bedf4d1459c60359db425b813a797bfec216"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/base_link.STL",
+      "size_bytes": 4593634,
+      "crc32": 922362380,
+      "sha256": "e227e452102c9be1bb7effc579fd876771c9d075ee84f0368c5fed6f21cb58e6"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link2.STL",
+      "size_bytes": 1212884,
+      "crc32": 3295599849,
+      "sha256": "87e1386ed2533e68743f50f448e8cbdc366c2b37f0df3ede1fa2de340666786c"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/d435_back1.dae",
+      "size_bytes": 15782439,
+      "crc32": 3071465900,
+      "sha256": "42f3b66f47a1f8f425a2e4dc07c1d9c283183167d8441f520a15623d98f9bf78"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/camera_base_link.STL",
+      "size_bytes": 63384,
+      "crc32": 1008191619,
+      "sha256": "d4cf9f1b01727e55283b7ac1c311eca1e807908e2d2c8e9e43bf7f6936b6e847"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/back_link7.STL",
+      "size_bytes": 1445784,
+      "crc32": 1499789859,
+      "sha256": "baea38e3edf22c80d6cbe813bfdc01439dc51406fa176c1f62732fba380267c5"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link1.STL",
+      "size_bytes": 122284,
+      "crc32": 1984701764,
+      "sha256": "079a59fd0a94237c5042d6c7542b79bdc4c8db396758fdb7860f7b464e3c25ed"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link5.STL",
+      "size_bytes": 467884,
+      "crc32": 2298364109,
+      "sha256": "dc58ea92599295aaa980e090a034c68397e505b79b681a223cd98ba7f10bab03"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/base_arm.dae",
+      "size_bytes": 103529,
+      "crc32": 4026440888,
+      "sha256": "cfe3f44bf9860d72acac2abd21a50422d72efd4de6fac72af44e02b2ea6a52df"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link4.STL",
+      "size_bytes": 207984,
+      "crc32": 2197648685,
+      "sha256": "d234f4b96822ecf8a2f62219031053f7950d685faa15b4d23f8115c1b434cbbd"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link6.STL",
+      "size_bytes": 467084,
+      "crc32": 259915000,
+      "sha256": "ffb2de0357066957db00fd7599dd4a7fbc147c8ef5916a492aa9070fdbdf5740"
+    },
+    {
+      "archive": "embodiments.zip",
+      "path": "embodiments/aloha-agilex/urdf/aloha_maniskill_sim/meshes/link7.STL",
+      "size_bytes": 65284,
+      "crc32": 1951858982,
+      "sha256": "ec3d40b39cccde0075ca3d16603f14f180fce41a46b446473d384def7a1b0be0"
+    }
+  ],
+  "verification": "HTTPS pinned revision, ZIP member CRC, extracted file SHA256",
+  "full_archive_sha256_verified": false,
+  "uncompressed_bytes": 794638118
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-23T21:06:16.792923+08:00",
+  "resume_exit": 0,
+  "total_primary_episodes": 100,
+  "unique_initial_states": 20,
+  "technical_errors": 0,
+  "source_files_verified": 17,
+  "locked_inputs_verified": 60,
+  "final_checkpoint_sha256": {
+    "B42": "7774e578335c5906cbc971e9e8adae2d8ee0376d54ed1708acbc5b25c9ce3aa4",
+    "C42": "895f01d9c5a1501e2286c563c906b91392e31b00d29428d76172e449f9c6099d",
+    "B43": "f3e8a886aa026e6ecebc005d6f4f431a988af256eb23dc167b2aca84f2b84e3c",
+    "C43": "8d77c671e20f785b3f5a9ca3c18704f663969a60c5369244a0f2e1990b94182a"
+  },
+  "comparison_sha256": "af59fd7b9ed20cba8c6122368e19d22055514f67bade3538518525a1368f8974",
+  "successes": {
+    "A": 15,
+    "B42": 13,
+    "C42": 10,
+    "B43": 15,
+    "C43": 12
+  },
+  "local_collection_scope": "All evaluation records, videos and training reports; checkpoint tensors and raw demonstrations remain on the server"
+}

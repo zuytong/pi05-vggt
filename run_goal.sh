@@ -54,6 +54,21 @@ exec 9>"$root/.gpu-smoke.lock"
 flock 9
 
 case "${1:-}" in
+    long-position)
+        test "$suite" = libero_10
+        test "$(cat logs/retest-seed1.exit)" = 0
+        test ! -e formal-D
+        PYTHONPATH="$root/sources/vggt" "$teacher_python" -u prepare_position.py position.npy \
+            --reference "$root/sources/spatial-forcing/openvla-SF/prismatic/util/pooling_utils.py" \
+            --dataset formal >logs/prepare-position.log 2>&1
+        "$policy_python" -u train_goal.py data formal formal-D --group D --steps 1000 \
+            --teacher-position position.npy --check-alignment >logs/train-formal-D.log 2>&1
+        for seed in 0 1; do
+            evaluate "position-seed$seed-D" formal-D/adapters_1000.npz --seed "$seed" --trials 50
+            test "$(wc -l < "eval-position-seed$seed-D/episodes.jsonl")" -eq 500
+        done
+        python3 compare_position.py . position-two-seed-comparison.json
+        ;;
     long-retest)
         test "$suite" = libero_10
         test "$(cat logs/formal.exit)" = 0
@@ -117,7 +132,7 @@ case "${1:-}" in
         python3 compare_goal.py eval-formal-B eval-formal-C formal-comparison.json "${comparison_args[@]}"
         ;;
     *)
-        printf 'Usage: %s {baseline|pilot|long-pilot|cache|formal|long-retest} [libero_goal|libero_10]\n' "$0" >&2
+        printf 'Usage: %s {baseline|pilot|long-pilot|cache|formal|long-retest|long-position} [libero_goal|libero_10]\n' "$0" >&2
         exit 2
         ;;
 esac

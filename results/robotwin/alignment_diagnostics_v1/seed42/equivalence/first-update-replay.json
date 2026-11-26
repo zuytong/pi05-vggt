@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "task": "blocks_ranking_size",
+    "episode": "episode_0000009",
+    "frame": 238,
+    "path": "raw/blocks_ranking_size/episode_0000009.hdf5",
+    "prompt": "Position large block, medium block, then small block at the center in size order.",
+    "teacher": "blocks_ranking_size_episode_0000009_0238.npy"
+  },
+  "ephemeral_updates": {
+    "B": {
+      "action_loss": 0.0020272857509553432,
+      "adapter_gradient": 0.003268280765041709,
+      "adapter_update": 0.00812599342316389,
+      "alignment_loss": 0.0,
+      "loss": 0.0020272857509553432
+    },
+    "C0": {
+      "action_loss": 0.0020272857509553432,
+      "adapter_gradient": 0.003268280765041709,
+      "adapter_update": 0.00812599342316389,
+      "alignment_loss": 1.0033507347106934,
+      "loss": 0.0020272857509553432
+    },
+    "C0_1": {
+      "action_loss": 0.0020272857509553432,
+      "adapter_gradient": 0.003330220701172948,
+      "adapter_update": 0.008168496191501617,
+      "alignment_loss": 1.0033507347106934,
+      "loss": 0.10236235707998276
+    }
+  },
+  "scope": "No checkpoint written; the initial parameters are not replaced"
+}

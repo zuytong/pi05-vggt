@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "training_seed_43": {
+    "B_successes": 947,
+    "D_successes": 943,
+    "delta_pp": -0.4,
+    "initial_state_bootstrap_95_pp": [
+      -2.2,
+      1.4
+    ]
+  },
+  "training_seed_42": {
+    "delta_pp": 1.5,
+    "initial_state_bootstrap_95_pp": [
+      0.1,
+      2.9
+    ],
+    "improvements": 38,
+    "regressions": 23
+  },
+  "positive_effect_replicated": false,
+  "C_followup_reference_met": false,
+  "improvements_43": 33,
+  "regressions_43": 37
+}

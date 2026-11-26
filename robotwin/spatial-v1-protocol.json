@@ -1,0 +1,65 @@
+{
+  "created_at": "2026-11-21",
+  "workflow": "small staged spatial-task experiment",
+  "run_directory": "/data/pi_robotwin_vggt/experiments/spatial_v1",
+  "starting_point": "The unchanged official RoboTwin Pi_05 checkpoint at update 29999",
+  "tasks": [
+    {"name": "stack_blocks_three", "step_limit": 1200},
+    {"name": "blocks_ranking_size", "step_limit": 1200}
+  ],
+  "rationale": "Three-object stacking tests relative placement; size ranking tests geometric size and spatial order. Both use procedural objects and the existing robot assets.",
+  "data": {
+    "configuration": "demo_clean",
+    "available_episodes_per_task": 50,
+    "split_seed": 20261121,
+    "train_episodes_per_task": 20,
+    "validation_episodes_per_task": 10,
+    "reserved_episodes_per_task": 20,
+    "pilot_train_anchors_per_task": 100,
+    "pilot_validation_anchors_per_task": 20,
+    "camera_order": ["cam_head", "cam_left_wrist", "cam_right_wrist"]
+  },
+  "evaluation": {
+    "cases_per_task": 10,
+    "environment_seed_start": 200000,
+    "maximum_screened_seeds_per_task": 100,
+    "strategy_seed": 0,
+    "case_selection": "First ten official-expert-feasible seeds per task, frozen before model evaluation",
+    "primary_success": "Unmodified official task predicate",
+    "diagnostics": "Record object poses and gripper state after every action; retain videos and all model failures",
+    "no_model_outcome_based_case_replacement": true
+  },
+  "baseline_gate": {
+    "minimum_successes_per_task": 1,
+    "require_at_least_one_task_with_at_most_successes": 8,
+    "all_tasks_at_90_percent_or_higher": "Stop after baseline and report limited headroom",
+    "any_task_at_zero_percent": "Stop after baseline for interface and failure diagnosis",
+    "when_open": "Keep both tasks and every fixed case in the B/C comparison, including any ceiling task"
+  },
+  "training": {
+    "groups": ["B", "C"],
+    "seeds": [42, 43],
+    "updates_per_group_per_seed": 500,
+    "checkpoint_selection": "Evaluate the fixed final update only",
+    "unchanged_from_pilot": ["backbone", "action interface", "LoRA rank 16", "alignment layer 14", "alignment weight 0.1", "teacher preprocessing", "learning-rate schedule", "optimizer", "batch size 1"],
+    "same_initialization_sample_order_and_training_noise_within_each_BC_pair": true,
+    "teacher_gradient_and_frozen_backbone_verification_required": true
+  },
+  "diagnostic_replay": {
+    "task": "pick_dual_bottles",
+    "environment_seed": 100009,
+    "policy": "A with the original recorded strategy seed",
+    "included_in_primary_comparison": false,
+    "purpose": "Record functional-point heights, target errors, object orientation changes and gripper state for the common failure"
+  },
+  "limits": {
+    "total_execution_seconds": 14400,
+    "maximum_primary_episodes": 100,
+    "maximum_diagnostic_episodes": 1,
+    "minimum_free_data_disk_bytes_before_training": 4294967296,
+    "technical_error": "Stop and preserve the record; do not replace the case",
+    "automatic_D_training": false,
+    "automatic_hyperparameter_search": false
+  },
+  "interpretation": "Exploratory continued adaptation, not unseen-pretraining generalization. New tasks, more anchors and 500 updates define a new setting, so compare B/C within this setting rather than attributing cross-stage differences to one factor."
+}

@@ -1,0 +1,6 @@
+{
+  "diagnose_spatial_alignment.py": "8c0fa2ec4a472d7263b8689e4a30f0719f8077d281aa0937774f228a8270feea",
+  "summarize_alignment_diagnostics.py": "f22209b366cbeb2d359f7313676b7c3ff06513a964f35c50873240fd789e2ad1",
+  "run_alignment_diagnostics.sh": "d9c26f42e62a55545f6c75218243a0482ac50b23bc3116b8e22f7bc6fed5916e",
+  "alignment-diagnostics-protocol.json": "70f9224c5b9e1a4b20e0d292f7e0e6afa4b3cfaad6f2950ddaaac9d7a6df8183"
+}

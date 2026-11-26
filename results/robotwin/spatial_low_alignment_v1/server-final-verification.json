@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-23T21:52:34.986941+08:00",
+  "training_updates": 1000,
+  "validation_samples": 240,
+  "validation_anchors": 40,
+  "new_rollout_episodes": 0,
+  "reference_checkpoints_unchanged": 4,
+  "new_checkpoint_sha256": {
+    "42": "0ae6b1d7b16ee836f273c74a706cadd1c900883f3d367c2246bdf90ddd0e87b4",
+    "43": "3c13096db32a0b1e8c3c1cf80a7ab8bcdeb93e11ca5d01d0dadc8d0f1c0326a9"
+  },
+  "free_data_bytes": 2759901184,
+  "checkpoint_tensors_in_archive": false
+}

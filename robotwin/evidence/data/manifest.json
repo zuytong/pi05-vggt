@@ -1,0 +1,1599 @@
+{
+  "sources": {
+    "repo_id": "TianxingChen/RoboTwin2.0",
+    "repo_type": "dataset",
+    "revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "files": [
+      {
+        "path": "dataset/pick_dual_bottles/demo_clean.zip",
+        "size_bytes": 312908962,
+        "sha256": "f75cdf16b01db13ebba7ed10c602f21c44951df10756080a9011d99a87d40f47"
+      },
+      {
+        "path": "dataset/stack_bowls_two/demo_clean.zip",
+        "size_bytes": 610959581,
+        "sha256": "afd9de1ac182f27e17d302f3f1624b5f303d404b089d7d32787d7ad848999095"
+      },
+      {
+        "path": "cotrain_ckpt/Pi_05/RoboTwin-lerobot_v30-aloha_agilex-joint-0.tar.gz",
+        "size_bytes": 12443100901,
+        "sha256": "957b07d4319746c70ed5173c2b0ae11b96872410d139931de603d9b4c974ee1c"
+      },
+      {
+        "path": "embodiments.zip",
+        "size_bytes": 219847741,
+        "sha256": "85ffeff55a5066def5931224a85cfa3f8abaa1fbf779bd17789a7fb3f85bc789"
+      },
+      {
+        "path": "objects.zip",
+        "size_bytes": 3737778549,
+        "sha256": "6aa56b3cf1e1064f7c809308144da36b00815f8b137fef2d7e4de856f8becf27"
+      },
+      {
+        "path": "background_texture.zip",
+        "size_bytes": 10970687027,
+        "sha256": "54ede0fb5b783e0faa2bc98720d3affd6ca3bb9280b225b48c1aafaf31473070"
+      }
+    ]
+  },
+  "split_seed": 20261121,
+  "camera_order": [
+    "cam_head",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "episodes": [
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000010.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000010.hdf5",
+      "frames": 126,
+      "sha256": "966aa623d122078de39d798acba05a8f72c612c0eda3239003449c01b8cd7ca1",
+      "crc32": 1253852901
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000034.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000034.hdf5",
+      "frames": 120,
+      "sha256": "52e503798da51fa84c9a8999eb411d5849f77a0ef101b6b0e29ba9d064669164",
+      "crc32": 4275907235
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000022.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000022.hdf5",
+      "frames": 127,
+      "sha256": "7a3e71417d9df222868e76c65f2c0de74edcc42ee64669f183f52f536a9b43a2",
+      "crc32": 2679321608
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000039.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000039.hdf5",
+      "frames": 127,
+      "sha256": "c88b27c43d2bbf4b1b6e2d044729ad58b78ee1f0ae2febf7c554a45b2728da9b",
+      "crc32": 3979691404
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000028.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000028.hdf5",
+      "frames": 114,
+      "sha256": "312d656a75189995a063da087dfe1506d87ead8d1390a68b584920f252e34837",
+      "crc32": 3002533620
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000035.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000035.hdf5",
+      "frames": 121,
+      "sha256": "ca7b2448d64d4c87e183466147ec0cb1cb459b7a5f5074229999b7f317ed952c",
+      "crc32": 4118413255
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000015.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000015.hdf5",
+      "frames": 122,
+      "sha256": "3c416b4c0a46dba8f98ad1c73f86eeae77c2c2ea4f952380c04af913d68dab27",
+      "crc32": 468845879
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000011.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000011.hdf5",
+      "frames": 123,
+      "sha256": "0dce2c254cb6ae9471f7e3b3a53fab095cf0d77fd77499a43ff06a396d5f7944",
+      "crc32": 3600587339
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000027.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000027.hdf5",
+      "frames": 115,
+      "sha256": "22f5ee7737a9a7522c9c8cb23fcc0688095befa30a5da0fb457058324c6ea865",
+      "crc32": 1997595762
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000003.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000003.hdf5",
+      "frames": 123,
+      "sha256": "3808f4c75b8f319beaa8a93437d6c199e059058ea2575c86976b90bf63b5ae55",
+      "crc32": 2846552434
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000023.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000023.hdf5",
+      "frames": 132,
+      "sha256": "352eabe8c39768554a169cfc970cecff2b535231841abbc62d514196eaeb08d7",
+      "crc32": 3532403139
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000031.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000031.hdf5",
+      "frames": 122,
+      "sha256": "429da7e3ab0089e50bc07b47befe1143baab2894554fec997c007051d8bff38e",
+      "crc32": 228771689
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000040.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000040.hdf5",
+      "frames": 119,
+      "sha256": "a4b6206730e0e072a6e1590013d8686f6ec4dbb581ee2eababf2711e83a63b05",
+      "crc32": 565755111
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000012.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000012.hdf5",
+      "frames": 125,
+      "sha256": "15994c8979d5c84bdc4355786ce9c368dd79027a8de111a0e563ffba7a69abc0",
+      "crc32": 1738263624
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000043.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000043.hdf5",
+      "frames": 133,
+      "sha256": "1af645458fd61f875f2e48316c44f08d9ca5181fea8df3a90fbe09eacf6d1f9a",
+      "crc32": 4142996890
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000004.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000004.hdf5",
+      "frames": 120,
+      "sha256": "e0a00b083de0c68ffcdcd990c4dccd74a29d23791d538806c4a0a023459080ce",
+      "crc32": 2668546095
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000021.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000021.hdf5",
+      "frames": 132,
+      "sha256": "5e29e7076f4eb1f2a12da9b584e51593a03504df2b07607e832487fa128fb6a5",
+      "crc32": 2892825609
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000016.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000016.hdf5",
+      "frames": 124,
+      "sha256": "1f42eadf50b9752f4172823b054f2fa24ae459cead6caab67e42704c612be406",
+      "crc32": 3226871759
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000038.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000038.hdf5",
+      "frames": 126,
+      "sha256": "7349a3f6e35cc27e24b0e2c922523bcc38e8f1becaad23814e1dad715a8c1506",
+      "crc32": 3294850700
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "train",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000019.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000019.hdf5",
+      "frames": 126,
+      "sha256": "027b4d9cf898995fb1648dda66a77d015733c746bf14b31adce179045aac243e",
+      "crc32": 515419085
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000030.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000030.hdf5",
+      "frames": 116,
+      "sha256": "815e880b88578285a8a11ac0f4cba82c743c02b515b42c8112cc6d3fe4c08fe8",
+      "crc32": 3319526724
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000032.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000032.hdf5",
+      "frames": 116,
+      "sha256": "fed6202484cb0c1dd39ffb6084c49b9375c74228854a36d01a531eb332366d8a",
+      "crc32": 3761451084
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000000.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000000.hdf5",
+      "frames": 124,
+      "sha256": "7b3acf728297ca5532c0166ceda5bc2dff497daaae5b079493a7e33c907165c7",
+      "crc32": 1495170719
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000047.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000047.hdf5",
+      "frames": 122,
+      "sha256": "b80da2a23a7c479135dae005ac8b396e3e589758d43825dada021bf61be34249",
+      "crc32": 2788223598
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000013.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000013.hdf5",
+      "frames": 120,
+      "sha256": "ef1cb9b33289c7d6ae5478c84929123a0c12b784314e703e939dfdaa90bc3351",
+      "crc32": 2998989508
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000006.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000006.hdf5",
+      "frames": 129,
+      "sha256": "4b13594ee5554689561d3bdb1659ee2e9fa63bfb94d9b8a170e2fd0e1f0ec637",
+      "crc32": 2345899244
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000025.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000025.hdf5",
+      "frames": 127,
+      "sha256": "548bb04ebe0a6ef24b603a7027f59d12f56c849f45f9bbfc4481eb16af25ac6b",
+      "crc32": 3384389637
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000044.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000044.hdf5",
+      "frames": 135,
+      "sha256": "7fadc4e8b94e90124e56f987d1b7f2f4435ada9239375340b19985814e1c76d9",
+      "crc32": 163544705
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000020.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000020.hdf5",
+      "frames": 116,
+      "sha256": "48865d2204b86afba929c4334af32ea7d28158ac300d38eb30ed077c8275e7c9",
+      "crc32": 1318391603
+    },
+    {
+      "task": "pick_dual_bottles",
+      "partition": "validation",
+      "member": "pick_dual_bottles/aloha_agilex/data/episode_0000049.hdf5",
+      "path": "raw/pick_dual_bottles/episode_0000049.hdf5",
+      "frames": 112,
+      "sha256": "805eae227bb76bc157d1b24becd27ae52d804f08ca3ea11cf039d42f000a8a57",
+      "crc32": 3952113852
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000001.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000001.hdf5",
+      "frames": 307,
+      "sha256": "8a2aa454a61e8a7cf22df97b6f4ecfb0adb1d726025f9cdd710eedd67b93a18d",
+      "crc32": 3558815082
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000011.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000011.hdf5",
+      "frames": 310,
+      "sha256": "f45f4b15872de774c5bdd3f1e1c783912d0c34a4a8c66c1114e1ec1e4a0805df",
+      "crc32": 2900250216
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000002.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000002.hdf5",
+      "frames": 305,
+      "sha256": "c96d15aee25c26be97df5b537a198397c062479edfe2a0269f4c95300e68dd8c",
+      "crc32": 1840425870
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000039.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000039.hdf5",
+      "frames": 315,
+      "sha256": "22e03a2987940b79b49c82f652304eaea8a62fc323ad1a1a10374ed4014bb797",
+      "crc32": 3510078554
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000030.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000030.hdf5",
+      "frames": 316,
+      "sha256": "713d57b7dc70f2eabb62a24c69e263bb0ae17c6bbb00a2993ba58d5ba447c87d",
+      "crc32": 2834593835
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000023.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000023.hdf5",
+      "frames": 308,
+      "sha256": "5e001d77bac34ceb8ab4c5f1f47050ebb07ad11d6ce204589739f06fb83b038b",
+      "crc32": 1657139490
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000048.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000048.hdf5",
+      "frames": 316,
+      "sha256": "650f4b6e4bf127db8b3c30b5c24509c9a8dce033d2789e0ae8c49bfa4555a9e0",
+      "crc32": 4223688500
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000049.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000049.hdf5",
+      "frames": 335,
+      "sha256": "260d71e1c5c50527f2f7e897c77e606ac2cd30af1d27e001d930e67cf6aa01df",
+      "crc32": 1275909778
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000033.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000033.hdf5",
+      "frames": 302,
+      "sha256": "128004c72975e9e0c87cb2c2635e195231a47ad939ebb8d84a53c7ca0f61d143",
+      "crc32": 3584169693
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000003.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000003.hdf5",
+      "frames": 301,
+      "sha256": "dffee43f0135eaf20b7b5ccf33e57ee691e85d78b8611cb37d2283f625ee8546",
+      "crc32": 137226465
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000034.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000034.hdf5",
+      "frames": 328,
+      "sha256": "86e3175421bc1684d6b82ba2c9c91f2626cc6913521168f48b9f67c14fdbcb0c",
+      "crc32": 3594690328
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000025.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000025.hdf5",
+      "frames": 317,
+      "sha256": "18dda27324c84ad05c92b99c5236d11aa432b2b48f0041d9f32998253b742a3f",
+      "crc32": 3551011828
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000014.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000014.hdf5",
+      "frames": 348,
+      "sha256": "57ee5e6648b7a37bba4d41c5ce8d279a8300d9d4677142ae0c5d699cbe8b47b5",
+      "crc32": 1329705694
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000045.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000045.hdf5",
+      "frames": 311,
+      "sha256": "925adacc74ee14087099615a7bbf229a18d96ce9fa8319fdb622eab28619ca04",
+      "crc32": 558242576
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000031.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000031.hdf5",
+      "frames": 302,
+      "sha256": "5ec8aced56ee1f4d15d17fe8e5a5b05e6f3fce077ba69d5efffbbbcf87d6459a",
+      "crc32": 240313814
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000035.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000035.hdf5",
+      "frames": 305,
+      "sha256": "2d738a891dd5884f4fbcfe9765b19815bf6742015865d6cf5b2b6d045708bd3b",
+      "crc32": 2930672009
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000022.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000022.hdf5",
+      "frames": 314,
+      "sha256": "04049fc6270f448669158aecb20cdf8c42c55647dcbeca87736c2a559ee715d9",
+      "crc32": 318877524
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000020.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000020.hdf5",
+      "frames": 318,
+      "sha256": "6fc5b02aaf3671a87d16f05fee144487886377ad0f0d8ccd9585abcca831d4fb",
+      "crc32": 2265654382
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000032.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000032.hdf5",
+      "frames": 331,
+      "sha256": "05930d61cc698f46573b3b6efcea7183afd65e3f2205e867dca3192a5adf953d",
+      "crc32": 3013971935
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "train",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000036.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000036.hdf5",
+      "frames": 309,
+      "sha256": "2c3813bc8d4c12fb3c009bd900a5b1796fbc25e3f99b930cd94f7d709ac842ce",
+      "crc32": 1239438583
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000043.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000043.hdf5",
+      "frames": 311,
+      "sha256": "3d59c916d92d8881d9c8b186ee86c45fefa6cd1239121a747e7a2bfcaab4bf6c",
+      "crc32": 3327490527
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000017.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000017.hdf5",
+      "frames": 300,
+      "sha256": "ea5514afd00050d60aaadb5706b289ad31ca1f9246bf3fd184cdd8f81db710c2",
+      "crc32": 1902889797
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000037.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000037.hdf5",
+      "frames": 315,
+      "sha256": "aef9dda28ae56b911b665ff0c830c3e9e20a3d2c91f3baa18546bc73e4f46435",
+      "crc32": 1675213731
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000007.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000007.hdf5",
+      "frames": 316,
+      "sha256": "ebd2775c5bcf6623a2d64c734754af880b48865d6408dd7b109462a7212bf359",
+      "crc32": 3452136611
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000026.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000026.hdf5",
+      "frames": 304,
+      "sha256": "aec053ed97cb917c1806dfa3b9bf9e27f019f8bcc96520ef27a0cbb890b716b5",
+      "crc32": 3215232067
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000013.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000013.hdf5",
+      "frames": 294,
+      "sha256": "d7f3edd85e95c560e11d7e1375963f367c18bacbd77a51778aa0af41ac40d880",
+      "crc32": 406609747
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000047.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000047.hdf5",
+      "frames": 307,
+      "sha256": "ec74c10718cd38a604e7373cb4616cd4bca737fe1db37d3cb6d843ea99507611",
+      "crc32": 1844742019
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000018.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000018.hdf5",
+      "frames": 313,
+      "sha256": "8be67fb72bdb9619270e92a52b0955bac815f545a3a04cc2f192c4b8da13d629",
+      "crc32": 1603811669
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000044.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000044.hdf5",
+      "frames": 321,
+      "sha256": "f03b0f2bc367fa4ef1abe0c4532f8f837859e36b470f2294836262da0a97951d",
+      "crc32": 2949900222
+    },
+    {
+      "task": "stack_bowls_two",
+      "partition": "validation",
+      "member": "stack_bowls_two/aloha_agilex/data/episode_0000010.hdf5",
+      "path": "raw/stack_bowls_two/episode_0000010.hdf5",
+      "frames": 325,
+      "sha256": "0eaa648907f098b9d8ffad339bf7e9914571beba639e74e993814c9a0fe7c1b3",
+      "crc32": 2379255067
+    }
+  ],
+  "samples": {
+    "train": [
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000010",
+        "frame": 21,
+        "path": "raw/pick_dual_bottles/episode_0000010.hdf5",
+        "prompt": "Hold the bottle with white neck and red top and the medium-sized green bottle using both arms separately.",
+        "teacher": "pick_dual_bottles_episode_0000010_0021.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000010",
+        "frame": 63,
+        "path": "raw/pick_dual_bottles/episode_0000010.hdf5",
+        "prompt": "Hold the bottle with white neck and red top and the medium-sized green bottle using both arms separately.",
+        "teacher": "pick_dual_bottles_episode_0000010_0063.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000010",
+        "frame": 105,
+        "path": "raw/pick_dual_bottles/episode_0000010.hdf5",
+        "prompt": "Hold the bottle with white neck and red top and the medium-sized green bottle using both arms separately.",
+        "teacher": "pick_dual_bottles_episode_0000010_0105.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000034",
+        "frame": 20,
+        "path": "raw/pick_dual_bottles/episode_0000034.hdf5",
+        "prompt": "Hold the smooth bottle with red lid in one hand and the plastic bottle in another.",
+        "teacher": "pick_dual_bottles_episode_0000034_0020.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000034",
+        "frame": 60,
+        "path": "raw/pick_dual_bottles/episode_0000034.hdf5",
+        "prompt": "Hold the smooth bottle with red lid in one hand and the plastic bottle in another.",
+        "teacher": "pick_dual_bottles_episode_0000034_0060.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000034",
+        "frame": 100,
+        "path": "raw/pick_dual_bottles/episode_0000034.hdf5",
+        "prompt": "Hold the smooth bottle with red lid in one hand and the plastic bottle in another.",
+        "teacher": "pick_dual_bottles_episode_0000034_0100.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000022",
+        "frame": 21,
+        "path": "raw/pick_dual_bottles/episode_0000022.hdf5",
+        "prompt": "Grab the brown bottle with red label with one hand, then reach for the medium green bottle with capped neck.",
+        "teacher": "pick_dual_bottles_episode_0000022_0021.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000022",
+        "frame": 63,
+        "path": "raw/pick_dual_bottles/episode_0000022.hdf5",
+        "prompt": "Grab the brown bottle with red label with one hand, then reach for the medium green bottle with capped neck.",
+        "teacher": "pick_dual_bottles_episode_0000022_0063.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000022",
+        "frame": 105,
+        "path": "raw/pick_dual_bottles/episode_0000022.hdf5",
+        "prompt": "Grab the brown bottle with red label with one hand, then reach for the medium green bottle with capped neck.",
+        "teacher": "pick_dual_bottles_episode_0000022_0105.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000039",
+        "frame": 21,
+        "path": "raw/pick_dual_bottles/episode_0000039.hdf5",
+        "prompt": "Grab the dark drink bottle with logo with one hand, then reach for the smooth green plastic bottle.",
+        "teacher": "pick_dual_bottles_episode_0000039_0021.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000039",
+        "frame": 63,
+        "path": "raw/pick_dual_bottles/episode_0000039.hdf5",
+        "prompt": "Grab the dark drink bottle with logo with one hand, then reach for the smooth green plastic bottle.",
+        "teacher": "pick_dual_bottles_episode_0000039_0063.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000039",
+        "frame": 105,
+        "path": "raw/pick_dual_bottles/episode_0000039.hdf5",
+        "prompt": "Grab the dark drink bottle with logo with one hand, then reach for the smooth green plastic bottle.",
+        "teacher": "pick_dual_bottles_episode_0000039_0105.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000028",
+        "frame": 19,
+        "path": "raw/pick_dual_bottles/episode_0000028.hdf5",
+        "prompt": "Pick the dark drink bottle with logo first, then pick the bottle with white printed label.",
+        "teacher": "pick_dual_bottles_episode_0000028_0019.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000028",
+        "frame": 57,
+        "path": "raw/pick_dual_bottles/episode_0000028.hdf5",
+        "prompt": "Pick the dark drink bottle with logo first, then pick the bottle with white printed label.",
+        "teacher": "pick_dual_bottles_episode_0000028_0057.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000028",
+        "frame": 95,
+        "path": "raw/pick_dual_bottles/episode_0000028.hdf5",
+        "prompt": "Pick the dark drink bottle with logo first, then pick the bottle with white printed label.",
+        "teacher": "pick_dual_bottles_episode_0000028_0095.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000035",
+        "frame": 20,
+        "path": "raw/pick_dual_bottles/episode_0000035.hdf5",
+        "prompt": "Pick the red-capped bottle with one hand, pick the smooth green plastic bottle next.",
+        "teacher": "pick_dual_bottles_episode_0000035_0020.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000035",
+        "frame": 60,
+        "path": "raw/pick_dual_bottles/episode_0000035.hdf5",
+        "prompt": "Pick the red-capped bottle with one hand, pick the smooth green plastic bottle next.",
+        "teacher": "pick_dual_bottles_episode_0000035_0060.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000035",
+        "frame": 100,
+        "path": "raw/pick_dual_bottles/episode_0000035.hdf5",
+        "prompt": "Pick the red-capped bottle with one hand, pick the smooth green plastic bottle next.",
+        "teacher": "pick_dual_bottles_episode_0000035_0100.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000015",
+        "frame": 20,
+        "path": "raw/pick_dual_bottles/episode_0000015.hdf5",
+        "prompt": "Catch the Coca-Cola bottle, then catch the medium green bottle with capped neck.",
+        "teacher": "pick_dual_bottles_episode_0000015_0020.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000015",
+        "frame": 61,
+        "path": "raw/pick_dual_bottles/episode_0000015.hdf5",
+        "prompt": "Catch the Coca-Cola bottle, then catch the medium green bottle with capped neck.",
+        "teacher": "pick_dual_bottles_episode_0000015_0061.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000015",
+        "frame": 101,
+        "path": "raw/pick_dual_bottles/episode_0000015.hdf5",
+        "prompt": "Catch the Coca-Cola bottle, then catch the medium green bottle with capped neck.",
+        "teacher": "pick_dual_bottles_episode_0000015_0101.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000011",
+        "frame": 20,
+        "path": "raw/pick_dual_bottles/episode_0000011.hdf5",
+        "prompt": "Lift the plastic drink bottle and the bottle with rounded neck together with both hands.",
+        "teacher": "pick_dual_bottles_episode_0000011_0020.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000011",
+        "frame": 61,
+        "path": "raw/pick_dual_bottles/episode_0000011.hdf5",
+        "prompt": "Lift the plastic drink bottle and the bottle with rounded neck together with both hands.",
+        "teacher": "pick_dual_bottles_episode_0000011_0061.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000011",
+        "frame": 102,
+        "path": "raw/pick_dual_bottles/episode_0000011.hdf5",
+        "prompt": "Lift the plastic drink bottle and the bottle with rounded neck together with both hands.",
+        "teacher": "pick_dual_bottles_episode_0000011_0102.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000027",
+        "frame": 19,
+        "path": "raw/pick_dual_bottles/episode_0000027.hdf5",
+        "prompt": "Catch the dark drink bottle with logo first, then catch the bottle with ridges near base.",
+        "teacher": "pick_dual_bottles_episode_0000027_0019.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000027",
+        "frame": 57,
+        "path": "raw/pick_dual_bottles/episode_0000027.hdf5",
+        "prompt": "Catch the dark drink bottle with logo first, then catch the bottle with ridges near base.",
+        "teacher": "pick_dual_bottles_episode_0000027_0057.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000027",
+        "frame": 95,
+        "path": "raw/pick_dual_bottles/episode_0000027.hdf5",
+        "prompt": "Catch the dark drink bottle with logo first, then catch the bottle with ridges near base.",
+        "teacher": "pick_dual_bottles_episode_0000027_0095.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000003",
+        "frame": 20,
+        "path": "raw/pick_dual_bottles/episode_0000003.hdf5",
+        "prompt": "Hold the bottle with ridges on bottom in one hand and the medium green bottle with capped neck in another.",
+        "teacher": "pick_dual_bottles_episode_0000003_0020.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000003",
+        "frame": 61,
+        "path": "raw/pick_dual_bottles/episode_0000003.hdf5",
+        "prompt": "Hold the bottle with ridges on bottom in one hand and the medium green bottle with capped neck in another.",
+        "teacher": "pick_dual_bottles_episode_0000003_0061.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000003",
+        "frame": 102,
+        "path": "raw/pick_dual_bottles/episode_0000003.hdf5",
+        "prompt": "Hold the bottle with ridges on bottom in one hand and the medium green bottle with capped neck in another.",
+        "teacher": "pick_dual_bottles_episode_0000003_0102.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000023",
+        "frame": 33,
+        "path": "raw/pick_dual_bottles/episode_0000023.hdf5",
+        "prompt": "Catch the brown bottle with red label with one hand, catch the bottle with white printed label with the other.",
+        "teacher": "pick_dual_bottles_episode_0000023_0033.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000023",
+        "frame": 99,
+        "path": "raw/pick_dual_bottles/episode_0000023.hdf5",
+        "prompt": "Catch the brown bottle with red label with one hand, catch the bottle with white printed label with the other.",
+        "teacher": "pick_dual_bottles_episode_0000023_0099.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000031",
+        "frame": 30,
+        "path": "raw/pick_dual_bottles/episode_0000031.hdf5",
+        "prompt": "Catch the dark drink bottle with logo with one hand, catch the smooth green bottle with the other.",
+        "teacher": "pick_dual_bottles_episode_0000031_0030.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000031",
+        "frame": 91,
+        "path": "raw/pick_dual_bottles/episode_0000031.hdf5",
+        "prompt": "Catch the dark drink bottle with logo with one hand, catch the smooth green bottle with the other.",
+        "teacher": "pick_dual_bottles_episode_0000031_0091.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000040",
+        "frame": 29,
+        "path": "raw/pick_dual_bottles/episode_0000040.hdf5",
+        "prompt": "Grab the brown bottle with red label with an arm, grab the green bottle with indented base next.",
+        "teacher": "pick_dual_bottles_episode_0000040_0029.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000040",
+        "frame": 89,
+        "path": "raw/pick_dual_bottles/episode_0000040.hdf5",
+        "prompt": "Grab the brown bottle with red label with an arm, grab the green bottle with indented base next.",
+        "teacher": "pick_dual_bottles_episode_0000040_0089.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000012",
+        "frame": 31,
+        "path": "raw/pick_dual_bottles/episode_0000012.hdf5",
+        "prompt": "Hold the Coca-Cola bottle in one hand, the medium green bottle in another.",
+        "teacher": "pick_dual_bottles_episode_0000012_0031.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000012",
+        "frame": 93,
+        "path": "raw/pick_dual_bottles/episode_0000012.hdf5",
+        "prompt": "Hold the Coca-Cola bottle in one hand, the medium green bottle in another.",
+        "teacher": "pick_dual_bottles_episode_0000012_0093.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000043",
+        "frame": 33,
+        "path": "raw/pick_dual_bottles/episode_0000043.hdf5",
+        "prompt": "Use each arm to grab the long thin bottle and the medium green bottle with capped neck.",
+        "teacher": "pick_dual_bottles_episode_0000043_0033.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000043",
+        "frame": 99,
+        "path": "raw/pick_dual_bottles/episode_0000043.hdf5",
+        "prompt": "Use each arm to grab the long thin bottle and the medium green bottle with capped neck.",
+        "teacher": "pick_dual_bottles_episode_0000043_0099.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000004",
+        "frame": 30,
+        "path": "raw/pick_dual_bottles/episode_0000004.hdf5",
+        "prompt": "Hold the hand-sized soda bottle in one hand, the bottle with narrow top in another.",
+        "teacher": "pick_dual_bottles_episode_0000004_0030.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000004",
+        "frame": 90,
+        "path": "raw/pick_dual_bottles/episode_0000004.hdf5",
+        "prompt": "Hold the hand-sized soda bottle in one hand, the bottle with narrow top in another.",
+        "teacher": "pick_dual_bottles_episode_0000004_0090.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000021",
+        "frame": 33,
+        "path": "raw/pick_dual_bottles/episode_0000021.hdf5",
+        "prompt": "Use one arm for the bottle with ridges on bottom and the other for the medium-sized green bottle.",
+        "teacher": "pick_dual_bottles_episode_0000021_0033.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000021",
+        "frame": 99,
+        "path": "raw/pick_dual_bottles/episode_0000021.hdf5",
+        "prompt": "Use one arm for the bottle with ridges on bottom and the other for the medium-sized green bottle.",
+        "teacher": "pick_dual_bottles_episode_0000021_0099.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000016",
+        "frame": 31,
+        "path": "raw/pick_dual_bottles/episode_0000016.hdf5",
+        "prompt": "Grab the plastic drink bottle with one hand, then reach for the bottle with white printed label.",
+        "teacher": "pick_dual_bottles_episode_0000016_0031.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000016",
+        "frame": 93,
+        "path": "raw/pick_dual_bottles/episode_0000016.hdf5",
+        "prompt": "Grab the plastic drink bottle with one hand, then reach for the bottle with white printed label.",
+        "teacher": "pick_dual_bottles_episode_0000016_0093.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000038",
+        "frame": 31,
+        "path": "raw/pick_dual_bottles/episode_0000038.hdf5",
+        "prompt": "Take the Coca-Cola bottle, then use the other arm for the handheld green bottle.",
+        "teacher": "pick_dual_bottles_episode_0000038_0031.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000038",
+        "frame": 94,
+        "path": "raw/pick_dual_bottles/episode_0000038.hdf5",
+        "prompt": "Take the Coca-Cola bottle, then use the other arm for the handheld green bottle.",
+        "teacher": "pick_dual_bottles_episode_0000038_0094.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000019",
+        "frame": 31,
+        "path": "raw/pick_dual_bottles/episode_0000019.hdf5",
+        "prompt": "Handle the bottle with white neck and red top and the medium-sized green bottle together without arm details.",
+        "teacher": "pick_dual_bottles_episode_0000019_0031.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000019",
+        "frame": 94,
+        "path": "raw/pick_dual_bottles/episode_0000019.hdf5",
+        "prompt": "Handle the bottle with white neck and red top and the medium-sized green bottle together without arm details.",
+        "teacher": "pick_dual_bottles_episode_0000019_0094.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000001",
+        "frame": 51,
+        "path": "raw/stack_bowls_two/episode_0000001.hdf5",
+        "prompt": "Arrange the glazed bowl with curved sides, lift the glazed bowl with curved sides with the arm, and stack them.",
+        "teacher": "stack_bowls_two_episode_0000001_0051.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000001",
+        "frame": 153,
+        "path": "raw/stack_bowls_two/episode_0000001.hdf5",
+        "prompt": "Arrange the glazed bowl with curved sides, lift the glazed bowl with curved sides with the arm, and stack them.",
+        "teacher": "stack_bowls_two_episode_0000001_0153.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000001",
+        "frame": 255,
+        "path": "raw/stack_bowls_two/episode_0000001.hdf5",
+        "prompt": "Arrange the glazed bowl with curved sides, lift the glazed bowl with curved sides with the arm, and stack them.",
+        "teacher": "stack_bowls_two_episode_0000001_0255.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000011",
+        "frame": 51,
+        "path": "raw/stack_bowls_two/episode_0000011.hdf5",
+        "prompt": "Pick up the rounded bowl with light blue color and set the bowl with shiny texture on it.",
+        "teacher": "stack_bowls_two_episode_0000011_0051.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000011",
+        "frame": 155,
+        "path": "raw/stack_bowls_two/episode_0000011.hdf5",
+        "prompt": "Pick up the rounded bowl with light blue color and set the bowl with shiny texture on it.",
+        "teacher": "stack_bowls_two_episode_0000011_0155.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000011",
+        "frame": 258,
+        "path": "raw/stack_bowls_two/episode_0000011.hdf5",
+        "prompt": "Pick up the rounded bowl with light blue color and set the bowl with shiny texture on it.",
+        "teacher": "stack_bowls_two_episode_0000011_0258.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000002",
+        "frame": 50,
+        "path": "raw/stack_bowls_two/episode_0000002.hdf5",
+        "prompt": "Grab the ceramic bowl with earthy brown trim, position it, and place the glazed bowl with curved sides on top.",
+        "teacher": "stack_bowls_two_episode_0000002_0050.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000002",
+        "frame": 152,
+        "path": "raw/stack_bowls_two/episode_0000002.hdf5",
+        "prompt": "Grab the ceramic bowl with earthy brown trim, position it, and place the glazed bowl with curved sides on top.",
+        "teacher": "stack_bowls_two_episode_0000002_0152.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000002",
+        "frame": 254,
+        "path": "raw/stack_bowls_two/episode_0000002.hdf5",
+        "prompt": "Grab the ceramic bowl with earthy brown trim, position it, and place the glazed bowl with curved sides on top.",
+        "teacher": "stack_bowls_two_episode_0000002_0254.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000039",
+        "frame": 52,
+        "path": "raw/stack_bowls_two/episode_0000039.hdf5",
+        "prompt": "Pick the rounded bowl with light blue color, position on the table, and place the blue bowl over it.",
+        "teacher": "stack_bowls_two_episode_0000039_0052.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000039",
+        "frame": 157,
+        "path": "raw/stack_bowls_two/episode_0000039.hdf5",
+        "prompt": "Pick the rounded bowl with light blue color, position on the table, and place the blue bowl over it.",
+        "teacher": "stack_bowls_two_episode_0000039_0157.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000039",
+        "frame": 262,
+        "path": "raw/stack_bowls_two/episode_0000039.hdf5",
+        "prompt": "Pick the rounded bowl with light blue color, position on the table, and place the blue bowl over it.",
+        "teacher": "stack_bowls_two_episode_0000039_0262.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000030",
+        "frame": 52,
+        "path": "raw/stack_bowls_two/episode_0000030.hdf5",
+        "prompt": "Place the medium-sized bowl for holding food down, then set the ceramic bowl above it.",
+        "teacher": "stack_bowls_two_episode_0000030_0052.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000030",
+        "frame": 158,
+        "path": "raw/stack_bowls_two/episode_0000030.hdf5",
+        "prompt": "Place the medium-sized bowl for holding food down, then set the ceramic bowl above it.",
+        "teacher": "stack_bowls_two_episode_0000030_0158.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000030",
+        "frame": 263,
+        "path": "raw/stack_bowls_two/episode_0000030.hdf5",
+        "prompt": "Place the medium-sized bowl for holding food down, then set the ceramic bowl above it.",
+        "teacher": "stack_bowls_two_episode_0000030_0263.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000023",
+        "frame": 51,
+        "path": "raw/stack_bowls_two/episode_0000023.hdf5",
+        "prompt": "Lift the bowl with shiny texture using the right arm, set it down, and stack the blue bowl with slightly rounded base using the left arm.",
+        "teacher": "stack_bowls_two_episode_0000023_0051.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000023",
+        "frame": 154,
+        "path": "raw/stack_bowls_two/episode_0000023.hdf5",
+        "prompt": "Lift the bowl with shiny texture using the right arm, set it down, and stack the blue bowl with slightly rounded base using the left arm.",
+        "teacher": "stack_bowls_two_episode_0000023_0154.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000023",
+        "frame": 256,
+        "path": "raw/stack_bowls_two/episode_0000023.hdf5",
+        "prompt": "Lift the bowl with shiny texture using the right arm, set it down, and stack the blue bowl with slightly rounded base using the left arm.",
+        "teacher": "stack_bowls_two_episode_0000023_0256.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000048",
+        "frame": 52,
+        "path": "raw/stack_bowls_two/episode_0000048.hdf5",
+        "prompt": "Grab the bowl with shiny texture, then stack the small bowl with brown edge on top.",
+        "teacher": "stack_bowls_two_episode_0000048_0052.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000048",
+        "frame": 158,
+        "path": "raw/stack_bowls_two/episode_0000048.hdf5",
+        "prompt": "Grab the bowl with shiny texture, then stack the small bowl with brown edge on top.",
+        "teacher": "stack_bowls_two_episode_0000048_0158.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000048",
+        "frame": 263,
+        "path": "raw/stack_bowls_two/episode_0000048.hdf5",
+        "prompt": "Grab the bowl with shiny texture, then stack the small bowl with brown edge on top.",
+        "teacher": "stack_bowls_two_episode_0000048_0263.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000049",
+        "frame": 55,
+        "path": "raw/stack_bowls_two/episode_0000049.hdf5",
+        "prompt": "Stack the medium-sized bowl for holding food securely on top of the ceramic bowl with earthy brown trim.",
+        "teacher": "stack_bowls_two_episode_0000049_0055.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000049",
+        "frame": 167,
+        "path": "raw/stack_bowls_two/episode_0000049.hdf5",
+        "prompt": "Stack the medium-sized bowl for holding food securely on top of the ceramic bowl with earthy brown trim.",
+        "teacher": "stack_bowls_two_episode_0000049_0167.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000049",
+        "frame": 279,
+        "path": "raw/stack_bowls_two/episode_0000049.hdf5",
+        "prompt": "Stack the medium-sized bowl for holding food securely on top of the ceramic bowl with earthy brown trim.",
+        "teacher": "stack_bowls_two_episode_0000049_0279.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000033",
+        "frame": 50,
+        "path": "raw/stack_bowls_two/episode_0000033.hdf5",
+        "prompt": "Pick up the small bowl with brown edge, grab the curved bowl light blue shade, and stack the curved bowl light blue shade on the small bowl with brown edge.",
+        "teacher": "stack_bowls_two_episode_0000033_0050.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000033",
+        "frame": 151,
+        "path": "raw/stack_bowls_two/episode_0000033.hdf5",
+        "prompt": "Pick up the small bowl with brown edge, grab the curved bowl light blue shade, and stack the curved bowl light blue shade on the small bowl with brown edge.",
+        "teacher": "stack_bowls_two_episode_0000033_0151.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000033",
+        "frame": 251,
+        "path": "raw/stack_bowls_two/episode_0000033.hdf5",
+        "prompt": "Pick up the small bowl with brown edge, grab the curved bowl light blue shade, and stack the curved bowl light blue shade on the small bowl with brown edge.",
+        "teacher": "stack_bowls_two_episode_0000033_0251.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000003",
+        "frame": 50,
+        "path": "raw/stack_bowls_two/episode_0000003.hdf5",
+        "prompt": "Grab the dark inside bowl light blue outside, lift it up, position the medium-sized bowl for holding food, and stack them.",
+        "teacher": "stack_bowls_two_episode_0000003_0050.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000003",
+        "frame": 150,
+        "path": "raw/stack_bowls_two/episode_0000003.hdf5",
+        "prompt": "Grab the dark inside bowl light blue outside, lift it up, position the medium-sized bowl for holding food, and stack them.",
+        "teacher": "stack_bowls_two_episode_0000003_0150.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000003",
+        "frame": 250,
+        "path": "raw/stack_bowls_two/episode_0000003.hdf5",
+        "prompt": "Grab the dark inside bowl light blue outside, lift it up, position the medium-sized bowl for holding food, and stack them.",
+        "teacher": "stack_bowls_two_episode_0000003_0250.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000034",
+        "frame": 82,
+        "path": "raw/stack_bowls_two/episode_0000034.hdf5",
+        "prompt": "With the left arm, lift the bowl with brown outer rim and stack the ceramic bowl using the right arm.",
+        "teacher": "stack_bowls_two_episode_0000034_0082.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000034",
+        "frame": 246,
+        "path": "raw/stack_bowls_two/episode_0000034.hdf5",
+        "prompt": "With the left arm, lift the bowl with brown outer rim and stack the ceramic bowl using the right arm.",
+        "teacher": "stack_bowls_two_episode_0000034_0246.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000025",
+        "frame": 79,
+        "path": "raw/stack_bowls_two/episode_0000025.hdf5",
+        "prompt": "Align the curved bowl light blue shade and the ceramic bowl with earthy brown trim, then stack the ceramic bowl with earthy brown trim on the curved bowl light blue shade.",
+        "teacher": "stack_bowls_two_episode_0000025_0079.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000025",
+        "frame": 237,
+        "path": "raw/stack_bowls_two/episode_0000025.hdf5",
+        "prompt": "Align the curved bowl light blue shade and the ceramic bowl with earthy brown trim, then stack the ceramic bowl with earthy brown trim on the curved bowl light blue shade.",
+        "teacher": "stack_bowls_two_episode_0000025_0237.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000014",
+        "frame": 87,
+        "path": "raw/stack_bowls_two/episode_0000014.hdf5",
+        "prompt": "Position the curved bowl light blue shade with the arm, then set the curved bowl light blue shade above it.",
+        "teacher": "stack_bowls_two_episode_0000014_0087.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000014",
+        "frame": 261,
+        "path": "raw/stack_bowls_two/episode_0000014.hdf5",
+        "prompt": "Position the curved bowl light blue shade with the arm, then set the curved bowl light blue shade above it.",
+        "teacher": "stack_bowls_two_episode_0000014_0261.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000045",
+        "frame": 77,
+        "path": "raw/stack_bowls_two/episode_0000045.hdf5",
+        "prompt": "Lift the ceramic bowl with earthy brown trim, position the bowl with shiny texture above it, and stack.",
+        "teacher": "stack_bowls_two_episode_0000045_0077.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000045",
+        "frame": 233,
+        "path": "raw/stack_bowls_two/episode_0000045.hdf5",
+        "prompt": "Lift the ceramic bowl with earthy brown trim, position the bowl with shiny texture above it, and stack.",
+        "teacher": "stack_bowls_two_episode_0000045_0233.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000031",
+        "frame": 75,
+        "path": "raw/stack_bowls_two/episode_0000031.hdf5",
+        "prompt": "Lift the curved bowl light blue shade, then stack it on the ceramic bowl.",
+        "teacher": "stack_bowls_two_episode_0000031_0075.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000031",
+        "frame": 226,
+        "path": "raw/stack_bowls_two/episode_0000031.hdf5",
+        "prompt": "Lift the curved bowl light blue shade, then stack it on the ceramic bowl.",
+        "teacher": "stack_bowls_two_episode_0000031_0226.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000035",
+        "frame": 76,
+        "path": "raw/stack_bowls_two/episode_0000035.hdf5",
+        "prompt": "Hold the small bowl with brown edge and stack the ceramic bowl with earthy brown trim neatly atop.",
+        "teacher": "stack_bowls_two_episode_0000035_0076.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000035",
+        "frame": 228,
+        "path": "raw/stack_bowls_two/episode_0000035.hdf5",
+        "prompt": "Hold the small bowl with brown edge and stack the ceramic bowl with earthy brown trim neatly atop.",
+        "teacher": "stack_bowls_two_episode_0000035_0228.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000022",
+        "frame": 78,
+        "path": "raw/stack_bowls_two/episode_0000022.hdf5",
+        "prompt": "Grasp the blue bowl with slightly rounded base, then use the arm to align and stack the ceramic bowl.",
+        "teacher": "stack_bowls_two_episode_0000022_0078.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000022",
+        "frame": 235,
+        "path": "raw/stack_bowls_two/episode_0000022.hdf5",
+        "prompt": "Grasp the blue bowl with slightly rounded base, then use the arm to align and stack the ceramic bowl.",
+        "teacher": "stack_bowls_two_episode_0000022_0235.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000020",
+        "frame": 79,
+        "path": "raw/stack_bowls_two/episode_0000020.hdf5",
+        "prompt": "Lift the ceramic bowl, position the small bowl with brown edge above it, and stack.",
+        "teacher": "stack_bowls_two_episode_0000020_0079.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000020",
+        "frame": 238,
+        "path": "raw/stack_bowls_two/episode_0000020.hdf5",
+        "prompt": "Lift the ceramic bowl, position the small bowl with brown edge above it, and stack.",
+        "teacher": "stack_bowls_two_episode_0000020_0238.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000032",
+        "frame": 82,
+        "path": "raw/stack_bowls_two/episode_0000032.hdf5",
+        "prompt": "Lift the dark inside bowl light blue outside, position the dark inside bowl light blue outside above it, and stack.",
+        "teacher": "stack_bowls_two_episode_0000032_0082.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000032",
+        "frame": 248,
+        "path": "raw/stack_bowls_two/episode_0000032.hdf5",
+        "prompt": "Lift the dark inside bowl light blue outside, position the dark inside bowl light blue outside above it, and stack.",
+        "teacher": "stack_bowls_two_episode_0000032_0248.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000036",
+        "frame": 77,
+        "path": "raw/stack_bowls_two/episode_0000036.hdf5",
+        "prompt": "Lift the rounded bowl with light blue color using the right arm, set it down, and stack the medium-sized bowl for holding food using the left arm.",
+        "teacher": "stack_bowls_two_episode_0000036_0077.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000036",
+        "frame": 231,
+        "path": "raw/stack_bowls_two/episode_0000036.hdf5",
+        "prompt": "Lift the rounded bowl with light blue color using the right arm, set it down, and stack the medium-sized bowl for holding food using the left arm.",
+        "teacher": "stack_bowls_two_episode_0000036_0231.npy"
+      }
+    ],
+    "validation": [
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000030",
+        "frame": 58,
+        "path": "raw/pick_dual_bottles/episode_0000030.hdf5",
+        "prompt": "Lift the plastic drink bottle and the smooth green plastic bottle together with both hands.",
+        "teacher": "pick_dual_bottles_episode_0000030_0058.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000032",
+        "frame": 58,
+        "path": "raw/pick_dual_bottles/episode_0000032.hdf5",
+        "prompt": "Pick up the plastic drink bottle and the medium green bottle with capped neck using separate hands.",
+        "teacher": "pick_dual_bottles_episode_0000032_0058.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000000",
+        "frame": 62,
+        "path": "raw/pick_dual_bottles/episode_0000000.hdf5",
+        "prompt": "Grab the brown bottle with red label with an arm, grab the bottle with ridges near base next.",
+        "teacher": "pick_dual_bottles_episode_0000000_0062.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000047",
+        "frame": 61,
+        "path": "raw/pick_dual_bottles/episode_0000047.hdf5",
+        "prompt": "Use one arm for the narrow-necked bottle and the other for the smooth green bottle.",
+        "teacher": "pick_dual_bottles_episode_0000047_0061.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000013",
+        "frame": 60,
+        "path": "raw/pick_dual_bottles/episode_0000013.hdf5",
+        "prompt": "Use each arm to grab the narrow-necked bottle and the smooth green bottle.",
+        "teacher": "pick_dual_bottles_episode_0000013_0060.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000006",
+        "frame": 64,
+        "path": "raw/pick_dual_bottles/episode_0000006.hdf5",
+        "prompt": "Secure the Coca-Cola bottle in one hand, the bottle with white printed label in other.",
+        "teacher": "pick_dual_bottles_episode_0000006_0064.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000025",
+        "frame": 63,
+        "path": "raw/pick_dual_bottles/episode_0000025.hdf5",
+        "prompt": "Take the medium dark brown bottle with one arm, hold the medium green bottle with capped neck too.",
+        "teacher": "pick_dual_bottles_episode_0000025_0063.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000044",
+        "frame": 67,
+        "path": "raw/pick_dual_bottles/episode_0000044.hdf5",
+        "prompt": "Lift the bottle with white neck and red top with one arm and the bottle with white printed label with the other.",
+        "teacher": "pick_dual_bottles_episode_0000044_0067.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000020",
+        "frame": 58,
+        "path": "raw/pick_dual_bottles/episode_0000020.hdf5",
+        "prompt": "Grab the Coca-Cola bottle with one arm, the medium green bottle with the other.",
+        "teacher": "pick_dual_bottles_episode_0000020_0058.npy"
+      },
+      {
+        "task": "pick_dual_bottles",
+        "episode": "episode_0000049",
+        "frame": 56,
+        "path": "raw/pick_dual_bottles/episode_0000049.hdf5",
+        "prompt": "Take the brown bottle with red label, then use the other arm for the bottle with rounded neck.",
+        "teacher": "pick_dual_bottles_episode_0000049_0056.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000043",
+        "frame": 155,
+        "path": "raw/stack_bowls_two/episode_0000043.hdf5",
+        "prompt": "Lift the blue bowl with slightly rounded base, put it on the table, and stack the glazed bowl with curved sides above.",
+        "teacher": "stack_bowls_two_episode_0000043_0155.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000017",
+        "frame": 150,
+        "path": "raw/stack_bowls_two/episode_0000017.hdf5",
+        "prompt": "Set down the ceramic bowl with earthy brown trim and drop the ceramic bowl with earthy brown trim on top.",
+        "teacher": "stack_bowls_two_episode_0000017_0150.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000037",
+        "frame": 157,
+        "path": "raw/stack_bowls_two/episode_0000037.hdf5",
+        "prompt": "Place the blue bowl on the surface, then stack the bowl with brown outer rim above it.",
+        "teacher": "stack_bowls_two_episode_0000037_0157.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000007",
+        "frame": 158,
+        "path": "raw/stack_bowls_two/episode_0000007.hdf5",
+        "prompt": "the small bowl with brown edge goes at the bottom, the bowl with brown outer rim rests above.",
+        "teacher": "stack_bowls_two_episode_0000007_0158.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000026",
+        "frame": 152,
+        "path": "raw/stack_bowls_two/episode_0000026.hdf5",
+        "prompt": "Lift the dark inside bowl light blue outside, lay it down, and stack the ceramic bowl with earthy brown trim on top.",
+        "teacher": "stack_bowls_two_episode_0000026_0152.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000013",
+        "frame": 147,
+        "path": "raw/stack_bowls_two/episode_0000013.hdf5",
+        "prompt": "Lift the small bowl with brown edge, stack it precisely on top of the blue bowl with slightly rounded base.",
+        "teacher": "stack_bowls_two_episode_0000013_0147.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000047",
+        "frame": 153,
+        "path": "raw/stack_bowls_two/episode_0000047.hdf5",
+        "prompt": "With the left arm, lift the glazed bowl with curved sides and stack the ceramic bowl with earthy brown trim using the right arm.",
+        "teacher": "stack_bowls_two_episode_0000047_0153.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000018",
+        "frame": 156,
+        "path": "raw/stack_bowls_two/episode_0000018.hdf5",
+        "prompt": "Arrange the curved bowl light blue shade, lift the rounded bowl with light blue color with the arm, and stack them.",
+        "teacher": "stack_bowls_two_episode_0000018_0156.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000044",
+        "frame": 160,
+        "path": "raw/stack_bowls_two/episode_0000044.hdf5",
+        "prompt": "Lift the medium-sized bowl for holding food, grab the dark inside bowl light blue outside, and set the dark inside bowl light blue outside on the medium-sized bowl for holding food.",
+        "teacher": "stack_bowls_two_episode_0000044_0160.npy"
+      },
+      {
+        "task": "stack_bowls_two",
+        "episode": "episode_0000010",
+        "frame": 162,
+        "path": "raw/stack_bowls_two/episode_0000010.hdf5",
+        "prompt": "Grab the glazed bowl with curved sides, set it down, then place the rounded bowl with light blue color over it.",
+        "teacher": "stack_bowls_two_episode_0000010_0162.npy"
+      }
+    ]
+  },
+  "reserved": {
+    "pick_dual_bottles": [
+      "pick_dual_bottles/aloha_agilex/data/episode_0000008.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000029.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000033.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000046.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000005.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000036.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000037.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000002.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000014.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000041.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000001.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000045.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000007.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000009.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000017.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000048.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000026.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000018.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000042.hdf5",
+      "pick_dual_bottles/aloha_agilex/data/episode_0000024.hdf5"
+    ],
+    "stack_bowls_two": [
+      "stack_bowls_two/aloha_agilex/data/episode_0000006.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000016.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000005.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000000.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000028.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000012.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000040.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000004.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000015.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000029.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000046.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000008.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000042.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000019.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000038.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000009.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000024.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000027.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000021.hdf5",
+      "stack_bowls_two/aloha_agilex/data/episode_0000041.hdf5"
+    ]
+  }
+}

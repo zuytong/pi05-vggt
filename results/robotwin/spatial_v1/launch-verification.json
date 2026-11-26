@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-21T23:03:20.273321+08:00",
+  "started_at": "2026-11-21T22:47:01+08:00",
+  "status": "2026-11-21T22:52:26+08:00 evaluating_original_policy",
+  "baseline_completed": 5,
+  "baseline_successes": 4,
+  "technical_errors": 0,
+  "fixed_expert_cases": 20,
+  "data_complete": false,
+  "data_recovery_exit": null,
+  "range_transfer": {
+    "status": "transferring",
+    "received_bytes": 100663296,
+    "expected_bytes": 937479510,
+    "complete_ranges": 12
+  },
+  "range_errors": [],
+  "archives": []
+}

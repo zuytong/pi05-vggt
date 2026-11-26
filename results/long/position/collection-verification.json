@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "collected_at": "2026-11-18T16:34:03.745137+08:00",
+  "server_exit_code": 0,
+  "episodes_per_seed": {
+    "0": 500,
+    "1": 500
+  },
+  "archive": "E:\\AAAwork\\PI_study\\VGGT_Backup_20261118_position_D\\long-position-20261118.tar.gz",
+  "archive_sha256": "cd4d547217b28ac172540d2de35769f6d21451ff01ba2e6664a2c26ca56cb25d",
+  "remote_archive": "/data/pi_vggt_sf/backups/long-position-20261118.tar.gz",
+  "C_checkpoint_sha256": "11dfc986260f43dbc069ccfb2bf03d0210f82420103bfe5e2117635fc03522e7",
+  "D_checkpoint_sha256": "f843195734b9ad8d125bb5f66f528bdb19bb3d9a97ef462fb8244f7b107f4552",
+  "position_sha256": "ea54ff36b86399002740907f148547946ef201f5ca68cc3e20c47b3547ba2173",
+  "local_recomputation_identical": true,
+  "archived_videos_matched_to_episode_logs": 1000
+}

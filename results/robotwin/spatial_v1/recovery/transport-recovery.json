@@ -1,0 +1,8 @@
+{
+  "changed_at": "2026-11-21T23:02:29.217175+08:00",
+  "reason": "Repeated incomplete ZIP member bodies",
+  "change": "Verified full archives with eight-MiB resumable ranges; unchanged extraction and split implementation",
+  "source_sha256": "4b471a8fbd6a43f9643b91a1a6bea4dd77232ad0890d402e770198af3af4bb19",
+  "retained_raw_files": 27,
+  "previous_attempt_exit": "0"
+}

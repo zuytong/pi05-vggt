@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "task": "stack_blocks_three",
+    "episode": "episode_0000027",
+    "frame": 226,
+    "path": "raw/stack_blocks_three/episode_0000027.hdf5",
+    "prompt": "Use the right arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+    "teacher": "stack_blocks_three_episode_0000027_0226.npy"
+  },
+  "ephemeral_updates": {
+    "B": {
+      "action_loss": 0.0006907572969794273,
+      "adapter_gradient": 0.0017982625868171453,
+      "adapter_update": 0.007638794369995594,
+      "alignment_loss": 0.0,
+      "loss": 0.0006907572969794273
+    },
+    "C0": {
+      "action_loss": 0.0006907572969794273,
+      "adapter_gradient": 0.0017982625868171453,
+      "adapter_update": 0.007638794369995594,
+      "alignment_loss": 0.9763092398643494,
+      "loss": 0.0006907572969794273
+    },
+    "C0_1": {
+      "action_loss": 0.0006907572969794273,
+      "adapter_gradient": 0.0018872026121243834,
+      "adapter_update": 0.007754392921924591,
+      "alignment_loss": 0.9763092398643494,
+      "loss": 0.09832168370485306
+    }
+  },
+  "scope": "No checkpoint written; the initial parameters are not replaced"
+}

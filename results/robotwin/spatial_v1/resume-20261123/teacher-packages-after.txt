@@ -1,0 +1,44 @@
+certifi==2026.10.23
+charset-normalizer==3.5.2
+einops==0.8.1
+filelock @ file:///data/pi_vggt_sf/cache/wheels/filelock-4.1.0-py3-none-any.whl
+fsspec @ file:///data/pi_vggt_sf/cache/wheels/fsspec-2026.9.0-py3-none-any.whl
+h5py==3.11.0
+hf-xet==1.8.0
+huggingface-hub==0.32.3
+idna==3.20
+jinja2 @ file:///data/pi_vggt_sf/cache/wheels/jinja2-3.1.6-py3-none-any.whl
+markupsafe==3.0.3
+mpmath==1.3.0
+networkx @ file:///data/pi_vggt_sf/cache/wheels/networkx-3.4.2-py3-none-any.whl
+numpy==1.26.4
+nvidia-cublas-cu12==12.8.3.14
+nvidia-cuda-cupti-cu12 @ file:///data/pi_vggt_sf/cache/wheels/nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+nvidia-cuda-nvrtc-cu12==12.8.61
+nvidia-cuda-runtime-cu12 @ file:///data/pi_vggt_sf/cache/wheels/nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+nvidia-cudnn-cu12==9.7.1.26
+nvidia-cufft-cu12==11.3.3.41
+nvidia-cufile-cu12 @ file:///data/pi_vggt_sf/cache/wheels/nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+nvidia-curand-cu12 @ file:///data/pi_vggt_sf/cache/wheels/nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl
+nvidia-cusolver-cu12==11.7.2.55
+nvidia-cusparse-cu12 @ file:///data/pi_vggt_sf/cache/wheels/nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+nvidia-cusparselt-cu12 @ file:///data/pi_vggt_sf/cache/wheels/nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl
+nvidia-nccl-cu12==2.26.2
+nvidia-nvjitlink-cu12 @ file:///data/pi_vggt_sf/cache/wheels/nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+nvidia-nvtx-cu12 @ file:///data/pi_vggt_sf/cache/wheels/nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+opencv-python-headless==4.10.0.84
+packaging==26.3
+pillow==11.2.1
+pip==22.0.2
+pyarrow==20.0.0
+pyyaml==6.0.3
+requests==2.34.2
+safetensors==0.5.3
+setuptools==59.6.0
+sympy==1.14.0
+torch @ file:///data/pi_vggt_sf/cache/wheels/torch-2.7.1%2Bcu128-cp310-cp310-manylinux_2_28_x86_64.whl
+torchvision @ file:///data/pi_vggt_sf/cache/wheels/torchvision-0.22.1%2Bcu128-cp310-cp310-manylinux_2_28_x86_64.whl
+tqdm==4.70.1
+triton @ file:///data/pi_vggt_sf/cache/wheels/triton-3.3.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+typing-extensions @ file:///data/pi_vggt_sf/cache/wheels/typing_extensions-4.16.0-py3-none-any.whl
+urllib3==2.8.0

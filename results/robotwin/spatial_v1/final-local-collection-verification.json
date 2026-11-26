@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "archive_sha256": "7a3366ea8ce2cb7b4499daeda579eb59866f8652b1ed8fd083879c3bb01cc981",
+  "files": 54,
+  "evaluations": {
+    "A": {
+      "videos": 20,
+      "traces": 20
+    },
+    "B42": {
+      "videos": 20,
+      "traces": 20
+    },
+    "C42": {
+      "videos": 20,
+      "traces": 20
+    },
+    "B43": {
+      "videos": 20,
+      "traces": 20
+    },
+    "C43": {
+      "videos": 20,
+      "traces": 20
+    }
+  }
+}

@@ -1,0 +1,972 @@
+{
+  "passed": true,
+  "archive_sha256": "70203cbc9161d7c93c5fc6a6d6e4aad93276c126e0ded81d3caf5b5f8855f9bf",
+  "server_input_files_verified": 77,
+  "new_episodes_completed": 56,
+  "baseline_original_episodes_preserved": 4,
+  "distinct_model_case_records": 120,
+  "identical_initial_rgb_cases_all_six_conditions": 20,
+  "tables": {
+    "pick_dual_bottles": {
+      "n_per_group": 10,
+      "successes": {
+        "A": 9,
+        "B42": 9,
+        "C42": 9,
+        "D42": 9,
+        "B43": 9,
+        "C43": 9
+      },
+      "success_rate_percent": {
+        "A": 90.0,
+        "B42": 90.0,
+        "C42": 90.0,
+        "D42": 90.0,
+        "B43": 90.0,
+        "C43": 90.0
+      },
+      "paired_comparisons": {
+        "C42-B42": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C43-B43": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B42-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C42-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "D42-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        }
+      }
+    },
+    "stack_bowls_two": {
+      "n_per_group": 10,
+      "successes": {
+        "A": 10,
+        "B42": 8,
+        "C42": 10,
+        "D42": 10,
+        "B43": 10,
+        "C43": 10
+      },
+      "success_rate_percent": {
+        "A": 100.0,
+        "B42": 80.0,
+        "C42": 100.0,
+        "D42": 100.0,
+        "B43": 100.0,
+        "C43": 100.0
+      },
+      "paired_comparisons": {
+        "C42-B42": {
+          "gains": [
+            [
+              "stack_bowls_two",
+              100004
+            ],
+            [
+              "stack_bowls_two",
+              100009
+            ]
+          ],
+          "losses": [],
+          "difference_percentage_points": 20.0,
+          "exact_mcnemar_two_sided_p": 0.5
+        },
+        "C43-B43": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B42-A": {
+          "gains": [],
+          "losses": [
+            [
+              "stack_bowls_two",
+              100004
+            ],
+            [
+              "stack_bowls_two",
+              100009
+            ]
+          ],
+          "difference_percentage_points": -20.0,
+          "exact_mcnemar_two_sided_p": 0.5
+        },
+        "C42-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "D42-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        }
+      }
+    },
+    "all": {
+      "n_per_group": 20,
+      "successes": {
+        "A": 19,
+        "B42": 17,
+        "C42": 19,
+        "D42": 19,
+        "B43": 19,
+        "C43": 19
+      },
+      "success_rate_percent": {
+        "A": 95.0,
+        "B42": 85.0,
+        "C42": 95.0,
+        "D42": 95.0,
+        "B43": 95.0,
+        "C43": 95.0
+      },
+      "paired_comparisons": {
+        "C42-B42": {
+          "gains": [
+            [
+              "stack_bowls_two",
+              100004
+            ],
+            [
+              "stack_bowls_two",
+              100009
+            ]
+          ],
+          "losses": [],
+          "difference_percentage_points": 10.0,
+          "exact_mcnemar_two_sided_p": 0.5
+        },
+        "C43-B43": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B42-A": {
+          "gains": [],
+          "losses": [
+            [
+              "stack_bowls_two",
+              100004
+            ],
+            [
+              "stack_bowls_two",
+              100009
+            ]
+          ],
+          "difference_percentage_points": -10.0,
+          "exact_mcnemar_two_sided_p": 0.5
+        },
+        "C42-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "D42-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        }
+      }
+    }
+  },
+  "training_seed_means_descriptive": {
+    "B": 90.0,
+    "C": 95.0,
+    "independent_initial_states": 20,
+    "independent_training_seeds": 2
+  },
+  "same_outcomes_as_A": {
+    "B42": false,
+    "C42": true,
+    "D42": true,
+    "B43": true,
+    "C43": true
+  },
+  "case_table": [
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100000,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 108,
+          "video": "pick_dual_bottles-100000.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 109,
+          "video": "pick_dual_bottles-100000.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 110,
+          "video": "pick_dual_bottles-100000.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 109,
+          "video": "pick_dual_bottles-100000.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 109,
+          "video": "pick_dual_bottles-100000.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 109,
+          "video": "pick_dual_bottles-100000.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100001,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 111,
+          "video": "pick_dual_bottles-100001.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 111,
+          "video": "pick_dual_bottles-100001.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 111,
+          "video": "pick_dual_bottles-100001.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 111,
+          "video": "pick_dual_bottles-100001.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 111,
+          "video": "pick_dual_bottles-100001.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 110,
+          "video": "pick_dual_bottles-100001.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100002,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100002.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100002.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100002.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100002.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100002.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100002.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100003,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 103,
+          "video": "pick_dual_bottles-100003.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 103,
+          "video": "pick_dual_bottles-100003.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 103,
+          "video": "pick_dual_bottles-100003.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 103,
+          "video": "pick_dual_bottles-100003.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 103,
+          "video": "pick_dual_bottles-100003.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 103,
+          "video": "pick_dual_bottles-100003.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100004,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 108,
+          "video": "pick_dual_bottles-100004.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 108,
+          "video": "pick_dual_bottles-100004.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 108,
+          "video": "pick_dual_bottles-100004.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 108,
+          "video": "pick_dual_bottles-100004.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 107,
+          "video": "pick_dual_bottles-100004.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 107,
+          "video": "pick_dual_bottles-100004.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100005,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100005.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100005.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100005.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100005.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100005.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100005.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100006,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 102,
+          "video": "pick_dual_bottles-100006.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 104,
+          "video": "pick_dual_bottles-100006.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100006.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100006.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 104,
+          "video": "pick_dual_bottles-100006.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 104,
+          "video": "pick_dual_bottles-100006.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100007,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100007.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100007.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100007.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 106,
+          "video": "pick_dual_bottles-100007.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100007.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 105,
+          "video": "pick_dual_bottles-100007.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100008,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 107,
+          "video": "pick_dual_bottles-100008.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 107,
+          "video": "pick_dual_bottles-100008.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 107,
+          "video": "pick_dual_bottles-100008.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 107,
+          "video": "pick_dual_bottles-100008.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 107,
+          "video": "pick_dual_bottles-100008.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 107,
+          "video": "pick_dual_bottles-100008.mp4"
+        }
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "environment_seed": 100009,
+      "groups": {
+        "A": {
+          "success": false,
+          "steps": 400,
+          "video": "pick_dual_bottles-100009.mp4"
+        },
+        "B42": {
+          "success": false,
+          "steps": 400,
+          "video": "pick_dual_bottles-100009.mp4"
+        },
+        "C42": {
+          "success": false,
+          "steps": 400,
+          "video": "pick_dual_bottles-100009.mp4"
+        },
+        "D42": {
+          "success": false,
+          "steps": 400,
+          "video": "pick_dual_bottles-100009.mp4"
+        },
+        "B43": {
+          "success": false,
+          "steps": 400,
+          "video": "pick_dual_bottles-100009.mp4"
+        },
+        "C43": {
+          "success": false,
+          "steps": 400,
+          "video": "pick_dual_bottles-100009.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100000,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 303,
+          "video": "stack_bowls_two-100000.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 294,
+          "video": "stack_bowls_two-100000.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 296,
+          "video": "stack_bowls_two-100000.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 294,
+          "video": "stack_bowls_two-100000.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 302,
+          "video": "stack_bowls_two-100000.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 294,
+          "video": "stack_bowls_two-100000.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100001,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 260,
+          "video": "stack_bowls_two-100001.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 267,
+          "video": "stack_bowls_two-100001.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 266,
+          "video": "stack_bowls_two-100001.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 266,
+          "video": "stack_bowls_two-100001.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 259,
+          "video": "stack_bowls_two-100001.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 260,
+          "video": "stack_bowls_two-100001.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100002,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 290,
+          "video": "stack_bowls_two-100002.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 307,
+          "video": "stack_bowls_two-100002.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 303,
+          "video": "stack_bowls_two-100002.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 299,
+          "video": "stack_bowls_two-100002.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 307,
+          "video": "stack_bowls_two-100002.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 300,
+          "video": "stack_bowls_two-100002.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100003,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 280,
+          "video": "stack_bowls_two-100003.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 280,
+          "video": "stack_bowls_two-100003.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 280,
+          "video": "stack_bowls_two-100003.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 280,
+          "video": "stack_bowls_two-100003.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 281,
+          "video": "stack_bowls_two-100003.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 280,
+          "video": "stack_bowls_two-100003.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100004,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 305,
+          "video": "stack_bowls_two-100004.mp4"
+        },
+        "B42": {
+          "success": false,
+          "steps": 900,
+          "video": "stack_bowls_two-100004.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 306,
+          "video": "stack_bowls_two-100004.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 304,
+          "video": "stack_bowls_two-100004.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 306,
+          "video": "stack_bowls_two-100004.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 304,
+          "video": "stack_bowls_two-100004.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100009,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 285,
+          "video": "stack_bowls_two-100009.mp4"
+        },
+        "B42": {
+          "success": false,
+          "steps": 900,
+          "video": "stack_bowls_two-100009.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 285,
+          "video": "stack_bowls_two-100009.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 281,
+          "video": "stack_bowls_two-100009.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 287,
+          "video": "stack_bowls_two-100009.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 286,
+          "video": "stack_bowls_two-100009.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100011,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 280,
+          "video": "stack_bowls_two-100011.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 279,
+          "video": "stack_bowls_two-100011.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 279,
+          "video": "stack_bowls_two-100011.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 280,
+          "video": "stack_bowls_two-100011.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 276,
+          "video": "stack_bowls_two-100011.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 280,
+          "video": "stack_bowls_two-100011.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100014,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 300,
+          "video": "stack_bowls_two-100014.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 302,
+          "video": "stack_bowls_two-100014.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 302,
+          "video": "stack_bowls_two-100014.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 300,
+          "video": "stack_bowls_two-100014.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 301,
+          "video": "stack_bowls_two-100014.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 301,
+          "video": "stack_bowls_two-100014.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100015,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 315,
+          "video": "stack_bowls_two-100015.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 318,
+          "video": "stack_bowls_two-100015.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 316,
+          "video": "stack_bowls_two-100015.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 316,
+          "video": "stack_bowls_two-100015.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 317,
+          "video": "stack_bowls_two-100015.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 315,
+          "video": "stack_bowls_two-100015.mp4"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "environment_seed": 100016,
+      "groups": {
+        "A": {
+          "success": true,
+          "steps": 316,
+          "video": "stack_bowls_two-100016.mp4"
+        },
+        "B42": {
+          "success": true,
+          "steps": 318,
+          "video": "stack_bowls_two-100016.mp4"
+        },
+        "C42": {
+          "success": true,
+          "steps": 317,
+          "video": "stack_bowls_two-100016.mp4"
+        },
+        "D42": {
+          "success": true,
+          "steps": 314,
+          "video": "stack_bowls_two-100016.mp4"
+        },
+        "B43": {
+          "success": true,
+          "steps": 318,
+          "video": "stack_bowls_two-100016.mp4"
+        },
+        "C43": {
+          "success": true,
+          "steps": 316,
+          "video": "stack_bowls_two-100016.mp4"
+        }
+      }
+    }
+  ],
+  "scope": "Two clean tasks, twenty repeated initial states, two training seeds, fifty updates, strategy seed zero"
+}

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+export ROBOTWIN_WORK=/data/pi_robotwin_vggt
+export CUDA_HOME=/usr/local/cuda-12.8
+export PATH="$CUDA_HOME/bin:$PATH"
+export TORCH_CUDA_ARCH_LIST=12.0
+export TORCH_EXTENSIONS_DIR="$ROBOTWIN_WORK/cache/torch_extensions"
+export CUDA_CACHE_PATH="$ROBOTWIN_WORK/cache/cuda"
+export XDG_CACHE_HOME="$ROBOTWIN_WORK/cache/xdg"
+export HF_HOME="$ROBOTWIN_WORK/cache/huggingface"
+export TMPDIR="$ROBOTWIN_WORK/tmp"
+export VK_ICD_FILENAMES=/etc/vulkan/icd.d/nvidia_icd.json
+export PYTHONNOUSERSITE=1

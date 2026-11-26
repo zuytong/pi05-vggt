@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "samples_compared": 240,
+  "training_serving_observation_transforms_exact": true,
+  "action_roundtrip_max_abs": 1.1920928955078125e-07,
+  "padded_action_dimensions_max_abs": 0.0,
+  "quantile_normalization": true,
+  "normalization_sha256": "473106fbe03310541a089a43495ecf29810a4d5e3111894d4b1c504f7639d3ac",
+  "grippers_remain_absolute": true
+}

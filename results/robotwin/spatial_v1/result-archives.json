@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "archives": [
+    {
+      "path": "E:\\AAAwork\\PI_study\\tmp\\spatial_v1_A_20261123.tar.gz",
+      "sha256": "c14d367082bfaae0cd2902a3208cbe593155998ace88d4b5fd64f9d436cf94ba",
+      "size_bytes": 26754381,
+      "scope": "A baseline and frozen controls"
+    },
+    {
+      "path": "E:\\AAAwork\\PI_study\\tmp\\spatial_v1_completed_20261123.tar.gz",
+      "sha256": "78eda6e6da75ae1165d7213c152ec399ad288ddbd92419821bf5c430b6f67663",
+      "size_bytes": 85888556,
+      "scope": "B42 C42 B43 complete evaluations and four training reports"
+    },
+    {
+      "path": "E:\\AAAwork\\PI_study\\tmp\\spatial_v1_final_20261123.tar.gz",
+      "sha256": "7a3366ea8ce2cb7b4499daeda579eb59866f8652b1ed8fd083879c3bb01cc981",
+      "size_bytes": 31135378,
+      "scope": "C43 complete evaluation and final comparison controls"
+    }
+  ],
+  "full_checkpoint_tensors_included": false
+}

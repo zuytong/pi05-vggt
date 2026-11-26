@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-24T11:57:41+0800",
+  "background_session_running": true,
+  "status": "2026-11-24T11:55:28.926788+08:00 screening_additional_eighty_expert_cases",
+  "expert_trials_completed": 9,
+  "expert_successes": 9,
+  "last_screened_case": {
+    "task": "stack_blocks_three",
+    "seed": 300018,
+    "expert_success": true,
+    "accepted": 19,
+    "seconds": 5.264729973000158
+  },
+  "run_exit_present": false,
+  "frozen_rollout_components_verified": 5,
+  "model_evaluation_started": false
+}

@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "task": "stack_bowls_two",
+  "environment_seed": 100000,
+  "expert_requested": true,
+  "expert_success": true,
+  "embodiment": "aloha-agilex",
+  "state_shape": [
+    14
+  ],
+  "camera_shapes": [
+    [
+      240,
+      320,
+      3
+    ],
+    [
+      240,
+      320,
+      3
+    ],
+    [
+      240,
+      320,
+      3
+    ]
+  ],
+  "step_limit": 900,
+  "denoiser": "optix",
+  "seconds": 42.1359330790001
+}

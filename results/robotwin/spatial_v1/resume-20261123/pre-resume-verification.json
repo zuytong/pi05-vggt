@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-23T18:09:34.338276+08:00",
+  "user_authorized_resume": true,
+  "previous_guard_failed": true,
+  "pause_guard_error": "A named session is running an unexpected command",
+  "pause_guard_confirmation_missing": true,
+  "no_training_started_before_resume": true,
+  "no_active_spatial_workers": true,
+  "baseline_episodes_verified": 20,
+  "baseline_successes": 15,
+  "baseline_by_task": {
+    "stack_blocks_three": 8,
+    "blocks_ranking_size": 7
+  },
+  "dataset_archives_verified": 2,
+  "demonstrations_verified": 60,
+  "free_data_bytes": 7271084032,
+  "retained_sha256": {
+    "protocol.json": "9c2523634d852ae8b22a94e9f68939d664061054de5e22f9cf29ef4025587496",
+    "cases/cases.json": "1dcb0f6fccc26dd952f4d1853b69fbc136abd7f156a58611449747133dbd43bb",
+    "eval-A/episodes.jsonl": "a343ac0398c3e65b03a954c868e11dc3578504a3d78f5d43dd9bfbfc59a73b16",
+    "eval-A/verification.json": "277241f1515b69c0781ce2b6be888a39314f8c723c5165fb1ea1a4f101fac8c7",
+    "data/manifest.json": "d8f941e5134a9cdcf086a9f7e66fc9fcf711a9817570470cfbf076d2d12fe81f",
+    "inputs/model-spec.json": "1376e9162965e8dcae0ef36fedb9c7517c0c85120c2f8d219260b714f12e0225",
+    "stop-after-A.request.json": "ff616a7bee5be00da1764bd1e98f46a2967b5dd5f2d46e5147781543d82d5210"
+  },
+  "scope": {
+    "user_authorized_resume": true,
+    "authorization_date": "2026-11-23",
+    "instruction": "Continue the subsequent experiments",
+    "groups": [
+      "B",
+      "C"
+    ],
+    "training_seeds": [
+      42,
+      43
+    ],
+    "updates_per_group_per_seed": 500,
+    "new_evaluation_episodes": 80,
+    "strategy_seed": 0,
+    "reuse_baseline_and_frozen_cases": true,
+    "change_frozen_model_or_data_processing": false,
+    "download_additional_data": false,
+    "run_D_or_search_hyperparameters": false,
+    "previous_started_at": "2026-11-21T22:47:01+08:00",
+    "previous_stopped_at": "2026-11-21T23:27:55+08:00",
+    "previous_execution_seconds": 2454,
+    "remaining_execution_seconds": 11946,
+    "budget_rule": "The original four-hour compute allowance excludes the user-requested pause",
+    "technical_error": "Stop and preserve completed artifacts; do not replace cases"
+  }
+}

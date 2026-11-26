@@ -1,0 +1,512 @@
+{
+  "passed": true,
+  "samples": 120,
+  "specification": {
+    "weight_sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+    "cameras": [
+      "cam_head",
+      "cam_left_wrist",
+      "cam_right_wrist"
+    ],
+    "source_rgb_shape": [
+      240,
+      320,
+      3
+    ],
+    "square_padding_rgb": [
+      0,
+      0,
+      0
+    ],
+    "teacher_resolution": 518,
+    "target_grid": 16,
+    "align_corners": true
+  },
+  "source_manifest_sha256": "8c930d2bf5a70b28fb4b8ae30705dfc0b26a2a59c29e3948c853fc8411a624b0",
+  "valid_patches": 576,
+  "peak_allocated_mib": 3746.056640625,
+  "seconds": 24.860521398000856,
+  "files": [
+    {
+      "file": "pick_dual_bottles_episode_0000010_0021.npy",
+      "sha256": "b3817a7a7d8a5c14e2893605bf4d27e5ebdbabf1d9f04278f323c415a2b693c2"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000010_0063.npy",
+      "sha256": "2718c5dc2bef3a100887c2968ab87330bebcbae48b796e91ff4927f3541e644a"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000010_0105.npy",
+      "sha256": "c02f2613e78292f3897c906bb5e3c5aa5bf2ce0ff493aa97276d4ac9918f1234"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000034_0020.npy",
+      "sha256": "80a98975c559305fd9751c1ae0e9ee15a95aa6fd446d34775a9fb874a5463967"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000034_0060.npy",
+      "sha256": "2c0e1068fd36cc7b47a73e85e629b419bad46054eb344b1e24f94e67e9fa6276"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000034_0100.npy",
+      "sha256": "38d7b427eedb5741493b7b763e8e858c02a58cb0f579db976b3e27045a3333bf"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000022_0021.npy",
+      "sha256": "2116d6575a2d58cf5db1d966090bc1d646775c7553a6f64f21dd4200814e0d2b"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000022_0063.npy",
+      "sha256": "d03e7036598c147ce8499e21ddf481902aed85246ab81de20aef1f6068afc578"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000022_0105.npy",
+      "sha256": "26c7eefe40bcc2c8f6edb27d216717dff3f2a4eec96c04576fc77fcf31cc2d17"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000039_0021.npy",
+      "sha256": "bac8e76187684d099a5d3a9a5201891dc60635765eb406f7517f053759815aba"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000039_0063.npy",
+      "sha256": "9c5c768d559d752e7ff57691eab2e78dfff321397cc28224b3f720d7b6a74cb3"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000039_0105.npy",
+      "sha256": "7cc712c9b14247189f57a42e396d95e8d2907d02e3f3b1e313e090b0270758a0"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000028_0019.npy",
+      "sha256": "0adeacc118218e115685880d1d34791c3d5258a2e0f79cecd8756660465ec17b"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000028_0057.npy",
+      "sha256": "7684028db107dfabbccf94cd82fe4a1fa305efb304b6432ae78411444f6a0924"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000028_0095.npy",
+      "sha256": "cb8c8ba48e787919e43e42e8f1e1d6a2de180b89e3fdbae4364f426b0bb216d1"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000035_0020.npy",
+      "sha256": "94a7bcc2418d72c7768134268e9bee88565465fe74174a7b28ed4a8cb04f7d97"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000035_0060.npy",
+      "sha256": "4607d20312edfdb8302a05d22fccbf591dede4c16a4fe265fe65fc075cf97ef7"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000035_0100.npy",
+      "sha256": "1be3d1ae799f68618959a2cecaef1f83d3d61d0718cc1b11f25cf3d0b1400507"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000015_0020.npy",
+      "sha256": "0bcf42f7ea05dee22c9b6a746f720833a9369aa2e389f7b4b1469244e8f7750c"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000015_0061.npy",
+      "sha256": "60eeeecd63116db05af029bfc4fa73fd1107d553d0ab295a1c00febb07c4068d"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000015_0101.npy",
+      "sha256": "3b5fcb07b75ef55fe837bd60917d27e138bf8a14987230115fbef5174158adea"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000011_0020.npy",
+      "sha256": "bcc04f64073d663e9445bb9273242384f7876bbfdaa5c3179e485140da207c20"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000011_0061.npy",
+      "sha256": "17eca54283d9147adbe0452c400890e6b0a77d5ae9749926fb4a67eb15f700d4"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000011_0102.npy",
+      "sha256": "a01a438fbcf1d3f45834bab7cb873ac1e32b626c5f31b3d2e90688d5a6de2d17"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000027_0019.npy",
+      "sha256": "e72e3033ff83c7b40ed52fa3535740b9abdcb4bd92ce771f0102b969484afdb9"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000027_0057.npy",
+      "sha256": "7952bcb32aa91b2e1d2d8650163ee3684d995f0e60714b67733bdcf34813be01"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000027_0095.npy",
+      "sha256": "84a6bad8a3718f3f538930323c5fb836c7f92f2220ac7b6006b4f36b35795abf"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000003_0020.npy",
+      "sha256": "0de73f738116b6f30fdcf033bf718031d8f820aea2c8528e86e55627a048faa2"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000003_0061.npy",
+      "sha256": "761ebf061964768af32c8f37245cd50539bdf90205259d45773c2e4d30f2716e"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000003_0102.npy",
+      "sha256": "172cdf3d0180cf16c04c6c082e4d95af470234b278a0a224c584fa116763a5ad"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000023_0033.npy",
+      "sha256": "3bc09c6376cc5c7b8129a617b28695d0a87c9a22b7f69bb1ffc86d7045bced86"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000023_0099.npy",
+      "sha256": "19fab7a807feba540b08f39e8253c730c010c59e0065f4e666520a657882e34f"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000031_0030.npy",
+      "sha256": "1c67ffc53f6f6143ac4099a09d9e55c12c814842ea297e8105785b18ae51bd65"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000031_0091.npy",
+      "sha256": "1fc51ea5fb024a69d2c8f6251b2c9e753f1d1868b41ff7248ea38438e7885b66"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000040_0029.npy",
+      "sha256": "73044b28680367af0cf7d6ccb771fccefe570dc89202058122b32a20d87e6e75"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000040_0089.npy",
+      "sha256": "1b9b1a92395269a082db722018a23adaed0fe5b4a740a13235e66211366a9513"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000012_0031.npy",
+      "sha256": "dc02982c98b44c3ca7327ebb2587755ba02d7a365640d13eb59376b266f784f2"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000012_0093.npy",
+      "sha256": "ca430a268cddb7dec408cf740bd80e1a486ebf41a4fe1d72f396b2e44b9ebc21"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000043_0033.npy",
+      "sha256": "b43b1515e05a9096a386ea9ed6a78f54674db1b2a4d8e2450571f0a7f1728699"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000043_0099.npy",
+      "sha256": "5eb56769ed714bfbb4a0cafb7dd5d4459f740d4bd47de598fa8ed43f68b40371"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000004_0030.npy",
+      "sha256": "13ad188a47a4284604c40ac50505b00ed7a68345a638a66e4b934e23ba0af926"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000004_0090.npy",
+      "sha256": "e6d4633b960cebc9bafa07761cdf7ea9f08cf852539629d6119a22d13ddf5a9e"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000021_0033.npy",
+      "sha256": "f63a50c62f7dc06e05be08b400139d9c5cba3896b12e14a43a81f7078c24e646"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000021_0099.npy",
+      "sha256": "b35aa8b010d084896a8366f81b67dca18aba5db83574051949e62274a89fcb9b"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000016_0031.npy",
+      "sha256": "6cfc0e670e0443859206a3fa65d3de2261b8359ae4f7b204f4b269cbb7ad263f"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000016_0093.npy",
+      "sha256": "9601b36c91c758efea419c36cf89a7b34d1ed5f0f2b5efcced50757870f9ae50"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000038_0031.npy",
+      "sha256": "0df0d6ed275c4b76277173045516cc317eb44205e2910c7d9cd188daa274c5ac"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000038_0094.npy",
+      "sha256": "11ea4f6d1698cc25e362ea377c89aaa1c155bc2fa35148cd913b26ca06cc688c"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000019_0031.npy",
+      "sha256": "e24492b29f2c45f68be59364446be8c2a56bf499db2cc4db9b4ac59713b24537"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000019_0094.npy",
+      "sha256": "e4248ab3f7f3abd70abf901c5e3e986ad3366caf8aeba6dfd1d485ddeecd9ec3"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000001_0051.npy",
+      "sha256": "fe94b1b87dadb7e16d3f5c9e61267cde0ab96a88815afbb1df8cd5147333b116"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000001_0153.npy",
+      "sha256": "d0bb65d39c941d4e9bac056e09e318d39efc362a997fdd7d5cd9297094d17100"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000001_0255.npy",
+      "sha256": "5182cdf9a3c956d9b674a772dabcc0fd79efe867dee7b7a0b370cf3dc86ca4fd"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000011_0051.npy",
+      "sha256": "c1224807e0de41a573b223b30ab7f5572ba3e050704be71db8f651aaccb1fe0e"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000011_0155.npy",
+      "sha256": "4ecf097ed3658ada434d1e0f0c1d0611f6798bcc3173d4ff09cd6424b1e2bbe4"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000011_0258.npy",
+      "sha256": "77c27023da58444867b7e87e1c0c4385294b913256c5ba03ad11a92d5a379540"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000002_0050.npy",
+      "sha256": "dc7d40d2266a935c6101ede591bef4528e521167335176de9dcbd9d0a71439db"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000002_0152.npy",
+      "sha256": "0d61e96aab389297c309914249f1450b1f5faa84297195669eae165c9b1fa7c8"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000002_0254.npy",
+      "sha256": "3eda2063bbd2594dede704b70d8692df76846bfa03a7afdf1680ecbb9d780619"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000039_0052.npy",
+      "sha256": "0cc2f54567e8419818553adc16c3daf677e3a52673b9db544fb51842e9e25da1"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000039_0157.npy",
+      "sha256": "4b4c0112f9e0d85e03d5808aeae3011d3c2c45897441d556fa0735f4c9867bd6"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000039_0262.npy",
+      "sha256": "5226512e4c19a7bc7dd66d8d89678ed96b8449e651920161b29c791aa9b7b272"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000030_0052.npy",
+      "sha256": "5e0e8fca82ea546adb3ab4389181f1100b7aa0e332133d2bcaa2ca5b973b3f5c"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000030_0158.npy",
+      "sha256": "ae6daf2af9b309e3516e7ee74752bad85ac84933a7c88c9c432afa0a3d75fc3f"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000030_0263.npy",
+      "sha256": "4e728e923536de208ddb42a174a8213201499fbf436c8303b70fdf6d365ee80a"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000023_0051.npy",
+      "sha256": "daa955593ccc644adc96d22664d98baf39e71e691f27b1b5d13e0bd1abcebab3"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000023_0154.npy",
+      "sha256": "fe6048f80f1ae23989e2a2dae48de6a149fbd042f5e0f80058c7c29f9a02ad18"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000023_0256.npy",
+      "sha256": "c41b5a6946aa64eae5c30608ce6545ed39f1f37e988bcbe4425bfc17adff2f44"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000048_0052.npy",
+      "sha256": "453385e0f1d386115302561f7b6919d224d828eb1893ece3734e7bc1fb6f0a55"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000048_0158.npy",
+      "sha256": "575f0e90ef23abacb2142f58e83907b9edbf37c71f4e5f4f2a9005412dcc7d06"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000048_0263.npy",
+      "sha256": "d923a8d3541a8b3f585db1a0488a04decd2c296818548798700987c8d672f89f"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000049_0055.npy",
+      "sha256": "a1e80cf8cdce60944925c57044ffabf189d0c6fc12fff466a66a1ab12f2564b3"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000049_0167.npy",
+      "sha256": "8fbc3db4729128d8164686f1a71d10cbd1ddc0d32cbb529f46a436cc7375c8d9"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000049_0279.npy",
+      "sha256": "334aa9b2f9adda47f9203a8a3b5126ab02d89ead64108acf339557606f27ebf2"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000033_0050.npy",
+      "sha256": "727f241683d7da012d2429db2a3aec750d6e258a9a721d97997c386876a807c6"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000033_0151.npy",
+      "sha256": "322b910d042839087fb6ad07775da6b7963cc73b2520bad2bb9230b6610f37c2"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000033_0251.npy",
+      "sha256": "358bb79f3d0471d87b80f081a5aef5cfd11e0a52af644874678ef0188819d958"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000003_0050.npy",
+      "sha256": "302d8392c296892f14e4b4ccbb10088940128a3a4595b8db043e1cefc94f495b"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000003_0150.npy",
+      "sha256": "89a343f12c51c06b7a3d15433969194e692b65798a27d1a152fa466fb7c9b45e"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000003_0250.npy",
+      "sha256": "ce7950b5f7b0f77a04480ef51dcc9d9c0466b80910f60f434b68cf3eb7e39799"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000034_0082.npy",
+      "sha256": "6d0039445c9f4ed27017d8fdf19208c816f679a14b01d5ed45fc88013ed5be96"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000034_0246.npy",
+      "sha256": "52e1ea07fb9c4ed82e2eb9fa8ca088da8c20cee8b01ce9ba2838e4bfcaf6db93"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000025_0079.npy",
+      "sha256": "b80640c94d6d3d7bbdc611d2d76dc8c04b0eb6cbbc36afe711a2a991ca511d82"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000025_0237.npy",
+      "sha256": "44281130a040a4c8582be7314c73ebedbec025ca8833ca364a2fd48f3663001e"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000014_0087.npy",
+      "sha256": "a727c5bf234e8dda7728b2691e475a10e78eb2b8e98455979090ba0b898212e6"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000014_0261.npy",
+      "sha256": "ff05641de376ce874c2279e69b8476d8ac6ea8d2e84b04a1a7d0ed037e63d5f6"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000045_0077.npy",
+      "sha256": "fbbc8c26662c8ec2cdeb60cd75417d20395a43efd03d1a729922c0fddf9baf9b"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000045_0233.npy",
+      "sha256": "8c40dfd9aa473fa4dd51d2304f78fcbf9077bd7678929a22c14a8b2683b584c4"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000031_0075.npy",
+      "sha256": "5a145af6f0fef9542196ba3cbe6e51b1fc5607c754ce50f0554c0fd35243e0a3"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000031_0226.npy",
+      "sha256": "6ea71968b17451223a840ad742855a34d3daa4f57dd65329400ac74159ccb222"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000035_0076.npy",
+      "sha256": "37a1eb32d5e6972b346a0cb7f2fd7a0e19f9337db25e9e0abf093f65753c8b87"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000035_0228.npy",
+      "sha256": "cdc9043ee59556efe2ab75c566513941a2d3da01c280e45b6e3432c7a68b8852"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000022_0078.npy",
+      "sha256": "ef6ed24db38d80336932b8e606905abf2178e9cb8aa0e076aed1fb6a9d50150a"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000022_0235.npy",
+      "sha256": "57bb64a226766d39c45541f41065ad37e0e8be1d65238e25997f5ab13dca7d86"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000020_0079.npy",
+      "sha256": "3142d0f0239ecb0cf8c9443467b5cae2b2af16a8f800bb309f0099a6918a831e"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000020_0238.npy",
+      "sha256": "cd4f027d26072fe3de6087fcb35789bdbd422a7921c89fbd2b3143c0e1020445"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000032_0082.npy",
+      "sha256": "88a2fbcb1f6b14debf5ceecd12754e48d8f9fceb1250efeae9836fe3f37c84f0"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000032_0248.npy",
+      "sha256": "acdacc1fcb6bd174f3fb3a14e266bfd7b52a91bf653b03d6bb49c7a95aec33bd"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000036_0077.npy",
+      "sha256": "f98dc430ab2230bc52f2880d0a7966369f77e4f18fedfaccf4e7cd81124f8e75"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000036_0231.npy",
+      "sha256": "0d887160f838e2515d3d9af5c6a7c152c6e935e69677cbc4976f8bc866e71b09"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000030_0058.npy",
+      "sha256": "c2c98efb081b4ff830c5153956fbcea82a16f9bdacd15e60fd47c7d0a0398e1f"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000032_0058.npy",
+      "sha256": "471797141c246cbf2e649d0cbe22d30275b0e1c165856a1cc4908dbc187819a1"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000000_0062.npy",
+      "sha256": "817e36ce2382feb1f44b224457069e9bce6e12aabf101347336aa65db068efed"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000047_0061.npy",
+      "sha256": "5b3d2e86d6e0d74d1833d1abf647650d8f1adf4bc35c6a503acc9192ecb16de0"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000013_0060.npy",
+      "sha256": "d94e0dd6acd7003b2c3e18d0458163d1bf7886622830e036607adffc7ea8bfda"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000006_0064.npy",
+      "sha256": "5ddd44912817a2afbd1459e597853a695e5b6e899467d4fdc90032b5fd7ee066"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000025_0063.npy",
+      "sha256": "38fa0ed43f04b7b11ace5610f012d69b5edc434dc67c0d9a9050b615c5cce08e"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000044_0067.npy",
+      "sha256": "b8c8de2f54afb64047070f8bcf8933c574e936d528009cd0a7326f5631b2e757"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000020_0058.npy",
+      "sha256": "0e00fd5c7d7601f4f3252bbb9910b33b236ad63b2fc6cb0f32eab6868128cbaf"
+    },
+    {
+      "file": "pick_dual_bottles_episode_0000049_0056.npy",
+      "sha256": "4f9e2ea0c5bbdb596c12b1a052e90eea7c3bf9d07ac9d7bc63d3863338b223f0"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000043_0155.npy",
+      "sha256": "292c20e5cc77102fcf08745f7bebbea61927cbe2287f99f35fb9c2088b87fbb2"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000017_0150.npy",
+      "sha256": "aa8a0c9493991d2ac220ffca14bb2b9f210fe4adf5752c3a920ecfdeee318bbe"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000037_0157.npy",
+      "sha256": "dd2a7fc49ecd463e0f90f5ea36cfd0fbae464ad53dbbb266ec10b73e245ead44"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000007_0158.npy",
+      "sha256": "1a5079be963fb5fa50d6f45c7f773bb6fe9d5b2c6afd810a627b98f4037ca0b0"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000026_0152.npy",
+      "sha256": "ad61df293e783ef9048f9a13d7047ad3090adeec1c11ad599a7a632ffa369de7"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000013_0147.npy",
+      "sha256": "3306d3f6a7143957e6a429b527e4c9a43ce87d3fc9707ef1e5ccfca37230bc18"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000047_0153.npy",
+      "sha256": "8703f2522e62b3d9c256f5c51a4133286317d00771f152376248b287cc049975"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000018_0156.npy",
+      "sha256": "5ef1595b9d07235e642bb878ea8b713d308c6f80d65c50b1b4923deeb4a272ed"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000044_0160.npy",
+      "sha256": "83a9149933b3438b8a7212c95149b7eb829a1633109d891b14655f7999242e3f"
+    },
+    {
+      "file": "stack_bowls_two_episode_0000010_0162.npy",
+      "sha256": "4aa16d04510fc273b4986e91a75b56556edf5e3353bd00bbd501cb96bad5e88c"
+    }
+  ],
+  "position_sha256": "f9667fac4201307c492a445c3e9dd62c614eac98c6495c59a38c5419fcdd3fbc"
+}

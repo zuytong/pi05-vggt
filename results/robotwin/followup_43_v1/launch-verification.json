@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-21T21:26:05.143731+08:00",
+  "started_at": "2026-11-21T21:23:45+08:00",
+  "status": "2026-11-21T21:23:45+08:00 evaluating_original_policy_remaining_16",
+  "baseline_complete": 6,
+  "baseline_new_complete": 2,
+  "original_four_preserved": true,
+  "completed_new_cases_paired": true,
+  "technical_errors": 0,
+  "session_active": true,
+  "latest_new_case": {
+    "task": "pick_dual_bottles",
+    "environment_seed": 100003,
+    "success": true,
+    "steps": 103
+  },
+  "exit": null
+}

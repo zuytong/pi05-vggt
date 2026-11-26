@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-25T15:40:13+0800",
+  "exit_code": 0,
+  "primary_records": 200,
+  "new_records": 160,
+  "unique_initial_states": 100,
+  "videos_and_traces_verified": 200,
+  "reference_seed43_records_verified": 200,
+  "locked_inputs": 96,
+  "checkpoint_sha256": {
+    "B42": "7774e578335c5906cbc971e9e8adae2d8ee0376d54ed1708acbc5b25c9ce3aa4",
+    "C_0_01_42": "0ae6b1d7b16ee836f273c74a706cadd1c900883f3d367c2246bdf90ddd0e87b4"
+  }
+}

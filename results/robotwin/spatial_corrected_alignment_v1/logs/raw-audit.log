@@ -1,0 +1,2 @@
+{"passed": true, "episodes_hashed": 60, "samples_hashed_and_temporal_targets_compared": 240, "tail_padded_samples": 40, "train_validation_trajectory_disjoint": true, "additional_action_shift": 0, "scope": "Export agrees with original action fields; simulator dynamics are not inferred from equality to the next state"}
+{"mode": "raw", "seconds": 9.865423758998077}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-26T00:28:00.141975+08:00",
+  "independent_recount_distinct_records": 940,
+  "unique_initial_states": 140,
+  "expanded_records_audited": 700,
+  "new_episodes": 200,
+  "new_videos_verified": 200,
+  "new_state_traces_verified": 200,
+  "new_python_syntax_files_checked": 3,
+  "report_and_video_links_checked": 805,
+  "plot_and_four_frame_sheets_visually_reviewed": true,
+  "sampled_video_frames": 48,
+  "review_video_hashes_checked": 12,
+  "canonical_episode_logs": 19,
+  "existing_spatial_checkpoints_rehashed": 6,
+  "prior_corrected_cache_and_checkpoint_archives_rehashed": 2,
+  "no_new_training_or_rollouts": true
+}

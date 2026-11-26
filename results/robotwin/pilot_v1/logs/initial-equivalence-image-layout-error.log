@@ -1,0 +1,49 @@
+2026-11-21 18:02:47.406095: E external/xla/xla/service/slow_operation_alarm.cc:73] Trying algorithm eng11{k2=4,k3=0} for conv %cudnn-conv-bias-activation.9 = (f32[1,16,16,1152]{3,2,1,0}, u8[0]{0}) custom-call(%bitcast.10275, %bitcast.10512, %bitcast.10514), window={size=14x14 stride=14x14}, dim_labels=b01f_o01i->b01f, custom_call_target="__cudnn$convBiasActivationForward", metadata={op_name="jit(fun)/jit(main)/_Module/embedding/conv_general_dilated" source_file="/data/pi_libero/openpi/.venv/lib/python3.11/site-packages/flax/linen/linear.py" source_line=658}, backend_config={"operation_queue_id":"0","wait_on_operation_queues":[],"cudnn_conv_backend_config":{"conv_result_scale":1,"activation_mode":"kNone","side_input_scale":0,"leakyrelu_alpha":0},"force_earliest_schedule":false} is taking a while...
+2026-11-21 18:02:50.827494: E external/xla/xla/service/slow_operation_alarm.cc:140] The operation took 4.421755644s
+Trying algorithm eng11{k2=4,k3=0} for conv %cudnn-conv-bias-activation.9 = (f32[1,16,16,1152]{3,2,1,0}, u8[0]{0}) custom-call(%bitcast.10275, %bitcast.10512, %bitcast.10514), window={size=14x14 stride=14x14}, dim_labels=b01f_o01i->b01f, custom_call_target="__cudnn$convBiasActivationForward", metadata={op_name="jit(fun)/jit(main)/_Module/embedding/conv_general_dilated" source_file="/data/pi_libero/openpi/.venv/lib/python3.11/site-packages/flax/linen/linear.py" source_line=658}, backend_config={"operation_queue_id":"0","wait_on_operation_queues":[],"cudnn_conv_backend_config":{"conv_result_scale":1,"activation_mode":"kNone","side_input_scale":0,"leakyrelu_alpha":0},"force_earliest_schedule":false} is taking a while...
+2026-11-21 18:02:51.827907: E external/xla/xla/service/slow_operation_alarm.cc:73] Trying algorithm eng35{k2=4,k3=0} for conv %cudnn-conv-bias-activation.9 = (f32[1,16,16,1152]{3,2,1,0}, u8[0]{0}) custom-call(%bitcast.10275, %bitcast.10512, %bitcast.10514), window={size=14x14 stride=14x14}, dim_labels=b01f_o01i->b01f, custom_call_target="__cudnn$convBiasActivationForward", metadata={op_name="jit(fun)/jit(main)/_Module/embedding/conv_general_dilated" source_file="/data/pi_libero/openpi/.venv/lib/python3.11/site-packages/flax/linen/linear.py" source_line=658}, backend_config={"operation_queue_id":"0","wait_on_operation_queues":[],"cudnn_conv_backend_config":{"conv_result_scale":1,"activation_mode":"kNone","side_input_scale":0,"leakyrelu_alpha":0},"force_earliest_schedule":false} is taking a while...
+2026-11-21 18:03:02.559496: E external/xla/xla/service/slow_operation_alarm.cc:140] The operation took 11.731921135s
+Trying algorithm eng35{k2=4,k3=0} for conv %cudnn-conv-bias-activation.9 = (f32[1,16,16,1152]{3,2,1,0}, u8[0]{0}) custom-call(%bitcast.10275, %bitcast.10512, %bitcast.10514), window={size=14x14 stride=14x14}, dim_labels=b01f_o01i->b01f, custom_call_target="__cudnn$convBiasActivationForward", metadata={op_name="jit(fun)/jit(main)/_Module/embedding/conv_general_dilated" source_file="/data/pi_libero/openpi/.venv/lib/python3.11/site-packages/flax/linen/linear.py" source_line=658}, backend_config={"operation_queue_id":"0","wait_on_operation_queues":[],"cudnn_conv_backend_config":{"conv_result_scale":1,"activation_mode":"kNone","side_input_scale":0,"leakyrelu_alpha":0},"force_earliest_schedule":false} is taking a while...
+2026-11-21 18:03:03.563166: E external/xla/xla/service/slow_operation_alarm.cc:73] Trying algorithm eng0{} for conv %cudnn-conv-bias-activation.9 = (f32[1,16,16,1152]{3,2,1,0}, u8[0]{0}) custom-call(%bitcast.10275, %bitcast.10512, %bitcast.10514), window={size=14x14 stride=14x14}, dim_labels=b01f_o01i->b01f, custom_call_target="__cudnn$convBiasActivationForward", metadata={op_name="jit(fun)/jit(main)/_Module/embedding/conv_general_dilated" source_file="/data/pi_libero/openpi/.venv/lib/python3.11/site-packages/flax/linen/linear.py" source_line=658}, backend_config={"operation_queue_id":"0","wait_on_operation_queues":[],"cudnn_conv_backend_config":{"conv_result_scale":1,"activation_mode":"kNone","side_input_scale":0,"leakyrelu_alpha":0},"force_earliest_schedule":false} is taking a while...
+2026-11-21 18:03:07.806929: E external/xla/xla/service/slow_operation_alarm.cc:140] The operation took 5.244093735s
+Trying algorithm eng0{} for conv %cudnn-conv-bias-activation.9 = (f32[1,16,16,1152]{3,2,1,0}, u8[0]{0}) custom-call(%bitcast.10275, %bitcast.10512, %bitcast.10514), window={size=14x14 stride=14x14}, dim_labels=b01f_o01i->b01f, custom_call_target="__cudnn$convBiasActivationForward", metadata={op_name="jit(fun)/jit(main)/_Module/embedding/conv_general_dilated" source_file="/data/pi_libero/openpi/.venv/lib/python3.11/site-packages/flax/linen/linear.py" source_line=658}, backend_config={"operation_queue_id":"0","wait_on_operation_queues":[],"cudnn_conv_backend_config":{"conv_result_scale":1,"activation_mode":"kNone","side_input_scale":0,"leakyrelu_alpha":0},"force_earliest_schedule":false} is taking a while...
+Traceback (most recent call last):
+  File "/data/pi_libero/openpi/.venv/lib/python3.11/site-packages/PIL/Image.py", line 3299, in fromarray
+    mode, rawmode = _fromarray_typemap[typekey]
+                    ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyError: ((1, 1, 240), '|u1')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/pi_robotwin_vggt/tools/serve_robotwin.py", line 82, in <module>
+    main()
+  File "/data/pi_robotwin_vggt/tools/serve_robotwin.py", line 75, in main
+    verify_initial(spec, args.dataset, args.check_initial_equivalence)
+  File "/data/pi_robotwin_vggt/tools/serve_robotwin.py", line 50, in verify_initial
+    first = np.asarray(wrapped.infer({**raw, "episode_seed": 123})["actions"])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/pi_robotwin_vggt/tools/serve_robotwin.py", line 31, in infer
+    return self.policy.infer(observation)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/pi_robotwin_vggt/overlay/openpi/policies/policy.py", line 71, in infer
+    inputs = self._input_transform(inputs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/pi_robotwin_vggt/overlay/openpi/transforms.py", line 70, in __call__
+    data = transform(data)
+           ^^^^^^^^^^^^^^^
+  File "/data/pi_robotwin_vggt/overlay/openpi/transforms.py", line 190, in __call__
+    data["image"] = {k: image_tools.resize_with_pad(v, self.height, self.width) for k, v in data["image"].items()}
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/pi_robotwin_vggt/overlay/openpi/transforms.py", line 190, in <dictcomp>
+    data["image"] = {k: image_tools.resize_with_pad(v, self.height, self.width) for k, v in data["image"].items()}
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/pi_libero/openpi/packages/openpi-client/src/openpi_client/image_tools.py", line 34, in resize_with_pad
+    resized = np.stack([_resize_with_pad_pil(Image.fromarray(im), height, width, method=method) for im in images])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/pi_libero/openpi/packages/openpi-client/src/openpi_client/image_tools.py", line 34, in <listcomp>
+    resized = np.stack([_resize_with_pad_pil(Image.fromarray(im), height, width, method=method) for im in images])
+                                             ^^^^^^^^^^^^^^^^^^^
+  File "/data/pi_libero/openpi/.venv/lib/python3.11/site-packages/PIL/Image.py", line 3303, in fromarray
+    raise TypeError(msg) from e
+TypeError: Cannot handle this data type: (1, 1, 240), |u1

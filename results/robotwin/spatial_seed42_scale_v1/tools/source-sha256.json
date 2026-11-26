@@ -1,0 +1,15 @@
+{
+  "task_runtime.py": "a735c98c117a52af4c7fc1b1e619a3711f48ec0d8b6ba641cceed87d14856f38",
+  "model_runtime.py": "0426d9ef4ae438218c382599345ef13fd6cf258d57e6327d2e1585ab98810f1c",
+  "serve_robotwin.py": "a17e714681a5c85311c58910132f325b6a068d1b02d7d6f41d41b9d38772cd73",
+  "evaluate_robotwin.py": "a1978eaf17e10e77f33581d2190284a1b9ed76ea8551514515b62ac3cc58bf3f",
+  "runtime_env.sh": "f79a0011aba1483d68562471a16dc8676330b4e6cfe4d790bd5eb81644d9509f",
+  "verify_seed43_scale.py": "c9667e29e3fadc8e5933dab342cbb1b097cc18cfe61d44439b971bf6da7c672f",
+  "analyze_all_results.py": "9d1d49f8608671246ee80ba3c73de36c7b74dc61185ebf3fcd63219d2b07c82b",
+  "verify_seed42_scale.py": "1006c277efccb45274dc2b541a8a412ed442603e1dfacf234ae4eaedd9a67594",
+  "run_seed42_scale.py": "ba12e5e913048ffb612996d4e8c5ffb8771b31fa6bd267f21d885bb8894c806e",
+  "run_seed42_scale.sh": "e205504ded678dc2676dda3eae8cfb4edb58dc5eca7c9e442bd4ada687fbe13e",
+  "seed42-scale-protocol.json": "233abe3b5fcef5ce717fccea2ac4b7526089a7aaa5750c94818f91d5c7cf9673",
+  "models.json": "958f379b729177ffb9995b658875b3b234b8f64ec5bea2975a9a469b5391ef8a",
+  "reference-source-verification.json": "e0849e9e3948ddff86d5dd1c6c3cfcd68a048faacecde76b26aabb7fa683ad87"
+}

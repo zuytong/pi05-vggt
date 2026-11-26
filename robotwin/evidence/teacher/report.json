@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "scope": "teacher feature and position target extraction only",
+  "checkpoint_sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+  "camera_order": [
+    "head",
+    "left_wrist",
+    "right_wrist"
+  ],
+  "geometry": "black square padding before 518px bicubic teacher resize",
+  "student_geometry": "320x240 -> 224x168, black padding 28px above and below",
+  "pooling": "37x37 to 16x16, bilinear, align_corners=True",
+  "position_shape": [
+    1,
+    3,
+    256,
+    2048
+  ],
+  "samples": [
+    {
+      "task": "pick_dual_bottles",
+      "source_png_sha256": "cab8b0187bea16b433eb12442bb6b06f1cd51eb8198a7889d8d31d013cb807b3",
+      "teacher_shape": [
+        3,
+        256,
+        2048
+      ],
+      "teacher_dtype": "float16",
+      "valid_patches": 576,
+      "student_visual_tokens": 768
+    },
+    {
+      "task": "stack_bowls_two",
+      "source_png_sha256": "e86c16280c68ce1dc0fa483eaab777a60bf9c889c9d9c9e801d8a357735847e0",
+      "teacher_shape": [
+        3,
+        256,
+        2048
+      ],
+      "teacher_dtype": "float16",
+      "valid_patches": 576,
+      "student_visual_tokens": 768
+    }
+  ],
+  "peak_allocated_mib": 3746.056640625,
+  "seconds": 36.90789508299713
+}

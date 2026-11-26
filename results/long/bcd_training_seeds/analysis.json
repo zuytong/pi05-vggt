@@ -1,0 +1,1006 @@
+{
+  "status": "passed",
+  "analyzed_at": "2026-11-21T16:10:59.589350+08:00",
+  "episodes_audited": 6000,
+  "training_seeds": {
+    "42": {
+      "successes": {
+        "B": {
+          "0": 470,
+          "1": 468
+        },
+        "C": {
+          "0": 480,
+          "1": 467
+        },
+        "D": {
+          "0": 475,
+          "1": 478
+        }
+      },
+      "comparisons": {
+        "C-B": {
+          "left": "B",
+          "right": "C",
+          "by_policy_seed": {
+            "0": {
+              "episodes": 500,
+              "B_successes": 470,
+              "C_successes": 480,
+              "improvements": 21,
+              "regressions": 11,
+              "delta_pp": 2.0,
+              "paired_bootstrap_95_pp": [
+                -0.2,
+                4.2
+              ]
+            },
+            "1": {
+              "episodes": 500,
+              "B_successes": 468,
+              "C_successes": 467,
+              "improvements": 22,
+              "regressions": 23,
+              "delta_pp": -0.2,
+              "paired_bootstrap_95_pp": [
+                -2.8,
+                2.4
+              ]
+            }
+          },
+          "pooled": {
+            "delta_pp": 0.9,
+            "initial_state_bootstrap_95_pp": [
+              -0.8,
+              2.6
+            ],
+            "improvements": 43,
+            "regressions": 34
+          },
+          "tasks": [
+            {
+              "task_id": 0,
+              "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+              "net_success_change": 6,
+              "improved_under_both_policy_seeds": [
+                39,
+                49
+              ],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 1,
+              "prompt": "put both the cream cheese box and the butter in the basket",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 2,
+              "prompt": "turn on the stove and put the moka pot on it",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [
+                35
+              ],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 3,
+              "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                13
+              ]
+            },
+            {
+              "task_id": 4,
+              "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+              "net_success_change": -2,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 5,
+              "prompt": "pick up the book and place it in the back compartment of the caddy",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 6,
+              "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+              "net_success_change": 5,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                14
+              ]
+            },
+            {
+              "task_id": 7,
+              "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 8,
+              "prompt": "put both moka pots on the stove",
+              "net_success_change": 2,
+              "improved_under_both_policy_seeds": [
+                9
+              ],
+              "regressed_under_both_policy_seeds": [
+                3,
+                44
+              ],
+              "opposite_directions_across_policy_seeds": [
+                12,
+                38
+              ]
+            },
+            {
+              "task_id": 9,
+              "prompt": "put the yellow and white mug in the microwave and close it",
+              "net_success_change": -4,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                37
+              ]
+            }
+          ]
+        },
+        "D-C": {
+          "left": "C",
+          "right": "D",
+          "by_policy_seed": {
+            "0": {
+              "episodes": 500,
+              "C_successes": 480,
+              "D_successes": 475,
+              "improvements": 8,
+              "regressions": 13,
+              "delta_pp": -1.0,
+              "paired_bootstrap_95_pp": [
+                -2.8,
+                0.8
+              ]
+            },
+            "1": {
+              "episodes": 500,
+              "C_successes": 467,
+              "D_successes": 478,
+              "improvements": 21,
+              "regressions": 10,
+              "delta_pp": 2.2,
+              "paired_bootstrap_95_pp": [
+                0.0,
+                4.4
+              ]
+            }
+          },
+          "pooled": {
+            "delta_pp": 0.6,
+            "initial_state_bootstrap_95_pp": [
+              -0.7,
+              1.9
+            ],
+            "improvements": 29,
+            "regressions": 23
+          },
+          "tasks": [
+            {
+              "task_id": 0,
+              "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+              "net_success_change": -2,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 1,
+              "prompt": "put both the cream cheese box and the butter in the basket",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 2,
+              "prompt": "turn on the stove and put the moka pot on it",
+              "net_success_change": 3,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 3,
+              "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+              "net_success_change": 3,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 4,
+              "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+              "net_success_change": -2,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 5,
+              "prompt": "pick up the book and place it in the back compartment of the caddy",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 6,
+              "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+              "net_success_change": 3,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 7,
+              "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 8,
+              "prompt": "put both moka pots on the stove",
+              "net_success_change": 2,
+              "improved_under_both_policy_seeds": [
+                23
+              ],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                12,
+                13,
+                20
+              ]
+            },
+            {
+              "task_id": 9,
+              "prompt": "put the yellow and white mug in the microwave and close it",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                44
+              ]
+            }
+          ]
+        },
+        "D-B": {
+          "left": "B",
+          "right": "D",
+          "by_policy_seed": {
+            "0": {
+              "episodes": 500,
+              "B_successes": 470,
+              "D_successes": 475,
+              "improvements": 19,
+              "regressions": 14,
+              "delta_pp": 1.0,
+              "paired_bootstrap_95_pp": [
+                -1.2,
+                3.2
+              ]
+            },
+            "1": {
+              "episodes": 500,
+              "B_successes": 468,
+              "D_successes": 478,
+              "improvements": 19,
+              "regressions": 9,
+              "delta_pp": 2.0,
+              "paired_bootstrap_95_pp": [
+                0.0,
+                4.2
+              ]
+            }
+          },
+          "pooled": {
+            "delta_pp": 1.5,
+            "initial_state_bootstrap_95_pp": [
+              0.1,
+              2.9
+            ],
+            "improvements": 38,
+            "regressions": 23
+          },
+          "tasks": [
+            {
+              "task_id": 0,
+              "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+              "net_success_change": 4,
+              "improved_under_both_policy_seeds": [
+                39
+              ],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                32
+              ]
+            },
+            {
+              "task_id": 1,
+              "prompt": "put both the cream cheese box and the butter in the basket",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 2,
+              "prompt": "turn on the stove and put the moka pot on it",
+              "net_success_change": 2,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 3,
+              "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+              "net_success_change": 3,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 4,
+              "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+              "net_success_change": -4,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [
+                31
+              ],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 5,
+              "prompt": "pick up the book and place it in the back compartment of the caddy",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 6,
+              "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+              "net_success_change": 8,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 7,
+              "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 8,
+              "prompt": "put both moka pots on the stove",
+              "net_success_change": 4,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                13,
+                14
+              ]
+            },
+            {
+              "task_id": 9,
+              "prompt": "put the yellow and white mug in the microwave and close it",
+              "net_success_change": -3,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                44
+              ]
+            }
+          ]
+        }
+      },
+      "task_successes": {
+        "0": {
+          "B": 93,
+          "C": 99,
+          "D": 97
+        },
+        "1": {
+          "B": 99,
+          "C": 100,
+          "D": 100
+        },
+        "2": {
+          "B": 96,
+          "C": 95,
+          "D": 98
+        },
+        "3": {
+          "B": 96,
+          "C": 96,
+          "D": 99
+        },
+        "4": {
+          "B": 98,
+          "C": 96,
+          "D": 94
+        },
+        "5": {
+          "B": 99,
+          "C": 100,
+          "D": 99
+        },
+        "6": {
+          "B": 89,
+          "C": 94,
+          "D": 97
+        },
+        "7": {
+          "B": 99,
+          "C": 100,
+          "D": 99
+        },
+        "8": {
+          "B": 73,
+          "C": 75,
+          "D": 77
+        },
+        "9": {
+          "B": 96,
+          "C": 92,
+          "D": 93
+        }
+      }
+    },
+    "43": {
+      "successes": {
+        "B": {
+          "0": 473,
+          "1": 474
+        },
+        "C": {
+          "0": 471,
+          "1": 476
+        },
+        "D": {
+          "0": 474,
+          "1": 469
+        }
+      },
+      "comparisons": {
+        "C-B": {
+          "left": "B",
+          "right": "C",
+          "by_policy_seed": {
+            "0": {
+              "episodes": 500,
+              "B_successes": 473,
+              "C_successes": 471,
+              "improvements": 17,
+              "regressions": 19,
+              "delta_pp": -0.4,
+              "paired_bootstrap_95_pp": [
+                -2.8,
+                2.0
+              ]
+            },
+            "1": {
+              "episodes": 500,
+              "B_successes": 474,
+              "C_successes": 476,
+              "improvements": 16,
+              "regressions": 14,
+              "delta_pp": 0.4,
+              "paired_bootstrap_95_pp": [
+                -1.8,
+                2.6
+              ]
+            }
+          },
+          "pooled": {
+            "delta_pp": 0.0,
+            "initial_state_bootstrap_95_pp": [
+              -1.7,
+              1.7
+            ],
+            "improvements": 33,
+            "regressions": 33
+          },
+          "tasks": [
+            {
+              "task_id": 0,
+              "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+              "net_success_change": 2,
+              "improved_under_both_policy_seeds": [
+                39
+              ],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 1,
+              "prompt": "put both the cream cheese box and the butter in the basket",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 2,
+              "prompt": "turn on the stove and put the moka pot on it",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 3,
+              "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+              "net_success_change": -2,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 4,
+              "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [
+                31
+              ],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 5,
+              "prompt": "pick up the book and place it in the back compartment of the caddy",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 6,
+              "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 7,
+              "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                31
+              ]
+            },
+            {
+              "task_id": 8,
+              "prompt": "put both moka pots on the stove",
+              "net_success_change": 6,
+              "improved_under_both_policy_seeds": [
+                8,
+                41
+              ],
+              "regressed_under_both_policy_seeds": [
+                44
+              ],
+              "opposite_directions_across_policy_seeds": [
+                7,
+                12
+              ]
+            },
+            {
+              "task_id": 9,
+              "prompt": "put the yellow and white mug in the microwave and close it",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [
+                30
+              ],
+              "opposite_directions_across_policy_seeds": []
+            }
+          ]
+        },
+        "D-C": {
+          "left": "C",
+          "right": "D",
+          "by_policy_seed": {
+            "0": {
+              "episodes": 500,
+              "C_successes": 471,
+              "D_successes": 474,
+              "improvements": 15,
+              "regressions": 12,
+              "delta_pp": 0.6,
+              "paired_bootstrap_95_pp": [
+                -1.4,
+                2.6
+              ]
+            },
+            "1": {
+              "episodes": 500,
+              "C_successes": 476,
+              "D_successes": 469,
+              "improvements": 8,
+              "regressions": 15,
+              "delta_pp": -1.4,
+              "paired_bootstrap_95_pp": [
+                -3.4,
+                0.4
+              ]
+            }
+          },
+          "pooled": {
+            "delta_pp": -0.4,
+            "initial_state_bootstrap_95_pp": [
+              -1.7,
+              0.9
+            ],
+            "improvements": 23,
+            "regressions": 27
+          },
+          "tasks": [
+            {
+              "task_id": 0,
+              "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 1,
+              "prompt": "put both the cream cheese box and the butter in the basket",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 2,
+              "prompt": "turn on the stove and put the moka pot on it",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 3,
+              "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+              "net_success_change": -3,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [
+                36
+              ],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 4,
+              "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+              "net_success_change": -2,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 5,
+              "prompt": "pick up the book and place it in the back compartment of the caddy",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 6,
+              "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+              "net_success_change": 2,
+              "improved_under_both_policy_seeds": [
+                33
+              ],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                30,
+                36
+              ]
+            },
+            {
+              "task_id": 7,
+              "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 8,
+              "prompt": "put both moka pots on the stove",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                7,
+                48
+              ]
+            },
+            {
+              "task_id": 9,
+              "prompt": "put the yellow and white mug in the microwave and close it",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": [
+                11
+              ]
+            }
+          ]
+        },
+        "D-B": {
+          "left": "B",
+          "right": "D",
+          "by_policy_seed": {
+            "0": {
+              "episodes": 500,
+              "B_successes": 473,
+              "D_successes": 474,
+              "improvements": 18,
+              "regressions": 17,
+              "delta_pp": 0.2,
+              "paired_bootstrap_95_pp": [
+                -2.2,
+                2.6
+              ]
+            },
+            "1": {
+              "episodes": 500,
+              "B_successes": 474,
+              "D_successes": 469,
+              "improvements": 15,
+              "regressions": 20,
+              "delta_pp": -1.0,
+              "paired_bootstrap_95_pp": [
+                -3.4,
+                1.2
+              ]
+            }
+          },
+          "pooled": {
+            "delta_pp": -0.4,
+            "initial_state_bootstrap_95_pp": [
+              -2.2,
+              1.4
+            ],
+            "improvements": 33,
+            "regressions": 37
+          },
+          "tasks": [
+            {
+              "task_id": 0,
+              "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [
+                39
+              ],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 1,
+              "prompt": "put both the cream cheese box and the butter in the basket",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 2,
+              "prompt": "turn on the stove and put the moka pot on it",
+              "net_success_change": -2,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 3,
+              "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+              "net_success_change": -5,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [
+                36
+              ],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 4,
+              "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+              "net_success_change": -3,
+              "improved_under_both_policy_seeds": [
+                31
+              ],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 5,
+              "prompt": "pick up the book and place it in the back compartment of the caddy",
+              "net_success_change": -1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 6,
+              "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+              "net_success_change": 1,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 7,
+              "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [],
+              "regressed_under_both_policy_seeds": [],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 8,
+              "prompt": "put both moka pots on the stove",
+              "net_success_change": 5,
+              "improved_under_both_policy_seeds": [
+                8
+              ],
+              "regressed_under_both_policy_seeds": [
+                44
+              ],
+              "opposite_directions_across_policy_seeds": []
+            },
+            {
+              "task_id": 9,
+              "prompt": "put the yellow and white mug in the microwave and close it",
+              "net_success_change": 0,
+              "improved_under_both_policy_seeds": [
+                37
+              ],
+              "regressed_under_both_policy_seeds": [
+                30
+              ],
+              "opposite_directions_across_policy_seeds": [
+                11
+              ]
+            }
+          ]
+        }
+      },
+      "task_successes": {
+        "0": {
+          "B": 95,
+          "C": 97,
+          "D": 96
+        },
+        "1": {
+          "B": 100,
+          "C": 99,
+          "D": 100
+        },
+        "2": {
+          "B": 100,
+          "C": 99,
+          "D": 98
+        },
+        "3": {
+          "B": 100,
+          "C": 98,
+          "D": 95
+        },
+        "4": {
+          "B": 97,
+          "C": 96,
+          "D": 94
+        },
+        "5": {
+          "B": 99,
+          "C": 98,
+          "D": 98
+        },
+        "6": {
+          "B": 93,
+          "C": 92,
+          "D": 94
+        },
+        "7": {
+          "B": 98,
+          "C": 98,
+          "D": 98
+        },
+        "8": {
+          "B": 71,
+          "C": 77,
+          "D": 76
+        },
+        "9": {
+          "B": 94,
+          "C": 93,
+          "D": 94
+        }
+      }
+    }
+  },
+  "raw_episode_sha256": {
+    "results\\long\\formal\\B\\episodes.jsonl": "079f7d19efecaaf1486d2a97132619c354bad1a75e72f2dd2c46a85b58e47995",
+    "results\\long\\seed1\\B\\episodes.jsonl": "c366fba67c7ee3ea74e3677cc10dccb4e7ab945af5f018794af16167b3d86684",
+    "results\\long\\formal\\C\\episodes.jsonl": "d75f89aec6683dd5ee80ff2ed65dc2fe8c95c5d3a937817c5da666736ef3f78d",
+    "results\\long\\seed1\\C\\episodes.jsonl": "8ada113d56ed254b47a561975ef3c6d0b0a5f2ae654b14a78a7ca2c6accaf45b",
+    "results\\long\\position\\D-seed0\\episodes.jsonl": "cb98be771d1cd7460a69e3f6af85419a6b28f0eb32c0029c9b1a48a069561ad4",
+    "results\\long\\position\\D-seed1\\episodes.jsonl": "7beecfa2bb93b22fb0ba02ab3f714aa0da197e6a1b7bac98b4021f52ff5ceefa",
+    "results\\long\\train43_bd\\B-seed0\\episodes.jsonl": "60857c9e34de842ce9be623413ed8ca012f73f4b450cba1d69361e94555dd260",
+    "results\\long\\train43_bd\\B-seed1\\episodes.jsonl": "41e1399ef9365cb7cda988afc5ef335be9b283ce312905e5d9e78dc08ea7b5eb",
+    "results\\long\\train43_c\\C-seed0\\episodes.jsonl": "89cb9d7e856e9621d73bc2bb40c66470426b298d4ea7f6b15c21fdc853919212",
+    "results\\long\\train43_c\\C-seed1\\episodes.jsonl": "13fbb309b627bdcc287bb6d2820c1cf7629149f1d9104f00101a9f805c1e20bf",
+    "results\\long\\train43_bd\\D-seed0\\episodes.jsonl": "80611063534615b131d53ffcd850f3b0fe625e0329108e5c346f7a78ee99cf7a",
+    "results\\long\\train43_bd\\D-seed1\\episodes.jsonl": "6c662d38de9a66f75f8276db71703e03484886c98c1b6e4e83c8e65a2c4bb908"
+  },
+  "unique_initial_states": 500,
+  "scope": "Two training seeds, two policy seeds per checkpoint, fixed 500 initial states. C43 is a user-approved cross-instance reference comparison.",
+  "effect_change_pp": {
+    "C-B": -0.9,
+    "D-C": -1.0,
+    "D-B": -1.9
+  },
+  "descriptive_totals": {
+    "B": {
+      "successes": 1885,
+      "episodes": 2000,
+      "rate_pct": 94.25
+    },
+    "C": {
+      "successes": 1894,
+      "episodes": 2000,
+      "rate_pct": 94.7
+    },
+    "D": {
+      "successes": 1896,
+      "episodes": 2000,
+      "rate_pct": 94.8
+    }
+  },
+  "descriptive_D_minus_C_pp": 0.1,
+  "C43_backup_verification": {
+    "status": "passed",
+    "collected_at": "2026-11-21T15:44:05.250379+08:00",
+    "archive": "E:\\AAAwork\\PI_study\\VGGT_Backup_20261121_train43_C\\long-train43-c-20261121.tar.gz",
+    "archive_sha256": "92c9dd97bcbf4964e43998e68182d2fb0c32039046180e92b0dc418dc2508cc1",
+    "C_checkpoint_sha256": "f656006f8448a054d460c2a0c0b2bd3a82e47c99f5ad7cffd34f68d6157e307f",
+    "videos_matched_to_logs": 1000,
+    "local_recomputation_identical": true,
+    "D_reference": "Preserved pre-migration evaluation; user selected cross-instance comparison"
+  },
+  "C43_archive_sha256_rechecked": true,
+  "C43_archive_bytes": 600414428
+}

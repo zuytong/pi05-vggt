@@ -1,0 +1,468 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-25T20:40:59.125992+08:00",
+  "conditions": {
+    "42": {
+      "stack_blocks_three": {
+        "episodes_per_condition": 50,
+        "successes": {
+          "B": 40,
+          "old_C": 41,
+          "corrected_C": 42
+        },
+        "corrected_C_minus_B": {
+          "gains": [
+            [
+              "stack_blocks_three",
+              300000
+            ],
+            [
+              "stack_blocks_three",
+              300002
+            ],
+            [
+              "stack_blocks_three",
+              300013
+            ],
+            [
+              "stack_blocks_three",
+              300023
+            ],
+            [
+              "stack_blocks_three",
+              300038
+            ],
+            [
+              "stack_blocks_three",
+              300045
+            ]
+          ],
+          "losses": [
+            [
+              "stack_blocks_three",
+              300003
+            ],
+            [
+              "stack_blocks_three",
+              300011
+            ],
+            [
+              "stack_blocks_three",
+              300017
+            ],
+            [
+              "stack_blocks_three",
+              300041
+            ]
+          ],
+          "difference_percentage_points": 4.0,
+          "exact_mcnemar_two_sided_p_exploratory": 0.75390625
+        },
+        "corrected_C_minus_old_C": {
+          "gains": [
+            [
+              "stack_blocks_three",
+              300000
+            ],
+            [
+              "stack_blocks_three",
+              300002
+            ],
+            [
+              "stack_blocks_three",
+              300028
+            ],
+            [
+              "stack_blocks_three",
+              300038
+            ],
+            [
+              "stack_blocks_three",
+              300045
+            ],
+            [
+              "stack_blocks_three",
+              300046
+            ]
+          ],
+          "losses": [
+            [
+              "stack_blocks_three",
+              300003
+            ],
+            [
+              "stack_blocks_three",
+              300011
+            ],
+            [
+              "stack_blocks_three",
+              300017
+            ],
+            [
+              "stack_blocks_three",
+              300029
+            ],
+            [
+              "stack_blocks_three",
+              300041
+            ]
+          ],
+          "difference_percentage_points": 2.0,
+          "exact_mcnemar_two_sided_p_exploratory": 1.0
+        }
+      },
+      "blocks_ranking_size": {
+        "episodes_per_condition": 50,
+        "successes": {
+          "B": 25,
+          "old_C": 24,
+          "corrected_C": 28
+        },
+        "corrected_C_minus_B": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300000
+            ],
+            [
+              "blocks_ranking_size",
+              300006
+            ],
+            [
+              "blocks_ranking_size",
+              300011
+            ],
+            [
+              "blocks_ranking_size",
+              300025
+            ],
+            [
+              "blocks_ranking_size",
+              300033
+            ],
+            [
+              "blocks_ranking_size",
+              300037
+            ],
+            [
+              "blocks_ranking_size",
+              300042
+            ],
+            [
+              "blocks_ranking_size",
+              300044
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300015
+            ],
+            [
+              "blocks_ranking_size",
+              300029
+            ],
+            [
+              "blocks_ranking_size",
+              300032
+            ],
+            [
+              "blocks_ranking_size",
+              300048
+            ],
+            [
+              "blocks_ranking_size",
+              300053
+            ]
+          ],
+          "difference_percentage_points": 6.0,
+          "exact_mcnemar_two_sided_p_exploratory": 0.5810546875
+        },
+        "corrected_C_minus_old_C": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300000
+            ],
+            [
+              "blocks_ranking_size",
+              300008
+            ],
+            [
+              "blocks_ranking_size",
+              300022
+            ],
+            [
+              "blocks_ranking_size",
+              300025
+            ],
+            [
+              "blocks_ranking_size",
+              300033
+            ],
+            [
+              "blocks_ranking_size",
+              300037
+            ],
+            [
+              "blocks_ranking_size",
+              300042
+            ],
+            [
+              "blocks_ranking_size",
+              300044
+            ],
+            [
+              "blocks_ranking_size",
+              300045
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300003
+            ],
+            [
+              "blocks_ranking_size",
+              300004
+            ],
+            [
+              "blocks_ranking_size",
+              300013
+            ],
+            [
+              "blocks_ranking_size",
+              300018
+            ],
+            [
+              "blocks_ranking_size",
+              300053
+            ]
+          ],
+          "difference_percentage_points": 8.0,
+          "exact_mcnemar_two_sided_p_exploratory": 0.4239501953125
+        }
+      },
+      "all": {
+        "episodes_per_condition": 100,
+        "successes": {
+          "B": 65,
+          "old_C": 65,
+          "corrected_C": 70
+        },
+        "corrected_C_minus_B": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300000
+            ],
+            [
+              "blocks_ranking_size",
+              300006
+            ],
+            [
+              "blocks_ranking_size",
+              300011
+            ],
+            [
+              "blocks_ranking_size",
+              300025
+            ],
+            [
+              "blocks_ranking_size",
+              300033
+            ],
+            [
+              "blocks_ranking_size",
+              300037
+            ],
+            [
+              "blocks_ranking_size",
+              300042
+            ],
+            [
+              "blocks_ranking_size",
+              300044
+            ],
+            [
+              "stack_blocks_three",
+              300000
+            ],
+            [
+              "stack_blocks_three",
+              300002
+            ],
+            [
+              "stack_blocks_three",
+              300013
+            ],
+            [
+              "stack_blocks_three",
+              300023
+            ],
+            [
+              "stack_blocks_three",
+              300038
+            ],
+            [
+              "stack_blocks_three",
+              300045
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300015
+            ],
+            [
+              "blocks_ranking_size",
+              300029
+            ],
+            [
+              "blocks_ranking_size",
+              300032
+            ],
+            [
+              "blocks_ranking_size",
+              300048
+            ],
+            [
+              "blocks_ranking_size",
+              300053
+            ],
+            [
+              "stack_blocks_three",
+              300003
+            ],
+            [
+              "stack_blocks_three",
+              300011
+            ],
+            [
+              "stack_blocks_three",
+              300017
+            ],
+            [
+              "stack_blocks_three",
+              300041
+            ]
+          ],
+          "difference_percentage_points": 5.0,
+          "exact_mcnemar_two_sided_p_exploratory": 0.4048728942871094
+        },
+        "corrected_C_minus_old_C": {
+          "gains": [
+            [
+              "blocks_ranking_size",
+              300000
+            ],
+            [
+              "blocks_ranking_size",
+              300008
+            ],
+            [
+              "blocks_ranking_size",
+              300022
+            ],
+            [
+              "blocks_ranking_size",
+              300025
+            ],
+            [
+              "blocks_ranking_size",
+              300033
+            ],
+            [
+              "blocks_ranking_size",
+              300037
+            ],
+            [
+              "blocks_ranking_size",
+              300042
+            ],
+            [
+              "blocks_ranking_size",
+              300044
+            ],
+            [
+              "blocks_ranking_size",
+              300045
+            ],
+            [
+              "stack_blocks_three",
+              300000
+            ],
+            [
+              "stack_blocks_three",
+              300002
+            ],
+            [
+              "stack_blocks_three",
+              300028
+            ],
+            [
+              "stack_blocks_three",
+              300038
+            ],
+            [
+              "stack_blocks_three",
+              300045
+            ],
+            [
+              "stack_blocks_three",
+              300046
+            ]
+          ],
+          "losses": [
+            [
+              "blocks_ranking_size",
+              300003
+            ],
+            [
+              "blocks_ranking_size",
+              300004
+            ],
+            [
+              "blocks_ranking_size",
+              300013
+            ],
+            [
+              "blocks_ranking_size",
+              300018
+            ],
+            [
+              "blocks_ranking_size",
+              300053
+            ],
+            [
+              "stack_blocks_three",
+              300003
+            ],
+            [
+              "stack_blocks_three",
+              300011
+            ],
+            [
+              "stack_blocks_three",
+              300017
+            ],
+            [
+              "stack_blocks_three",
+              300029
+            ],
+            [
+              "stack_blocks_three",
+              300041
+            ]
+          ],
+          "difference_percentage_points": 5.0,
+          "exact_mcnemar_two_sided_p_exploratory": 0.42435622215270996
+        }
+      }
+    }
+  },
+  "new_rollout_episodes": 100,
+  "unique_initial_states": 100,
+  "technical_errors": 0,
+  "case_catalog_sha256": "01186efb4a5da932d5f404ad19f42c0a87de45ba9a73ae7d16bdc071b13f8cfa"
+}

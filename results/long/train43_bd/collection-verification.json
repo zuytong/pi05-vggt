@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "collected_at": "2026-11-18T23:14:43.725484+08:00",
+  "server_exit_code": 0,
+  "archive": "E:\\AAAwork\\PI_study\\VGGT_Backup_20261118_train43_BD\\long-train43-bd-20261118.tar.gz",
+  "archive_sha256": "bb52cb8bde817c6e21fc875236dc976d16ec3fa6a38f93871b40f4ef7a4a4dce",
+  "embedded_sha256": {
+    "training-B/adapters_1000.npz": "28594ee64edfc570e8f1cf32207a45987dcecb9d1c34e8be15be116b9d514e2b",
+    "training-D/adapters_1000.npz": "8a761ba67a723e60b0fbea23299ca23ccef4091f9019abbdf5a4c563e231202c",
+    "position.npy": "ea54ff36b86399002740907f148547946ef201f5ca68cc3e20c47b3547ba2173"
+  },
+  "archived_videos_matched_to_logs": 2000,
+  "local_recomputation_identical": true
+}

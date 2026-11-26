@@ -1,0 +1,3 @@
+INFO:websockets.server:server listening on 127.0.0.1:8020
+INFO:websockets.server:connection rejected (200 OK)
+INFO:websockets.server:connection open

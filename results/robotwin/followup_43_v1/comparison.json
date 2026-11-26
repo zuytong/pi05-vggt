@@ -1,0 +1,330 @@
+{
+  "training_controls_passed": true,
+  "training": {
+    "B": {
+      "passed": true,
+      "group": "B",
+      "steps": 50,
+      "seed": 43,
+      "initial_adapter_sha256": "9d838fc9dfe7a08d67e2f571cb24a249d2ac497d829fc04e488e995d70e12509",
+      "initial_projector_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+      "frozen_unchanged": true,
+      "order_sha256": "db4729bf233bfba1dbef33e670941c97467534b1377c5230289293ef9561afc8",
+      "sample_sequence_sha256": "f345b8cd397b37225a44320e10168eb6e175c6e6040b0d0b2fdeafaae353864a",
+      "alignment_student_gradient": null,
+      "validation_action_loss": 0.0007250847644172609,
+      "dataset_manifest_sha256": "8c930d2bf5a70b28fb4b8ae30705dfc0b26a2a59c29e3948c853fc8411a624b0",
+      "seconds": 125.36516127299546
+    },
+    "C": {
+      "passed": true,
+      "group": "C",
+      "steps": 50,
+      "seed": 43,
+      "initial_adapter_sha256": "9d838fc9dfe7a08d67e2f571cb24a249d2ac497d829fc04e488e995d70e12509",
+      "initial_projector_sha256": "5c8eab0113c696d7db5996087b4428ccc3128b9b13b0a791eb33246e77ef007d",
+      "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+      "frozen_unchanged": true,
+      "order_sha256": "db4729bf233bfba1dbef33e670941c97467534b1377c5230289293ef9561afc8",
+      "sample_sequence_sha256": "f345b8cd397b37225a44320e10168eb6e175c6e6040b0d0b2fdeafaae353864a",
+      "alignment_student_gradient": 0.005588966887444258,
+      "validation_action_loss": 0.0007376011042651953,
+      "dataset_manifest_sha256": "8c930d2bf5a70b28fb4b8ae30705dfc0b26a2a59c29e3948c853fc8411a624b0",
+      "seconds": 166.7693121389966
+    }
+  },
+  "adapter_sha256": {
+    "B": "e04f78bfcda40c22c81b0cf3aeab8d0ca562a883407504e0a7a60ca8cbcec8b9",
+    "C": "2528acf8f79299a49a4966d2db354a932bda0eb5d3f4e82302c7bd54794fc7e6"
+  },
+  "evaluation_controls_passed": true,
+  "identical_initial_rgb_cases": 20,
+  "baseline": {
+    "passed": true,
+    "preserved_episodes": 4,
+    "additional_episodes": 16,
+    "by_task": {
+      "pick_dual_bottles": {
+        "episodes_per_group": 10,
+        "successes": {
+          "A": 9,
+          "B42": 9,
+          "C42": 9,
+          "D42": 9
+        },
+        "success_rate_percent": {
+          "A": 90.0,
+          "B42": 90.0,
+          "C42": 90.0,
+          "D42": 90.0
+        },
+        "paired_comparisons": {
+          "B42-A": {
+            "gains": [],
+            "losses": [],
+            "difference_percentage_points": 0.0,
+            "exact_mcnemar_two_sided_p": 1.0
+          },
+          "C42-A": {
+            "gains": [],
+            "losses": [],
+            "difference_percentage_points": 0.0,
+            "exact_mcnemar_two_sided_p": 1.0
+          },
+          "D42-A": {
+            "gains": [],
+            "losses": [],
+            "difference_percentage_points": 0.0,
+            "exact_mcnemar_two_sided_p": 1.0
+          }
+        }
+      },
+      "stack_bowls_two": {
+        "episodes_per_group": 10,
+        "successes": {
+          "A": 10,
+          "B42": 8,
+          "C42": 10,
+          "D42": 10
+        },
+        "success_rate_percent": {
+          "A": 100.0,
+          "B42": 80.0,
+          "C42": 100.0,
+          "D42": 100.0
+        },
+        "paired_comparisons": {
+          "B42-A": {
+            "gains": [],
+            "losses": [
+              [
+                "stack_bowls_two",
+                100004
+              ],
+              [
+                "stack_bowls_two",
+                100009
+              ]
+            ],
+            "difference_percentage_points": -20.0,
+            "exact_mcnemar_two_sided_p": 0.5
+          },
+          "C42-A": {
+            "gains": [],
+            "losses": [],
+            "difference_percentage_points": 0.0,
+            "exact_mcnemar_two_sided_p": 1.0
+          },
+          "D42-A": {
+            "gains": [],
+            "losses": [],
+            "difference_percentage_points": 0.0,
+            "exact_mcnemar_two_sided_p": 1.0
+          }
+        }
+      },
+      "all": {
+        "episodes_per_group": 20,
+        "successes": {
+          "A": 19,
+          "B42": 17,
+          "C42": 19,
+          "D42": 19
+        },
+        "success_rate_percent": {
+          "A": 95.0,
+          "B42": 85.0,
+          "C42": 95.0,
+          "D42": 95.0
+        },
+        "paired_comparisons": {
+          "B42-A": {
+            "gains": [],
+            "losses": [
+              [
+                "stack_bowls_two",
+                100004
+              ],
+              [
+                "stack_bowls_two",
+                100009
+              ]
+            ],
+            "difference_percentage_points": -10.0,
+            "exact_mcnemar_two_sided_p": 0.5
+          },
+          "C42-A": {
+            "gains": [],
+            "losses": [],
+            "difference_percentage_points": 0.0,
+            "exact_mcnemar_two_sided_p": 1.0
+          },
+          "D42-A": {
+            "gains": [],
+            "losses": [],
+            "difference_percentage_points": 0.0,
+            "exact_mcnemar_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "identical_initial_rgb_cases": 20
+  },
+  "by_task": {
+    "pick_dual_bottles": {
+      "episodes_per_group": 10,
+      "successes": {
+        "A": 9,
+        "B42": 9,
+        "C42": 9,
+        "D42": 9,
+        "B43": 9,
+        "C43": 9
+      },
+      "success_rate_percent": {
+        "A": 90.0,
+        "B42": 90.0,
+        "C42": 90.0,
+        "D42": 90.0,
+        "B43": 90.0,
+        "C43": 90.0
+      },
+      "paired_comparisons": {
+        "C42-B42": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C43-B43": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        }
+      }
+    },
+    "stack_bowls_two": {
+      "episodes_per_group": 10,
+      "successes": {
+        "A": 10,
+        "B42": 8,
+        "C42": 10,
+        "D42": 10,
+        "B43": 10,
+        "C43": 10
+      },
+      "success_rate_percent": {
+        "A": 100.0,
+        "B42": 80.0,
+        "C42": 100.0,
+        "D42": 100.0,
+        "B43": 100.0,
+        "C43": 100.0
+      },
+      "paired_comparisons": {
+        "C42-B42": {
+          "gains": [
+            [
+              "stack_bowls_two",
+              100004
+            ],
+            [
+              "stack_bowls_two",
+              100009
+            ]
+          ],
+          "losses": [],
+          "difference_percentage_points": 20.0,
+          "exact_mcnemar_two_sided_p": 0.5
+        },
+        "C43-B43": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        }
+      }
+    },
+    "all": {
+      "episodes_per_group": 20,
+      "successes": {
+        "A": 19,
+        "B42": 17,
+        "C42": 19,
+        "D42": 19,
+        "B43": 19,
+        "C43": 19
+      },
+      "success_rate_percent": {
+        "A": 95.0,
+        "B42": 85.0,
+        "C42": 95.0,
+        "D42": 95.0,
+        "B43": 95.0,
+        "C43": 95.0
+      },
+      "paired_comparisons": {
+        "C42-B42": {
+          "gains": [
+            [
+              "stack_bowls_two",
+              100004
+            ],
+            [
+              "stack_bowls_two",
+              100009
+            ]
+          ],
+          "losses": [],
+          "difference_percentage_points": 10.0,
+          "exact_mcnemar_two_sided_p": 0.5
+        },
+        "C43-B43": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "B43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        },
+        "C43-A": {
+          "gains": [],
+          "losses": [],
+          "difference_percentage_points": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0
+        }
+      }
+    }
+  },
+  "scope": "Two clean tasks, 50 updates, training seeds 42 and 43, strategy seed 0; exploratory evidence"
+}

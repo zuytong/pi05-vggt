@@ -1,0 +1,21 @@
+{
+  "weight_sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+  "cameras": [
+    "cam_head",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "source_rgb_shape": [
+    240,
+    320,
+    3
+  ],
+  "square_padding_rgb": [
+    0,
+    0,
+    0
+  ],
+  "teacher_resolution": 518,
+  "target_grid": 16,
+  "align_corners": false
+}

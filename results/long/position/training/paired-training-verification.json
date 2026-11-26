@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "training_samples_compared": 1000,
+  "sample_order_identical": true,
+  "nonzero_finite_adapter_updates": 1000,
+  "C_final_alignment": 0.08881422877311707,
+  "D_final_alignment": 0.08930850028991699,
+  "D_alignment_only_adapter_gradient": 0.010526607744395733
+}

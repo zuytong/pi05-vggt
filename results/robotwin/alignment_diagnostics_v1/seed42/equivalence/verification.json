@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "mode": "equivalence",
+  "seed": 42,
+  "records": 24,
+  "selected_validation_anchors": 8,
+  "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+  "frozen_unchanged": true,
+  "seconds": 209.58800504899955,
+  "data_manifest_sha256": "d8f941e5134a9cdcf086a9f7e66fc9fcf711a9817570470cfbf076d2d12fe81f",
+  "scope": "Read-only diagnostics; gradient-direction estimates are not AdamW update effects"
+}

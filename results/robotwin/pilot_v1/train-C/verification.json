@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "group": "C",
+  "steps": 50,
+  "seed": 42,
+  "initial_adapter_sha256": "7fefa8cd71da6438c798a1ac76262232f2d8055324fc1adf11d309666a3288d5",
+  "initial_projector_sha256": "d8b5ea4dfdf0859f9b4a39d10948bccec0324bdf3fc6b5830ee91ab06d1f473b",
+  "frozen_sha256": "adc40c9dd231f0fadc112ebc0e5012ca3364808feda6abf3b1c52c2b778b03e0",
+  "frozen_unchanged": true,
+  "order_sha256": "b850c3037649a7533e435eda865e17e74cc1b0f298c5c483c1b8a4825368572c",
+  "sample_sequence_sha256": "7364cad92e4a3b1e858c53c250ddca00233757a972dc683c5fd323de1d11cb56",
+  "alignment_student_gradient": 0.005633706226944923,
+  "validation_action_loss": 0.0006977399032621178,
+  "dataset_manifest_sha256": "8c930d2bf5a70b28fb4b8ae30705dfc0b26a2a59c29e3948c853fc8411a624b0",
+  "seconds": 161.08261600400147
+}

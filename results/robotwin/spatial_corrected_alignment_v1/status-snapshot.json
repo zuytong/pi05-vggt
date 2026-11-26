@@ -1,0 +1,35 @@
+{
+  "captured_at": "2026-11-25T17:37:24.215569+08:00",
+  "status": "2026-11-25T17:34:55.698308+08:00 evaluating_corrected_C42_fifty_cases_per_task",
+  "training": {
+    "42": {
+      "passed": true,
+      "seed": 42,
+      "steps": 500,
+      "checkpoint_sha256": "4915d7952a3cbbe197bdc7788b4baaeebd864a882a7be72285163742f2a820a0",
+      "validation_action_loss": 0.0006677221062091121,
+      "paired_controls_match": true
+    },
+    "43": {
+      "passed": true,
+      "seed": 43,
+      "steps": 500,
+      "checkpoint_sha256": "59e57ab2002921d413fbca039c3961515bf8d0ab829edd04e0e23b40df0e283f",
+      "validation_action_loss": 0.0005070829263786436,
+      "paired_controls_match": true
+    }
+  },
+  "evaluation": {
+    "42": {
+      "completed_episodes": 0,
+      "technical_errors": 0
+    },
+    "43": {
+      "completed_episodes": 0,
+      "technical_errors": 0
+    }
+  },
+  "run_exit": null,
+  "scope": "Point-in-time snapshot; evaluation is still running",
+  "GPU": "14605 MiB, 18 %"
+}

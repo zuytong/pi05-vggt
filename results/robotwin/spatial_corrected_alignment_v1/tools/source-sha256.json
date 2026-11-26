@@ -1,0 +1,23 @@
+{
+  "train_robotwin.py": "abf54b8105954dd1b95f4850cd40d32f06ca32c1b27e96dfc66bba920a67d7d3",
+  "train_corrected_alignment.py": "27583a261c607c39423a496a52127bfc6284d95753fd6dba6f15ff14ecbe0709",
+  "run_corrected_cpu_audit.sh": "ee25be644a5e519d11c1666426b112d9ccaf10f329752f6448562a885bb81100",
+  "validate_corrected_alignment.py": "41eba4a38153bc5fbd85c734e200762f0105a2d7daae4b1e24d6c43b259ef079",
+  "runtime_env.sh": "f79a0011aba1483d68562471a16dc8676330b4e6cfe4d790bd5eb81644d9509f",
+  "analyze_all_results.py": "9d1d49f8608671246ee80ba3c73de36c7b74dc61185ebf3fcd63219d2b07c82b",
+  "verify_corrected_alignment.py": "c2b0c40a5375e6b89025ce6d8e938066afcd53e4dd005220af7db935d94050be",
+  "verify_seed43_scale.py": "c9667e29e3fadc8e5933dab342cbb1b097cc18cfe61d44439b971bf6da7c672f",
+  "run_corrected_gpu_audit.sh": "335d6dfd3faa997c706349d3fa3f41b6850c7da810a3f00f6c1b2e8eaea11886",
+  "audit_runtime_controls.py": "861dee65ef0655f690b643f3804e550764b3358b30112efd71b02c8e1e9172b0",
+  "task_runtime.py": "a735c98c117a52af4c7fc1b1e619a3711f48ec0d8b6ba641cceed87d14856f38",
+  "run_corrected_alignment.py": "6668dbd6844a0a27e5af45891873c1d0bdf7d4a8be81c4b6a62022808437dd27",
+  "verify_cache_guards.py": "586f24346a01c2816443b3b120ae01d4111ba877a901dc5a784107eb9de1b96a",
+  "build_corrected_teacher.py": "8791d16b80469b080bd647c866ef633a0a2433c7474c6b475fcadc89e78406f2",
+  "evaluate_robotwin.py": "fd998291d3d239be9dcf7b95e1c213c41abf69b8a541ea891f6f1992bcd84274",
+  "serve_robotwin.py": "a17e714681a5c85311c58910132f325b6a068d1b02d7d6f41d41b9d38772cd73",
+  "run_corrected_alignment.sh": "543f8523a4930dbc767728627926a8b912a95e594b347f5f2ba354c1ebfb932a",
+  "probe_teacher.py": "dce45200ee71058c023883a15efd5742ea6fa84f63824f66b0a4806b3ef2ed2a",
+  "diagnose_spatial_alignment.py": "8c0fa2ec4a472d7263b8689e4a30f0719f8077d281aa0937774f228a8270feea",
+  "model_runtime.py": "0426d9ef4ae438218c382599345ef13fd6cf258d57e6327d2e1585ab98810f1c",
+  "verify_seed42_scale.py": "1006c277efccb45274dc2b541a8a412ed442603e1dfacf234ae4eaedd9a67594"
+}

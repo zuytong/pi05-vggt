@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-23T18:09:31.681317+08:00",
+  "cause": "The VGGT teacher environment lacked the HDF5 reader and official codec OpenCV dependency",
+  "added_packages": [
+    "h5py==3.11.0",
+    "opencv-python-headless==4.10.0.84"
+  ],
+  "removed_packages": [],
+  "validation": {
+    "passed": true,
+    "h5py": "3.11.0",
+    "opencv": "4.10.0",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu128",
+    "samples": [
+      {
+        "task": "stack_blocks_three",
+        "cameras": 3,
+        "views_shape": [
+          1,
+          3,
+          3,
+          518,
+          518
+        ],
+        "valid_patches": 576
+      },
+      {
+        "task": "blocks_ranking_size",
+        "cameras": 3,
+        "views_shape": [
+          1,
+          3,
+          3,
+          518,
+          518
+        ],
+        "valid_patches": 576
+      }
+    ]
+  },
+  "validation_source_sha256": "85f1bbde08627d802bc2f1c379bbd7bd1303eae7fa997b6434d60e194c3ac4b3",
+  "all_failed_attempts_started_training": false,
+  "model_and_data_code_unchanged": true
+}

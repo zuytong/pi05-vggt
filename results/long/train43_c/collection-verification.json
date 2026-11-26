@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "collected_at": "2026-11-21T15:44:05.250379+08:00",
+  "archive": "E:\\AAAwork\\PI_study\\VGGT_Backup_20261121_train43_C\\long-train43-c-20261121.tar.gz",
+  "archive_sha256": "92c9dd97bcbf4964e43998e68182d2fb0c32039046180e92b0dc418dc2508cc1",
+  "C_checkpoint_sha256": "f656006f8448a054d460c2a0c0b2bd3a82e47c99f5ad7cffd34f68d6157e307f",
+  "videos_matched_to_logs": 1000,
+  "local_recomputation_identical": true,
+  "D_reference": "Preserved pre-migration evaluation; user selected cross-instance comparison"
+}

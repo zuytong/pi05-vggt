@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-25T10:28:27.699177+08:00",
+  "real_prior_episodes_verified": 80,
+  "shared_initial_states": 20,
+  "aggregate": {
+    "episodes_per_method": 40,
+    "unique_initial_states": 20,
+    "successes": {
+      "B": 26,
+      "C_0_01": 27
+    },
+    "success_rate_percent": {
+      "B": 65.0,
+      "C_0_01": 67.5
+    },
+    "mean_C_minus_B_pp": 2.5,
+    "paired_case_bootstrap_95_percent_interval_pp": [
+      -10.0,
+      15.0
+    ],
+    "bootstrap_replicates": 50000,
+    "scope": "Stratified by task; both observed training seeds stay paired inside each resampled case; conditional on these fixed checkpoints"
+  },
+  "scope": "Verification on earlier complete records; not the new fifty-case experiment result"
+}

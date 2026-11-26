@@ -1,0 +1,5 @@
+{
+  "original_evaluator_sha256": "a1978eaf17e10e77f33581d2190284a1b9ed76ea8551514515b62ac3cc58bf3f",
+  "current_evaluator_sha256": "fd998291d3d239be9dcf7b95e1c213c41abf69b8a541ea891f6f1992bcd84274",
+  "change": "Fail before policy actions if the initial RGB differs from the frozen case; no change to actions, success predicate or case selection"
+}

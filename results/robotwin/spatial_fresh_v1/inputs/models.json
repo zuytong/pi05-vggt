@@ -1,0 +1,46 @@
+{
+  "reference_run": "/data/pi_robotwin_vggt/experiments/spatial_v1",
+  "candidate_run": "/data/pi_robotwin_vggt/experiments/spatial_low_alignment_v1",
+  "conditions": [
+    {
+      "label": "A",
+      "adapter": null,
+      "sha256": null,
+      "directory": "eval-A",
+      "training_seed": null,
+      "alignment_weight": null
+    },
+    {
+      "label": "B42",
+      "adapter": "/data/pi_robotwin_vggt/experiments/spatial_v1/seed42/train-B/adapters_0500.npz",
+      "sha256": "7774e578335c5906cbc971e9e8adae2d8ee0376d54ed1708acbc5b25c9ce3aa4",
+      "directory": "eval-B42",
+      "training_seed": 42,
+      "alignment_weight": 0.0
+    },
+    {
+      "label": "C01_42",
+      "adapter": "/data/pi_robotwin_vggt/experiments/spatial_low_alignment_v1/seed42/train-C/adapters_0500.npz",
+      "sha256": "0ae6b1d7b16ee836f273c74a706cadd1c900883f3d367c2246bdf90ddd0e87b4",
+      "directory": "eval-C01-42",
+      "training_seed": 42,
+      "alignment_weight": 0.01
+    },
+    {
+      "label": "B43",
+      "adapter": "/data/pi_robotwin_vggt/experiments/spatial_v1/seed43/train-B/adapters_0500.npz",
+      "sha256": "f3e8a886aa026e6ecebc005d6f4f431a988af256eb23dc167b2aca84f2b84e3c",
+      "directory": "eval-B43",
+      "training_seed": 43,
+      "alignment_weight": 0.0
+    },
+    {
+      "label": "C01_43",
+      "adapter": "/data/pi_robotwin_vggt/experiments/spatial_low_alignment_v1/seed43/train-C/adapters_0500.npz",
+      "sha256": "3c13096db32a0b1e8c3c1cf80a7ab8bcdeb93e11ca5d01d0dadc8d0f1c0326a9",
+      "directory": "eval-C01-43",
+      "training_seed": 43,
+      "alignment_weight": 0.01
+    }
+  ]
+}

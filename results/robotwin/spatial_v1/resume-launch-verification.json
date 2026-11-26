@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "scope": "Launch validation only; B/C training and evaluation results are pending",
+  "checked_at": "2026-11-23T18:14:44.196854+08:00",
+  "status": "2026-11-23T18:12:47+08:00 training_seed_42_B",
+  "session": "robotwin_spatial_resume",
+  "session_alive": true,
+  "B42_updates": 123,
+  "last_B42_update": {
+    "step": 123,
+    "task": "stack_blocks_three",
+    "episode": "episode_0000019",
+    "frame": 230,
+    "seconds": 0.14666609699997935,
+    "action_loss": 0.011799485422670841,
+    "adapter_gradient": 0.03233111649751663,
+    "adapter_update": 0.06934381276369095,
+    "alignment_loss": 0.0,
+    "loss": 0.011799485422670841
+  },
+  "prerequisites": {
+    "data-verification.json": {
+      "passed": true,
+      "trajectories": 60,
+      "samples": 240,
+      "manifest_sha256": "d8f941e5134a9cdcf086a9f7e66fc9fcf711a9817570470cfbf076d2d12fe81f"
+    },
+    "data-interface.json": {
+      "passed": true,
+      "samples": 240,
+      "three_cameras_exact": true,
+      "joint_delta_roundtrip_max_abs_difference": 1.1920928955078125e-07,
+      "grippers_remain_absolute": true,
+      "scope": "raw adapter only; checkpoint normalization is verified separately"
+    },
+    "initial-equivalence.json": {
+      "passed": true,
+      "zero_lora_max_abs_difference": 0.0,
+      "action_shape": [
+        50,
+        14
+      ],
+      "seed_reset_repeatable": true,
+      "image_masks": [
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "teacher_targets": 240,
+  "free_data_bytes": 6174187520,
+  "budget_deadline": "2026-11-23T21:21:19.926022+08:00"
+}

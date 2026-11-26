@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-24T11:54:54+0800",
+  "run": "/home/ubuntu/robotwin_evaluations/spatial_seed43_scale_v1",
+  "deployment_sha256": "55847bf57fe7e033bb60c8b8b69a858049f5afbcb3bd8e3d609f50c631dbc457",
+  "result_volume_free_bytes": 23784415232,
+  "base_checkpoint": {
+    "passed": true,
+    "verified_at": "2026-11-24T11:54:53+0800",
+    "files": 17,
+    "bytes": 12441049445,
+    "inventory_sha256": "132814a039915fdc41b1e9bf90f6f2190f4cd7c9858542e7197d8537e9ed298d"
+  },
+  "locked_inputs": 81,
+  "conditions": [
+    "B43",
+    "C_0_1_43",
+    "C_0_01_43"
+  ],
+  "training_pair_fields": [
+    "initial_adapter_sha256",
+    "frozen_sha256",
+    "order_sha256",
+    "sample_sequence_sha256",
+    "dataset_manifest_sha256"
+  ],
+  "maximum_runtime_seconds": 43200
+}

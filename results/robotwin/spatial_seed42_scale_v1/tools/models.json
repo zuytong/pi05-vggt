@@ -1,0 +1,23 @@
+{
+  "reference_run": "/home/ubuntu/robotwin_evaluations/spatial_seed43_scale_v1",
+  "conditions": [
+    {
+      "label": "B42",
+      "alignment_weight": 0.0,
+      "training_seed": 42,
+      "directory": "eval-B42",
+      "adapter": "/data/pi_robotwin_vggt/experiments/spatial_v1/seed42/train-B/adapters_0500.npz",
+      "sha256": "7774e578335c5906cbc971e9e8adae2d8ee0376d54ed1708acbc5b25c9ce3aa4",
+      "prior_evaluation": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-B42"
+    },
+    {
+      "label": "C_0_01_42",
+      "alignment_weight": 0.01,
+      "training_seed": 42,
+      "directory": "eval-C-0-01-42",
+      "adapter": "/data/pi_robotwin_vggt/experiments/spatial_low_alignment_v1/seed42/train-C/adapters_0500.npz",
+      "sha256": "0ae6b1d7b16ee836f273c74a706cadd1c900883f3d367c2246bdf90ddd0e87b4",
+      "prior_evaluation": "/data/pi_robotwin_vggt/experiments/spatial_fresh_v1/eval-C01-42"
+    }
+  ]
+}

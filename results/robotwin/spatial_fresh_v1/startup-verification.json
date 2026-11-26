@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "scope": "Launch and completed initial rollout validation only; the five-condition evaluation is still running",
+  "checked_at": "2026-11-23T22:28:48.004886+08:00",
+  "experiment_complete": false,
+  "frozen_initial_states": 20,
+  "completed_A_episodes_checked": 2,
+  "technical_errors": 0,
+  "first_verified_episode": {
+    "task": "stack_blocks_three",
+    "environment_seed": 300000,
+    "success": true,
+    "steps": 455,
+    "policy_seed": 989912693,
+    "geometry_max_abs_difference": 0.0
+  },
+  "first_video_frames_verified": 455,
+  "session": "robotwin_spatial_fresh",
+  "current_status": "2026-11-23T22:22:52+08:00 evaluating_A",
+  "compute_deadline": "2026-11-24T02:20:11.232765+08:00"
+}

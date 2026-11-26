@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-23T22:12:09.035262+08:00",
+  "checkpoint": "/data/pi_robotwin_vggt/checkpoints/29999",
+  "files_verified": 17,
+  "total_bytes": 12441049445,
+  "source_inventory_sha256": "132814a039915fdc41b1e9bf90f6f2190f4cd7c9858542e7197d8537e9ed298d",
+  "seconds": 7.813237827000194
+}

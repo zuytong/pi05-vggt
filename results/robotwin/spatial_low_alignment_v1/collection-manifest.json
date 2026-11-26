@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "sha256": {
+    "comparison.json": "84f6bacb72bdad3861b92276fe7efe4094ff19058e6c5c44b87b6231fc5f0e23",
+    "launch-verification.json": "c25c8c02e3be6ad97e782962dcaa6fc75b78ce89ab9283d740156bbf67f7ef54",
+    "logs/launch.log": "c091f59edd843583b28f413fa60e6db9281a7318d8904553eaa103a987d06a35",
+    "logs/train-42.log": "c40c3e562fec8ae722c0655f2527d411b37c3dd445cb1f657bb9ad27a17f852d",
+    "logs/train-43.log": "3e153b9581412604288af82034f1a13eb2e986d50e9c450d27a11101acb1eed3",
+    "logs/validation-comparison.log": "ffdd0c056bc1a3df11a081ddb0957b74dc21708c22f7ea24d2c0d5e44117ce28",
+    "protocol.json": "1396b17f57752403209ca406a7098841181986c45226602bdfc23c429a310df4",
+    "seed42/train-C/updates.jsonl": "7fef61cd21c149ea90820628220b02db7f36dfb4a37941c51ce81a490c23a93f",
+    "seed42/train-C/verification.json": "e2db5df660cdd605d4d48f2ab42a97223c977ae9b4f484ed7c234d1c1efccf55",
+    "seed43/train-C/updates.jsonl": "e1b3dffa0af09c8a563d3762511feb484a04af5604be38b6ef13dca38711efc1",
+    "seed43/train-C/verification.json": "42493a60cc03dde8e3f0fd3f1fac930892517b39c31b26b876ffe2f275544492",
+    "server-final-verification.json": "7b0814dd2b28a93875b36005c854a12943b18b8e9a08305c5e78c1c38c4068c8",
+    "status.txt": "9ff3d562065e6ee09333be8ae70c93d3a8cccdb1b4e19ae0cfec72b4645ba7f5",
+    "tools/low-alignment-validation-protocol.json": "1396b17f57752403209ca406a7098841181986c45226602bdfc23c429a310df4",
+    "tools/reevaluate_alignment_validation.py": "1bdacc22821b14c05049f42e5d3c432c1b0e3cc7dda8ceff37f1f815cee5ee07",
+    "tools/run_low_alignment_validation.sh": "252901ab33846958358db391cbbdcbb635d3488bc2ee8d64893ede31a4e505f5",
+    "tools/source-sha256.json": "64a5fc8029d18c9aca651950b2a11a50a76ab3d909b0d323ad553165e01e7ca0",
+    "tools/train_low_alignment.py": "27583a261c607c39423a496a52127bfc6284d95753fd6dba6f15ff14ecbe0709",
+    "tools/training-source-delta.json": "6c4ae0c1ce630e02d63c7d18eec20eb3f19bc30d38c24dd6a7f6846ba8022fbd",
+    "validation-samples.jsonl": "8d67c314b6cacd687fc2d98c23f2a726bd5ad9936c105d795cae97632f9f5302",
+    "validation.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+}

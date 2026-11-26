@@ -1,0 +1,17 @@
+certifi==2026.11.20
+charset-normalizer==3.5.2
+h5py==3.11.0
+idna==3.20
+lxml==6.1.3
+networkx==3.4.2
+numpy==1.26.4
+opencv-python==4.10.0.84
+opencv-python-headless==4.10.0.84
+pillow==10.4.0
+pyperclip==1.11.0
+requests==2.32.3
+sapien==3.0.0b1
+setuptools==69.5.1
+transforms3d==0.4.2
+trimesh==4.4.3
+urllib3==2.8.0

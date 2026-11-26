@@ -1,0 +1,8 @@
+{
+  "original_sha256": "abf54b8105954dd1b95f4850cd40d32f06ca32c1b27e96dfc66bba920a67d7d3",
+  "candidate_sha256": "27583a261c607c39423a496a52127bfc6284d95753fd6dba6f15ff14ecbe0709",
+  "changes": [
+    "Alignment coefficient 0.1 to 0.01",
+    "Retain only final checkpoint; updates and metrics unchanged"
+  ]
+}

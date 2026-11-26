@@ -1,0 +1,1 @@
+{"passed": true, "proceed_to_training": true, "reason": "headroom_available", "successes": {"stack_blocks_three": 8, "blocks_ranking_size": 7}, "episodes_per_task": 10}

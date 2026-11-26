@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "same_initial_rgb": true,
+  "policy_seed": 1010386389,
+  "success": false,
+  "steps": 400,
+  "seconds": 121.68789434100472,
+  "same_outcome_as_reference": true,
+  "first_orientation_change_over_60_degrees": [
+    51,
+    null
+  ],
+  "maximum_functional_point_height": [
+    0.8635609369573218,
+    1.026523466973441
+  ],
+  "final": {
+    "action": 400,
+    "objects": [
+      {
+        "center": [
+          1.0744266510009766,
+          -0.30984801054000854,
+          0.07432498037815094
+        ],
+        "quaternion_wxyz": [
+          -0.6110183596611023,
+          0.04516496881842613,
+          -0.7819223999977112,
+          0.11495273560285568
+        ],
+        "functional_point": [
+          1.082944249136559,
+          -0.1916192400918833,
+          0.04567161546410749
+        ],
+        "xy_target_error": [
+          1.1429442491365591,
+          -0.0866192400918833
+        ],
+        "height_above_success_threshold": -0.8443283845358925,
+        "orientation_change_degrees": 176.2473975692628
+      },
+      {
+        "center": [
+          0.0522293858230114,
+          -0.1089182198047638,
+          0.8915297389030457
+        ],
+        "quaternion_wxyz": [
+          0.7106654047966003,
+          0.6934062838554382,
+          0.08297417312860489,
+          0.08519261330366135
+        ],
+        "functional_point": [
+          0.051471942923467025,
+          -0.10591477975837173,
+          1.0173699993298586
+        ],
+        "xy_target_error": [
+          -0.008528057076532973,
+          -0.000914779758371731
+        ],
+        "height_above_success_threshold": 0.1273699993298586,
+        "orientation_change_degrees": 1.564694078866782
+      }
+    ],
+    "left_gripper_open": false,
+    "right_gripper_open": false,
+    "gripper_commands": [
+      0.0012297566792964937,
+      0.0027072405593991282
+    ],
+    "official_success": false
+  },
+  "scope": "Diagnostic replay only; not an additional benchmark case"
+}
